@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System",
   "sourceSha256": "live",
-  "generatedAt": "2026-12-08T17:02:51.339Z",
+  "generatedAt": "2026-12-08T17:22:35.242Z",
   "nodes": 18661,
   "pages": 78,
   "fileKey": null,
   "figmaVersion": {
-   "id": "2430672406886946736",
-   "title": "Send to code: Button padding from 28 to 32",
-   "savedAt": "2026-12-08T17:02:51.339Z",
+   "id": "2430675263578257077",
+   "title": "Send to code: Button padding back to 28",
+   "savedAt": "2026-12-08T17:22:35.241Z",
    "status": "saved"
   },
   "aliasCount": 170,
@@ -3483,11 +3483,11 @@
      12
     ],
     [
-     "Table Row",
+     "Avatar",
      12
     ],
     [
-     "Avatar",
+     "Table Row",
      12
     ],
     [
@@ -3507,20 +3507,28 @@
      9
     ],
     [
+     "Navigation Bar",
+     8
+    ],
+    [
      "Tab",
      8
     ],
     [
-     "Navigation Bar",
-     8
+     "Section / Full Width",
+     7
     ],
     [
      "Side Nav Item",
      7
     ],
     [
-     "Section / Full Width",
-     7
+     "Section / Header",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
     ],
     [
      "Empty State",
@@ -3539,14 +3547,6 @@
      6
     ],
     [
-     "Section / Header",
-     6
-    ],
-    [
-     "Section / Quote",
-     6
-    ],
-    [
      "Accordion Item",
      6
     ],
@@ -3555,19 +3555,19 @@
      6
     ],
     [
-     "Section / Let's Connect",
-     5
-    ],
-    [
      "Key Stakeholders Card",
      5
     ],
     [
-     "Inline Edit",
-     4
+     "Section / Let's Connect",
+     5
     ],
     [
      "Section / Showcase",
+     4
+    ],
+    [
+     "Inline Edit",
      4
     ],
     [
@@ -3689,11 +3689,11 @@
      25
     ],
     [
-     "Search Bar",
+     "Overview Card",
      24
     ],
     [
-     "Overview Card",
+     "Search Bar",
      24
     ],
     [
@@ -3749,16 +3749,12 @@
      9
     ],
     [
-     "Tab",
-     8
-    ],
-    [
      "Navigation Bar",
      8
     ],
     [
-     "Side Nav Item",
-     7
+     "Tab",
+     8
     ],
     [
      "Team Card",
@@ -3767,6 +3763,18 @@
     [
      "Section / Full Width",
      7
+    ],
+    [
+     "Side Nav Item",
+     7
+    ],
+    [
+     "Section / Header",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
     ],
     [
      "Empty State",
@@ -3785,14 +3793,6 @@
      6
     ],
     [
-     "Section / Header",
-     6
-    ],
-    [
-     "Section / Quote",
-     6
-    ],
-    [
      "Accordion Item",
      6
     ],
@@ -3805,15 +3805,15 @@
      5
     ],
     [
-     "Inline Edit",
-     4
-    ],
-    [
      "Key Stakeholders Card",
      4
     ],
     [
      "Section / Showcase",
+     4
+    ],
+    [
+     "Inline Edit",
      4
     ],
     [
@@ -3973,10 +3973,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -4062,6 +4058,10 @@
     ],
     [
      "Section / Let's Connect",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -4562,6 +4562,14 @@
      4
     ],
     [
+     "Checkbox",
+     3
+    ],
+    [
+     "Button",
+     3
+    ],
+    [
      ".Slider / In use demo",
      3
     ],
@@ -4570,12 +4578,16 @@
      3
     ],
     [
-     "Checkbox",
-     3
+     "Radio",
+     2
     ],
     [
-     "Button",
-     3
+     "Toggle",
+     2
+    ],
+    [
+     "Search Bar",
+     2
     ],
     [
      "Divider",
@@ -4586,20 +4598,12 @@
      2
     ],
     [
-     "Toggle",
-     2
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
-     "Search Bar",
-     2
-    ],
-    [
      "Key Stakeholders Card",
      2
+    ],
+    [
+     "Combobox",
+     1
     ],
     [
      "Alert",
@@ -4611,10 +4615,6 @@
     ],
     [
      "Modal",
-     1
-    ],
-    [
-     "Combobox",
      1
     ],
     [
@@ -4684,11 +4684,11 @@
      3
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
@@ -4706,11 +4706,11 @@
      9
     ],
     [
-     "Toggle",
+     "Radio button",
      6
     ],
     [
-     "Radio button",
+     "Toggle",
      6
     ],
     [
@@ -4718,11 +4718,11 @@
      5
     ],
     [
-     "Slider",
+     "Colour",
      3
     ],
     [
-     "Colour",
+     "Slider",
      3
     ]
    ]
@@ -4809,11 +4809,11 @@
      4
     ],
     [
-     "Section / Full Width",
+     "Toast",
      3
     ],
     [
-     "Toast",
+     "Section / Full Width",
      3
     ],
     [
@@ -4833,6 +4833,10 @@
      2
     ],
     [
+     "Code Block",
+     1
+    ],
+    [
      "Stat Card",
      1
     ],
@@ -4846,10 +4850,6 @@
     ],
     [
      "Modal",
-     1
-    ],
-    [
-     "Code Block",
      1
     ]
    ],
@@ -4931,11 +4931,11 @@
      5
     ],
     [
-     "Section / Full Width",
+     "Combobox",
      3
     ],
     [
-     "Combobox",
+     "Section / Full Width",
      3
     ],
     [
@@ -4943,11 +4943,11 @@
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -5005,7 +5005,7 @@
      17
     ],
     [
-     "Section / Full Width",
+     "Combobox",
      10
     ]
    ]
@@ -5122,11 +5122,11 @@
      6
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -5219,6 +5219,10 @@
      4
     ],
     [
+     "Checkbox",
+     3
+    ],
+    [
      ".Slider / In use demo",
      3
     ],
@@ -5227,8 +5231,12 @@
      3
     ],
     [
-     "Checkbox",
-     3
+     "Radio",
+     2
+    ],
+    [
+     "Toggle",
+     2
     ],
     [
      "Divider",
@@ -5251,14 +5259,6 @@
      2
     ],
     [
-     "Toggle",
-     2
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
      "Key Stakeholders Card",
      2
     ],
@@ -5275,11 +5275,11 @@
      1
     ],
     [
-     "Button",
+     "Team Card",
      1
     ],
     [
-     "Team Card",
+     "Button",
      1
     ]
    ],
@@ -5342,12 +5342,16 @@
      74
     ],
     [
+     "Checkbox",
+     3
+    ],
+    [
      "Button",
      3
     ],
     [
-     "Checkbox",
-     3
+     "Toggle",
+     2
     ],
     [
      "Input",
@@ -5355,10 +5359,6 @@
     ],
     [
      "Radio",
-     2
-    ],
-    [
-     "Toggle",
      2
     ],
     [
@@ -5376,6 +5376,10 @@
     [
      "Menu Item",
      2
+    ],
+    [
+     "Slider",
+     1
     ],
     [
      "Combobox",
@@ -5400,10 +5404,6 @@
     [
      "Table Row",
      1
-    ],
-    [
-     "Slider",
-     1
     ]
    ],
    "pages": [
@@ -5412,11 +5412,11 @@
      15
     ],
     [
-     "Colour",
+     "Checkbox",
      9
     ],
     [
-     "Checkbox",
+     "Colour",
      9
     ],
     [
@@ -5424,15 +5424,15 @@
      7
     ],
     [
+     "Toggle",
+     6
+    ],
+    [
      "Input",
      6
     ],
     [
      "Radio button",
-     6
-    ],
-    [
-     "Toggle",
      6
     ],
     [
@@ -6248,10 +6248,6 @@
      4
     ],
     [
-     ".Slider / In use demo",
-     3
-    ],
-    [
      "Overview Card",
      3
     ],
@@ -6261,6 +6257,10 @@
     ],
     [
      "Section / Header",
+     3
+    ],
+    [
+     ".Slider / In use demo",
      3
     ],
     [
@@ -6318,11 +6318,11 @@
      11
     ],
     [
-     "Slider",
+     "Section / Showcase",
      9
     ],
     [
-     "Section / Showcase",
+     "Slider",
      9
     ]
    ]
@@ -6424,10 +6424,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -6513,6 +6509,10 @@
     ],
     [
      "Section / Let's Connect",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -6661,14 +6661,6 @@
      181
     ],
     [
-     "Combobox",
-     4
-    ],
-    [
-     "Tooltip",
-     4
-    ],
-    [
      "Overview Card",
      4
     ],
@@ -6677,8 +6669,12 @@
      4
     ],
     [
-     "Toast",
-     3
+     "Combobox",
+     4
+    ],
+    [
+     "Tooltip",
+     4
     ],
     [
      "Section / Columns",
@@ -6686,6 +6682,10 @@
     ],
     [
      "Section / Header",
+     3
+    ],
+    [
+     "Toast",
      3
     ],
     [
@@ -6701,22 +6701,6 @@
      2
     ],
     [
-     "Code Block",
-     1
-    ],
-    [
-     "Tab",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Side Navigation",
-     1
-    ],
-    [
      "Key Stakeholders Card",
      1
     ],
@@ -6730,6 +6714,22 @@
     ],
     [
      "Section / Let's Connect",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Tab",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Side Navigation",
      1
     ]
    ],
@@ -6751,11 +6751,11 @@
      13
     ],
     [
-     "Overview",
+     "Group Cards",
      12
     ],
     [
-     "Group Cards",
+     "Overview",
      12
     ],
     [
@@ -6801,11 +6801,11 @@
      18
     ],
     [
-     "Overview Card",
+     "Table",
      17
     ],
     [
-     "Table",
+     "Overview Card",
      17
     ],
     [
@@ -6821,11 +6821,11 @@
      15
     ],
     [
-     "Button",
+     "Table Row",
      12
     ],
     [
-     "Table Row",
+     "Button",
      12
     ],
     [
@@ -6849,14 +6849,6 @@
      8
     ],
     [
-     "Team Card",
-     6
-    ],
-    [
-     "Navigation Bar",
-     6
-    ],
-    [
      ".Slider / In use demo",
      6
     ],
@@ -6869,8 +6861,12 @@
      6
     ],
     [
-     "Section / Quote",
-     4
+     "Team Card",
+     6
+    ],
+    [
+     "Navigation Bar",
+     6
     ],
     [
      "Input",
@@ -6885,7 +6881,15 @@
      4
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
+     4
+    ],
+    [
+     "Badge",
+     3
+    ],
+    [
+     "Inline Edit",
      3
     ],
     [
@@ -6894,6 +6898,14 @@
     ],
     [
      "Modal",
+     3
+    ],
+    [
+     "Side Nav Item",
+     3
+    ],
+    [
+     "Key Stakeholders Card",
      3
     ],
     [
@@ -6909,27 +6921,15 @@
      3
     ],
     [
-     "Badge",
-     3
-    ],
-    [
-     "Inline Edit",
-     3
-    ],
-    [
-     "Side Nav Item",
-     3
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
      "Breadcrumb Item",
      2
     ],
     [
      "Side Navigation",
+     2
+    ],
+    [
+     "Section / Showcase",
      2
     ],
     [
@@ -7267,16 +7267,12 @@
      5
     ],
     [
-     "Combobox",
-     4
-    ],
-    [
      "Section / Quote",
      4
     ],
     [
-     "Side Nav Item",
-     3
+     "Combobox",
+     4
     ],
     [
      "Key Stakeholders Card",
@@ -7295,8 +7291,8 @@
      3
     ],
     [
-     "Tooltip",
-     2
+     "Side Nav Item",
+     3
     ],
     [
      "File Uploader",
@@ -7312,6 +7308,10 @@
     ],
     [
      "Section / Showcase",
+     2
+    ],
+    [
+     "Tooltip",
      2
     ],
     [
@@ -7407,6 +7407,10 @@
      3
     ],
     [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
      "Divider",
      2
     ],
@@ -7427,8 +7431,8 @@
      2
     ],
     [
-     "Key Stakeholders Card",
-     2
+     "Team Card",
+     1
     ],
     [
      "Alert",
@@ -7440,10 +7444,6 @@
     ],
     [
      "Modal",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -7539,11 +7539,11 @@
      6
     ],
     [
-     "Combobox",
+     "Button",
      4
     ],
     [
-     "Button",
+     "Combobox",
      4
     ],
     [
@@ -7559,15 +7559,15 @@
      2
     ],
     [
-     "Inline Edit",
-     1
-    ],
-    [
      "Navigation Bar",
      1
     ],
     [
      "Section / Let's Connect",
+     1
+    ],
+    [
+     "Inline Edit",
      1
     ]
    ],
@@ -7597,11 +7597,11 @@
      27
     ],
     [
-     "Select",
+     "Button",
      22
     ],
     [
-     "Button",
+     "Select",
      22
     ]
    ]
@@ -7631,11 +7631,11 @@
      6
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -7733,11 +7733,11 @@
      5
     ],
     [
-     "Tone of Voice",
+     "Overview",
      4
     ],
     [
-     "Overview",
+     "Tone of Voice",
      4
     ],
     [
@@ -9388,7 +9388,7 @@
    "type": "FLOAT",
    "code": "--button-padding-h",
    "values": {
-    "Desktop": 32,
+    "Desktop": 28,
     "Mobile": 22
    },
    "direct": 162,
@@ -14239,6 +14239,14 @@
      6
     ],
     [
+     "Select",
+     5
+    ],
+    [
+     "Team Card",
+     5
+    ],
+    [
      "Alert",
      5
     ],
@@ -14247,12 +14255,8 @@
      5
     ],
     [
-     "Select",
-     5
-    ],
-    [
-     "Team Card",
-     5
+     "Footer",
+     4
     ],
     [
      "Breadcrumb Item",
@@ -14271,14 +14275,6 @@
      4
     ],
     [
-     "Footer",
-     4
-    ],
-    [
-     "Toast",
-     3
-    ],
-    [
      "Combobox",
      3
     ],
@@ -14287,8 +14283,8 @@
      3
     ],
     [
-     "Drawer",
-     2
+     "Toast",
+     3
     ],
     [
      "Key Stakeholders Card",
@@ -14300,6 +14296,10 @@
     ],
     [
      "Section / Showcase",
+     2
+    ],
+    [
+     "Drawer",
      2
     ],
     [
@@ -15559,15 +15559,15 @@
      2
     ],
     [
+     "Button",
+     1
+    ],
+    [
      "Slider",
      1
     ],
     [
      "Toggle",
-     1
-    ],
-    [
-     "Button",
      1
     ]
    ],
@@ -17110,11 +17110,11 @@
      10
     ],
     [
-     "📖 01 · Getting Started",
+     "Colour",
      9
     ],
     [
-     "Colour",
+     "📖 01 · Getting Started",
      9
     ],
     [
@@ -17339,11 +17339,11 @@
      11
     ],
     [
-     "Iconography",
+     "Colour",
      9
     ],
     [
-     "Colour",
+     "Iconography",
      9
     ],
     [
@@ -18772,15 +18772,15 @@
      5
     ],
     [
-     "Figma to Code",
-     4
-    ],
-    [
      "Photography",
      4
     ],
     [
      "Section / Quote",
+     4
+    ],
+    [
+     "Figma to Code",
      4
     ]
    ]
