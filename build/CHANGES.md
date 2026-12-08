@@ -266,7 +266,7 @@ Name as it is now.
 | Semantic | `on-surface-info` | Dark | status/info | info/80 |
 | Semantic | `on-surface-placeholder` | Light | neutral/700 | neutral/750 |
 | Semantic | `on-surface-success` | Dark | status/success | success/80 |
-| Semantic | `on-surface-variant` | Light | neutral/700 | neutral/750 |
+| Semantic | `on-surface-variant` | Light | neutral/700 | neutral/500 |
 | Semantic | `on-surface-warning` | Dark | status/warning | warning/80 |
 | Semantic | `outline-medium` | Dark | neutral/700 | neutral/600 |
 | Semantic | `outline-medium` | Light | neutral/400 | neutral/650 |

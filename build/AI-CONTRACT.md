@@ -66,7 +66,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--ctx-logo-glyph` | ctx/logo-glyph | #F5F5F5 | #212121 | The glyph inside the compact logo mark |
 | `--ctx-on-primary` | ctx/on-primary | #F5F5F5 | #212121 | Follows the Context mode: on-primary, or inverse-on-primary. |
 | `--ctx-on-surface` | ctx/on-surface | #212121 | #F5F5F5 | Follows the Context mode: on-surface, or inverse-on-surface. |
-| `--ctx-on-surface-variant` | ctx/on-surface-variant | #6F6F6F | #C0C0C0 | Follows the Context mode: on-surface-variant, or inverse-on-surface-variant. |
+| `--ctx-on-surface-variant` | ctx/on-surface-variant | #C0C0C0 |  | Follows the Context mode: on-surface-variant, or inverse-on-surface-variant. |
 | `--ctx-outline` | ctx/outline | #212121 | #F5F5F5 | Follows the Context mode: outline, or inverse-outline. |
 | `--ctx-outline-variant` | ctx/outline-variant | #ECECEC | #777777 | Follows the Context mode: outline-variant, or inverse-outline-variant. |
 | `--ctx-primary` | ctx/primary | #212121 | #F5F5F5 | Follows the Context mode: primary, or inverse-primary. |
@@ -152,7 +152,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--on-surface-info` | on-surface-info | #2369AA | #B3C9DF | Info text, icons and borders on any surface |
 | `--on-surface-placeholder` | on-surface-placeholder | #6F6F6F | #999999 | Placeholder text inside empty fields. |
 | `--on-surface-success` | on-surface-success | #1C7A4A | #AECEBB | Success text, icons and borders on any surface |
-| `--on-surface-variant` | on-surface-variant | #6F6F6F | #C0C0C0 | Secondary text, labels and quiet icons. |
+| `--on-surface-variant` | on-surface-variant | #C0C0C0 |  | Secondary text, labels and quiet icons. |
 | `--on-surface-warning` | on-surface-warning | #8A5A00 | #DAC49B | Warning text, icons and borders on any surface |
 | `--on-warning` | on-warning | #FFFFFF |  | Text and icons on the solid warning fill |
 | `--on-warning-container` | on-warning-container | #5C4212 | #F1E1C2 | Text and icons on a warning container. |

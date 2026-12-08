@@ -9,18 +9,19 @@
   "pages": 77,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2426250498052207395",
-   "title": "Send to code: Button padding back to 28 (end-to-end test)",
-   "savedAt": "2026-11-26T19:56:41.961Z",
+   "id": "demo-red-8dic",
+   "title": "Send to code: Lighter grey for secondary text",
+   "savedAt": "2026-12-08T17:01:41.845751Z",
    "status": "saved",
    "collectionsTaken": [
-    "Component"
+    "Semantic"
    ]
   },
   "aliasCount": 170,
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "summary": {
-   "block-pass": 6,
+   "block-pass": 5,
+   "block-fail": 1,
    "warn-pass": 11,
    "warn-fail": 1,
    "decision": 4
@@ -165,15 +166,19 @@
    "id": "contrast",
    "level": "block",
    "title": "Text tokens meet WCAG AA contrast on their surfaces",
-   "count": 0,
+   "count": 3,
    "summary": "Checked from the tokens themselves, in light and dark, so a failing pair is caught before any screen is drawn.",
-   "evidence": [],
+   "evidence": [
+    "on-surface-variant on surface [Light] = 1.67:1 (needs 4.5:1) · #C0C0C0 on #F5F5F5",
+    "on-surface-variant on surface-container-low [Light] = 1.74:1 (needs 4.5:1) · #C0C0C0 on #FAFAFA",
+    "on-surface-variant on surface-container [Light] = 1.82:1 (needs 4.5:1) · #C0C0C0 on #FFFFFF"
+   ],
    "gary": [
     18
    ],
    "fix": "Adjust the token value, or restrict where the pair may be used in the contract.",
    "kind": "A",
-   "pass": true
+   "pass": false
   },
   {
    "id": "variant-text-bound",
@@ -227,7 +232,7 @@
    "evidence": [
     "bound by nothing, by group: font-size (3), ctx (2)",
     "names: ctx/logo, ctx/logo-glyph, font-size/h1, font-size/h3, font-size/h7",
-    "documentation-only, by group: error (8), warning (8), info (8), success (8), accent (4), space (2), size (2), type-size (2), brand (1), on-error (1), on-error-container (1), on-warning (1)",
+    "documentation-only, by group: error (8), warning (8), info (8), success (8), accent (4), space (2), size (2), type-size (2), brand (1), component (1), on-error (1), on-error-container (1)",
     "names: accent/blue, accent/purple, accent/red, accent/stone, brand/grey, component/tabs/gap, error, error/10, error/30, error/50, error/60, error/70, error/90, error/98, info, info/10, info/30, info/50, info/60, info/70, info/90, info/98, on-error, on-error-container, on-info, on-info-container, on-success, on-success-container, on-warning, on-warning-container, size/icon-body, size/icon-md, space/lg, space/none, success, success/10, success/30, success/50, success/60, success/70, success/90, success/98, type-size/28, type-size/48, warning, warning/10, warning/30, warning/50, warning/60, warning/70, warning/90, warning/98"
    ],
    "gary": [
@@ -441,7 +446,7 @@
     "neutral/600 #999999: 4 tokens alias it, 55 component layers reached",
     "neutral/650 #888888: 1 tokens alias it, 12 component layers reached",
     "neutral/700 #777777: 2 tokens alias it, 11 component layers reached",
-    "neutral/750 #6F6F6F: 4 tokens alias it, 146 component layers reached",
+    "neutral/750 #6F6F6F: 3 tokens alias it, 77 component layers reached",
     "neutral/800 #555555: 7 tokens alias it, 70 component layers reached",
     "neutral/850 #444444: 5 tokens alias it, 27 component layers reached",
     "neutral/900 #2A2A2A: 2 tokens alias it, 122 component layers reached",
@@ -3478,15 +3483,11 @@
      13
     ],
     [
-     "Team Card",
-     12
-    ],
-    [
-     "Section / Columns",
-     12
-    ],
-    [
      "Avatar",
+     12
+    ],
+    [
+     "Team Card",
      12
     ],
     [
@@ -3494,15 +3495,19 @@
      12
     ],
     [
+     "Section / Columns",
+     12
+    ],
+    [
      "Footer",
      11
     ],
     [
-     "File Uploader",
+     "Side Navigation",
      10
     ],
     [
-     "Side Navigation",
+     "File Uploader",
      10
     ],
     [
@@ -3510,36 +3515,20 @@
      9
     ],
     [
-     "Navigation Bar",
-     8
-    ],
-    [
      "Tab",
      8
     ],
     [
-     "Section / Full Width",
-     7
+     "Navigation Bar",
+     8
     ],
     [
      "Side Nav Item",
      7
     ],
     [
-     "Empty State",
-     6
-    ],
-    [
-     "Modal",
-     6
-    ],
-    [
-     "Section / Header",
-     6
-    ],
-    [
-     "Section / Quote",
-     6
+     "Section / Full Width",
+     7
     ],
     [
      "Code Block",
@@ -3558,16 +3547,28 @@
      6
     ],
     [
-     "Section / Let's Connect",
-     5
+     "Empty State",
+     6
+    ],
+    [
+     "Modal",
+     6
+    ],
+    [
+     "Section / Header",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
     ],
     [
      "Key Stakeholders Card",
      5
     ],
     [
-     "Section / Showcase",
-     4
+     "Section / Let's Connect",
+     5
     ],
     [
      "Inline Edit",
@@ -3575,6 +3576,10 @@
     ],
     [
      "Menu Item",
+     4
+    ],
+    [
+     "Section / Showcase",
      4
     ],
     [
@@ -3728,11 +3733,11 @@
      13
     ],
     [
-     "Section / Columns",
+     "Table Row",
      12
     ],
     [
-     "Table Row",
+     "Section / Columns",
      12
     ],
     [
@@ -3740,11 +3745,11 @@
      11
     ],
     [
-     "File Uploader",
+     "Side Navigation",
      10
     ],
     [
-     "Side Navigation",
+     "File Uploader",
      10
     ],
     [
@@ -3752,12 +3757,16 @@
      9
     ],
     [
+     "Tab",
+     8
+    ],
+    [
      "Navigation Bar",
      8
     ],
     [
-     "Tab",
-     8
+     "Side Nav Item",
+     7
     ],
     [
      "Team Card",
@@ -3766,26 +3775,6 @@
     [
      "Section / Full Width",
      7
-    ],
-    [
-     "Side Nav Item",
-     7
-    ],
-    [
-     "Empty State",
-     6
-    ],
-    [
-     "Modal",
-     6
-    ],
-    [
-     "Section / Header",
-     6
-    ],
-    [
-     "Section / Quote",
-     6
     ],
     [
      "Code Block",
@@ -3804,16 +3793,24 @@
      6
     ],
     [
+     "Empty State",
+     6
+    ],
+    [
+     "Modal",
+     6
+    ],
+    [
+     "Section / Header",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
+    ],
+    [
      "Section / Let's Connect",
      5
-    ],
-    [
-     "Key Stakeholders Card",
-     4
-    ],
-    [
-     "Section / Showcase",
-     4
     ],
     [
      "Inline Edit",
@@ -3821,6 +3818,14 @@
     ],
     [
      "Menu Item",
+     4
+    ],
+    [
+     "Key Stakeholders Card",
+     4
+    ],
+    [
+     "Section / Showcase",
      4
     ],
     [
@@ -3976,6 +3981,10 @@
      2
     ],
     [
+     "Overview Card",
+     1
+    ],
+    [
      "Avatar",
      1
     ],
@@ -4061,10 +4070,6 @@
     ],
     [
      "Section / Let's Connect",
-     1
-    ],
-    [
-     "Overview Card",
      1
     ]
    ],
@@ -4533,11 +4538,11 @@
      7
     ],
     [
-     "Overview Card",
+     "Slider",
      6
     ],
     [
-     "Slider",
+     "Overview Card",
      6
     ],
     [
@@ -4557,19 +4562,15 @@
      4
     ],
     [
-     "Skeleton",
-     4
-    ],
-    [
      "Table Row",
      4
     ],
     [
-     "Checkbox",
-     3
+     "Skeleton",
+     4
     ],
     [
-     "Button",
+     "Checkbox",
      3
     ],
     [
@@ -4581,19 +4582,11 @@
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Radio",
-     2
+     "Button",
+     3
     ],
     [
      "Toggle",
-     2
-    ],
-    [
-     "Search Bar",
      2
     ],
     [
@@ -4605,12 +4598,16 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Key Stakeholders Card",
+     2
     ],
     [
-     "Combobox",
-     1
+     "Radio",
+     2
+    ],
+    [
+     "Search Bar",
+     2
     ],
     [
      "Alert",
@@ -4622,6 +4619,14 @@
     ],
     [
      "Modal",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Combobox",
      1
     ]
    ],
@@ -4695,11 +4700,11 @@
      2
     ],
     [
-     "Slider",
+     "Button",
      1
     ],
     [
-     "Button",
+     "Slider",
      1
     ]
    ],
@@ -4776,10 +4781,6 @@
      6
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
      "Alert",
      5
     ],
@@ -4788,8 +4789,8 @@
      5
     ],
     [
-     "Footer",
-     4
+     "Team Card",
+     5
     ],
     [
      "Breadcrumb Item",
@@ -4812,12 +4813,20 @@
      4
     ],
     [
-     "Section / Full Width",
-     3
+     "Footer",
+     4
     ],
     [
      "Toast",
      3
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Drawer",
+     2
     ],
     [
      "Key Stakeholders Card",
@@ -4829,10 +4838,6 @@
     ],
     [
      "Section / Showcase",
-     2
-    ],
-    [
-     "Drawer",
      2
     ],
     [
@@ -4934,16 +4939,12 @@
      5
     ],
     [
-     "Section / Full Width",
-     3
-    ],
-    [
      "Combobox",
      3
     ],
     [
-     "Section / Showcase",
-     2
+     "Section / Full Width",
+     3
     ],
     [
      "Key Stakeholders Card",
@@ -4952,6 +4953,14 @@
     [
      "Section / Quote",
      2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Team Card",
+     1
     ],
     [
      "Code Block",
@@ -4971,10 +4980,6 @@
     ],
     [
      "Jira Annotation",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -5008,7 +5013,7 @@
      17
     ],
     [
-     "Section / Full Width",
+     "Combobox",
      10
     ]
    ]
@@ -5155,11 +5160,11 @@
      2
     ],
     [
-     "Colour",
+     "Page rhythm",
      1
     ],
     [
-     "Page rhythm",
+     "Colour",
      1
     ]
    ]
@@ -5198,11 +5203,11 @@
      7
     ],
     [
-     "Overview Card",
+     "Slider",
      6
     ],
     [
-     "Slider",
+     "Overview Card",
      6
     ],
     [
@@ -5210,16 +5215,12 @@
      5
     ],
     [
-     "Skeleton",
-     4
-    ],
-    [
      "Table Row",
      4
     ],
     [
-     "Checkbox",
-     3
+     "Skeleton",
+     4
     ],
     [
      ".Slider / In use demo",
@@ -5230,16 +5231,8 @@
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
-     "Toggle",
-     2
+     "Checkbox",
+     3
     ],
     [
      "Divider",
@@ -5262,12 +5255,16 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Key Stakeholders Card",
+     2
     ],
     [
-     "Button",
-     1
+     "Toggle",
+     2
+    ],
+    [
+     "Radio",
+     2
     ],
     [
      "Alert",
@@ -5279,6 +5276,14 @@
     ],
     [
      "Modal",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Button",
      1
     ]
    ],
@@ -5349,7 +5354,7 @@
      3
     ],
     [
-     "Menu Item",
+     "Toggle",
      2
     ],
     [
@@ -5358,10 +5363,6 @@
     ],
     [
      "Radio",
-     2
-    ],
-    [
-     "Toggle",
      2
     ],
     [
@@ -5375,6 +5376,18 @@
     [
      "Select",
      2
+    ],
+    [
+     "Menu Item",
+     2
+    ],
+    [
+     "Slider",
+     1
+    ],
+    [
+     "Combobox",
+     1
     ],
     [
      "Inline Edit",
@@ -5395,14 +5408,6 @@
     [
      "Table Row",
      1
-    ],
-    [
-     "Combobox",
-     1
-    ],
-    [
-     "Slider",
-     1
     ]
    ],
    "pages": [
@@ -5411,11 +5416,11 @@
      15
     ],
     [
-     "Colour",
+     "Checkbox",
      9
     ],
     [
-     "Checkbox",
+     "Colour",
      9
     ],
     [
@@ -5423,15 +5428,15 @@
      7
     ],
     [
+     "Toggle",
+     6
+    ],
+    [
      "Input",
      6
     ],
     [
      "Radio button",
-     6
-    ],
-    [
-     "Toggle",
      6
     ],
     [
@@ -5537,6 +5542,10 @@
      2
     ],
     [
+     "Overview Card",
+     1
+    ],
+    [
      "Avatar",
      1
     ],
@@ -5622,10 +5631,6 @@
     ],
     [
      "Section / Let's Connect",
-     1
-    ],
-    [
-     "Overview Card",
      1
     ]
    ],
@@ -6220,2229 +6225,6 @@
     ]
    ]
   },
-  "surface · Semantic": {
-   "name": "surface",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface",
-   "values": {
-    "Light": "brand/milkyway",
-    "Dark": "brand/midnight"
-   },
-   "direct": 229,
-   "aliases": [
-    "ctx/logo",
-    "ctx/logo-glyph",
-    "ctx/surface"
-   ],
-   "layers": 315,
-   "productLayers": 25,
-   "components": [
-    [
-     "(documentation, not a component)",
-     290
-    ],
-    [
-     "Section / Full Width",
-     4
-    ],
-    [
-     ".Slider / In use demo",
-     3
-    ],
-    [
-     "Overview Card",
-     3
-    ],
-    [
-     "Section / Columns",
-     3
-    ],
-    [
-     "Section / Header",
-     3
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     "Footer",
-     1
-    ],
-    [
-     "Navigation Bar",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     37
-    ],
-    [
-     "Group Cards",
-     19
-    ],
-    [
-     "Section / Full Width",
-     14
-    ],
-    [
-     "Overview",
-     11
-    ],
-    [
-     "Section / Columns",
-     11
-    ],
-    [
-     "Section / Header",
-     11
-    ],
-    [
-     "Section / Showcase",
-     9
-    ],
-    [
-     "Button",
-     8
-    ]
-   ]
-  },
-  "surface-container · Semantic": {
-   "name": "surface-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface-container",
-   "values": {
-    "Light": "brand/white",
-    "Dark": "neutral/900"
-   },
-   "direct": 704,
-   "aliases": [
-    "ctx/surface-container"
-   ],
-   "layers": 707,
-   "productLayers": 122,
-   "components": [
-    [
-     "(documentation, not a component)",
-     585
-    ],
-    [
-     "Input",
-     11
-    ],
-    [
-     "Form Field",
-     11
-    ],
-    [
-     "Search Bar",
-     9
-    ],
-    [
-     "Select",
-     9
-    ],
-    [
-     "Radio",
-     7
-    ],
-    [
-     "Slider",
-     6
-    ],
-    [
-     ".Slider / In use demo",
-     6
-    ],
-    [
-     "Accordion Item",
-     6
-    ],
-    [
-     "Checkbox",
-     4
-    ],
-    [
-     "Toggle",
-     4
-    ],
-    [
-     "Combobox",
-     4
-    ],
-    [
-     "Menu Item",
-     4
-    ],
-    [
-     "File Uploader",
-     3
-    ],
-    [
-     "Inline Edit",
-     3
-    ],
-    [
-     "Drawer",
-     3
-    ],
-    [
-     "Table",
-     3
-    ],
-    [
-     "Alert",
-     2
-    ],
-    [
-     "Side Navigation",
-     2
-    ],
-    [
-     "Table Row",
-     2
-    ],
-    [
-     "Avatar",
-     1
-    ],
-    [
-     "Badge",
-     1
-    ],
-    [
-     "Button",
-     1
-    ],
-    [
-     "Divider",
-     1
-    ],
-    [
-     "Skeleton",
-     1
-    ],
-    [
-     "Breadcrumb Item",
-     1
-    ],
-    [
-     "Progress Bar",
-     1
-    ],
-    [
-     "Stat Card",
-     1
-    ],
-    [
-     "Tab",
-     1
-    ],
-    [
-     "Toast",
-     1
-    ],
-    [
-     "Tooltip",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Footer",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Navigation Bar",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Section / Columns",
-     1
-    ],
-    [
-     "Section / Full Width",
-     1
-    ],
-    [
-     "Section / Header",
-     1
-    ],
-    [
-     "Section / Quote",
-     1
-    ],
-    [
-     "Section / Showcase",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ],
-    [
-     "Overview Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Input",
-     37
-    ],
-    [
-     "Form Field",
-     37
-    ],
-    [
-     "Select",
-     36
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     32
-    ],
-    [
-     "Search Bar",
-     29
-    ],
-    [
-     "Slider",
-     27
-    ],
-    [
-     "Radius & Elevation",
-     25
-    ],
-    [
-     "Radio button",
-     25
-    ]
-   ]
-  },
-  "surface-container-low · Semantic": {
-   "name": "surface-container-low",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface-container-low",
-   "values": {
-    "Light": "neutral/50",
-    "Dark": "neutral/925"
-   },
-   "direct": 675,
-   "aliases": [],
-   "layers": 675,
-   "productLayers": 16,
-   "components": [
-    [
-     "(documentation, not a component)",
-     659
-    ],
-    [
-     "Section / Full Width",
-     3
-    ],
-    [
-     "Badge",
-     2
-    ],
-    [
-     "Tab",
-     2
-    ],
-    [
-     "Jira Annotation",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Table",
-     2
-    ],
-    [
-     "Table Row",
-     2
-    ],
-    [
-     "File Uploader",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "🧪 06 · Components: Molecules",
-     33
-    ],
-    [
-     "📝 02 · Changelog",
-     24
-    ],
-    [
-     "⚛️ 05 · Components: Atoms",
-     21
-    ],
-    [
-     "🎨 04 · Foundations",
-     19
-    ],
-    [
-     "Section / Full Width",
-     19
-    ],
-    [
-     "Badge",
-     18
-    ],
-    [
-     "Group Cards",
-     18
-    ],
-    [
-     "🧱 07 · Components: Organisms",
-     17
-    ]
-   ]
-  },
-  "inverse-surface · Semantic": {
-   "name": "inverse-surface",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-surface",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/milkyway"
-   },
-   "direct": 122,
-   "aliases": [
-    "ctx/logo",
-    "ctx/logo-glyph",
-    "ctx/surface",
-    "ctx/surface-container"
-   ],
-   "layers": 211,
-   "productLayers": 39,
-   "components": [
-    [
-     "(documentation, not a component)",
-     172
-    ],
-    [
-     "Overview Card",
-     4
-    ],
-    [
-     "Section / Full Width",
-     4
-    ],
-    [
-     "Combobox",
-     4
-    ],
-    [
-     "Tooltip",
-     4
-    ],
-    [
-     "Section / Columns",
-     3
-    ],
-    [
-     "Section / Header",
-     3
-    ],
-    [
-     "Toast",
-     3
-    ],
-    [
-     "Footer",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     "Navigation Bar",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Tab",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Side Navigation",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     18
-    ],
-    [
-     "Tooltip",
-     15
-    ],
-    [
-     "Combobox",
-     14
-    ],
-    [
-     "Section / Full Width",
-     13
-    ],
-    [
-     "Group Cards",
-     12
-    ],
-    [
-     "Overview",
-     12
-    ],
-    [
-     "Toast",
-     11
-    ],
-    [
-     "Section / Columns",
-     10
-    ]
-   ]
-  },
-  "on-surface · Semantic": {
-   "name": "on-surface",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/milkyway"
-   },
-   "direct": 3165,
-   "aliases": [
-    "ctx/on-surface"
-   ],
-   "layers": 3542,
-   "productLayers": 289,
-   "components": [
-    [
-     "(documentation, not a component)",
-     3253
-    ],
-    [
-     "Jira Annotation",
-     22
-    ],
-    [
-     "Alert",
-     18
-    ],
-    [
-     "Search Bar",
-     18
-    ],
-    [
-     "Table",
-     17
-    ],
-    [
-     "Overview Card",
-     17
-    ],
-    [
-     "Form Field",
-     16
-    ],
-    [
-     "Checkbox",
-     15
-    ],
-    [
-     "Select",
-     15
-    ],
-    [
-     "Table Row",
-     12
-    ],
-    [
-     "Button",
-     12
-    ],
-    [
-     "Radio",
-     10
-    ],
-    [
-     "Toggle",
-     10
-    ],
-    [
-     "Footer",
-     9
-    ],
-    [
-     "Section / Columns",
-     9
-    ],
-    [
-     "File Uploader",
-     8
-    ],
-    [
-     ".Slider / In use demo",
-     6
-    ],
-    [
-     "Accordion Item",
-     6
-    ],
-    [
-     "Drawer",
-     6
-    ],
-    [
-     "Team Card",
-     6
-    ],
-    [
-     "Navigation Bar",
-     6
-    ],
-    [
-     "Input",
-     4
-    ],
-    [
-     "Menu Item",
-     4
-    ],
-    [
-     "Tab",
-     4
-    ],
-    [
-     "Section / Quote",
-     4
-    ],
-    [
-     "Badge",
-     3
-    ],
-    [
-     "Inline Edit",
-     3
-    ],
-    [
-     "Empty State",
-     3
-    ],
-    [
-     "Modal",
-     3
-    ],
-    [
-     "Side Nav Item",
-     3
-    ],
-    [
-     "Key Stakeholders Card",
-     3
-    ],
-    [
-     "Section / Full Width",
-     3
-    ],
-    [
-     "Section / Header",
-     3
-    ],
-    [
-     "Section / Let's Connect",
-     3
-    ],
-    [
-     "Breadcrumb Item",
-     2
-    ],
-    [
-     "Side Navigation",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Combobox",
-     1
-    ],
-    [
-     "Stat Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "📝 02 · Changelog",
-     195
-    ],
-    [
-     "Colour",
-     134
-    ],
-    [
-     "Group Cards",
-     123
-    ],
-    [
-     "Button",
-     113
-    ],
-    [
-     "Select",
-     105
-    ],
-    [
-     "Search Bar",
-     97
-    ],
-    [
-     "Checkbox",
-     95
-    ],
-    [
-     "Alert",
-     95
-    ]
-   ]
-  },
-  "on-surface-variant · Semantic": {
-   "name": "on-surface-variant",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface-variant",
-   "values": {
-    "Light": "neutral/750",
-    "Dark": "neutral/500"
-   },
-   "direct": 2342,
-   "aliases": [
-    "ctx/on-surface-variant"
-   ],
-   "layers": 2498,
-   "productLayers": 109,
-   "components": [
-    [
-     "(documentation, not a component)",
-     2389
-    ],
-    [
-     "Overview Card",
-     14
-    ],
-    [
-     "Jira Annotation",
-     11
-    ],
-    [
-     "Form Field",
-     10
-    ],
-    [
-     "Section / Columns",
-     9
-    ],
-    [
-     ".Slider / In use demo",
-     6
-    ],
-    [
-     "File Uploader",
-     6
-    ],
-    [
-     "Team Card",
-     5
-    ],
-    [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
-    ],
-    [
-     "Breadcrumb Item",
-     4
-    ],
-    [
-     "Menu Item",
-     4
-    ],
-    [
-     "Search Bar",
-     4
-    ],
-    [
-     "Tab",
-     4
-    ],
-    [
-     "Table Row",
-     4
-    ],
-    [
-     "Footer",
-     3
-    ],
-    [
-     "Section / Full Width",
-     3
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Drawer",
-     2
-    ],
-    [
-     "Stat Card",
-     1
-    ],
-    [
-     "Accordion Item",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     333
-    ],
-    [
-     "📝 02 · Changelog",
-     126
-    ],
-    [
-     "Group Cards",
-     95
-    ],
-    [
-     "Form Field",
-     79
-    ],
-    [
-     "Overview",
-     66
-    ],
-    [
-     "Spacing, Grid & Layout",
-     56
-    ],
-    [
-     "Search Bar",
-     55
-    ],
-    [
-     "Button",
-     54
-    ]
-   ]
-  },
-  "on-surface-placeholder · Semantic": {
-   "name": "on-surface-placeholder",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface-placeholder",
-   "values": {
-    "Light": "neutral/750",
-    "Dark": "neutral/600"
-   },
-   "direct": 137,
-   "aliases": [],
-   "layers": 137,
-   "productLayers": 32,
-   "components": [
-    [
-     "(documentation, not a component)",
-     105
-    ],
-    [
-     "Input",
-     8
-    ],
-    [
-     "Form Field",
-     8
-    ],
-    [
-     "Search Bar",
-     8
-    ],
-    [
-     "Select",
-     5
-    ],
-    [
-     "Combobox",
-     3
-    ]
-   ],
-   "pages": [
-    [
-     "Input",
-     27
-    ],
-    [
-     "Form Field",
-     26
-    ],
-    [
-     "Search Bar",
-     25
-    ],
-    [
-     "Colour",
-     20
-    ],
-    [
-     "Select",
-     17
-    ],
-    [
-     "Combobox",
-     10
-    ],
-    [
-     "🧪 06 · Components: Molecules",
-     4
-    ],
-    [
-     "Form with validation",
-     3
-    ]
-   ]
-  },
-  "inverse-on-surface · Semantic": {
-   "name": "inverse-on-surface",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-on-surface",
-   "values": {
-    "Light": "brand/milkyway",
-    "Dark": "brand/midnight"
-   },
-   "direct": 237,
-   "aliases": [
-    "ctx/on-surface"
-   ],
-   "layers": 614,
-   "productLayers": 130,
-   "components": [
-    [
-     "(documentation, not a component)",
-     484
-    ],
-    [
-     "Overview Card",
-     17
-    ],
-    [
-     "Button",
-     12
-    ],
-    [
-     "Checkbox",
-     10
-    ],
-    [
-     "Toast",
-     10
-    ],
-    [
-     "Footer",
-     9
-    ],
-    [
-     "Section / Columns",
-     9
-    ],
-    [
-     "Side Navigation",
-     7
-    ],
-    [
-     "Team Card",
-     6
-    ],
-    [
-     "Navigation Bar",
-     6
-    ],
-    [
-     "Toggle",
-     5
-    ],
-    [
-     "Code Block",
-     5
-    ],
-    [
-     "Section / Quote",
-     4
-    ],
-    [
-     "Combobox",
-     4
-    ],
-    [
-     "Key Stakeholders Card",
-     3
-    ],
-    [
-     "Section / Full Width",
-     3
-    ],
-    [
-     "Section / Header",
-     3
-    ],
-    [
-     "Section / Let's Connect",
-     3
-    ],
-    [
-     "Side Nav Item",
-     3
-    ],
-    [
-     "File Uploader",
-     2
-    ],
-    [
-     "Empty State",
-     2
-    ],
-    [
-     "Modal",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Tooltip",
-     2
-    ],
-    [
-     "Tab",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     76
-    ],
-    [
-     "Group Cards",
-     54
-    ],
-    [
-     "Overview",
-     51
-    ],
-    [
-     "Colour",
-     34
-    ],
-    [
-     "Checkbox",
-     34
-    ],
-    [
-     "Toast",
-     33
-    ],
-    [
-     "Section / Columns",
-     28
-    ],
-    [
-     "Footer",
-     27
-    ]
-   ]
-  },
-  "outline-variant · Semantic": {
-   "name": "outline-variant",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--outline-variant",
-   "values": {
-    "Light": "neutral/200",
-    "Dark": "neutral/800"
-   },
-   "direct": 715,
-   "aliases": [
-    "ctx/outline-variant"
-   ],
-   "layers": 753,
-   "productLayers": 57,
-   "components": [
-    [
-     "(documentation, not a component)",
-     696
-    ],
-    [
-     "Progress Bar",
-     8
-    ],
-    [
-     "Table",
-     7
-    ],
-    [
-     "Overview Card",
-     6
-    ],
-    [
-     "Slider",
-     5
-    ],
-    [
-     "Jira Annotation",
-     5
-    ],
-    [
-     "Table Row",
-     4
-    ],
-    [
-     ".Slider / In use demo",
-     3
-    ],
-    [
-     "Accordion Item",
-     3
-    ],
-    [
-     "Divider",
-     2
-    ],
-    [
-     "Input",
-     2
-    ],
-    [
-     "Form Field",
-     2
-    ],
-    [
-     "Select",
-     2
-    ],
-    [
-     "Drawer",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ],
-    [
-     "Stat Card",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     165
-    ],
-    [
-     "📝 02 · Changelog",
-     118
-    ],
-    [
-     "Group Cards",
-     33
-    ],
-    [
-     "Progress Bar",
-     30
-    ],
-    [
-     "Table",
-     28
-    ],
-    [
-     "Overview",
-     25
-    ],
-    [
-     "Slider",
-     23
-    ],
-    [
-     "Annotation",
-     18
-    ]
-   ]
-  },
-  "outline · Semantic": {
-   "name": "outline",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--outline",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/milkyway"
-   },
-   "direct": 368,
-   "aliases": [
-    "ctx/outline"
-   ],
-   "layers": 410,
-   "productLayers": 98,
-   "components": [
-    [
-     "(documentation, not a component)",
-     312
-    ],
-    [
-     "Radio",
-     15
-    ],
-    [
-     "Toggle",
-     13
-    ],
-    [
-     "Checkbox",
-     11
-    ],
-    [
-     "Input",
-     8
-    ],
-    [
-     "Slider",
-     8
-    ],
-    [
-     "Form Field",
-     8
-    ],
-    [
-     ".Slider / In use demo",
-     6
-    ],
-    [
-     "Search Bar",
-     6
-    ],
-    [
-     "Select",
-     6
-    ],
-    [
-     "Combobox",
-     4
-    ],
-    [
-     "Button",
-     4
-    ],
-    [
-     "File Uploader",
-     2
-    ],
-    [
-     "Progress Bar",
-     2
-    ],
-    [
-     "Tab",
-     2
-    ],
-    [
-     "Inline Edit",
-     1
-    ],
-    [
-     "Navigation Bar",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Radio button",
-     50
-    ],
-    [
-     "Toggle",
-     45
-    ],
-    [
-     "Checkbox",
-     42
-    ],
-    [
-     "Slider",
-     33
-    ],
-    [
-     "Input",
-     27
-    ],
-    [
-     "Form Field",
-     27
-    ],
-    [
-     "Select",
-     22
-    ],
-    [
-     "Button",
-     22
-    ]
-   ]
-  },
-  "inverse-outline-variant · Semantic": {
-   "name": "inverse-outline-variant",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-outline-variant",
-   "values": {
-    "Light": "neutral/700",
-    "Dark": "neutral/600"
-   },
-   "direct": 8,
-   "aliases": [
-    "ctx/outline-variant"
-   ],
-   "layers": 46,
-   "productLayers": 11,
-   "components": [
-    [
-     "(documentation, not a component)",
-     35
-    ],
-    [
-     "Overview Card",
-     6
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Team Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Group Cards",
-     18
-    ],
-    [
-     "Overview",
-     18
-    ],
-    [
-     "Section / Quote",
-     7
-    ],
-    [
-     "🧪 06 · Components: Molecules",
-     2
-    ],
-    [
-     "Page rhythm",
-     1
-    ]
-   ]
-  },
-  "primary · Semantic": {
-   "name": "primary",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--primary",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/milkyway"
-   },
-   "direct": 35,
-   "aliases": [
-    "ctx/primary"
-   ],
-   "layers": 102,
-   "productLayers": 9,
-   "components": [
-    [
-     "(documentation, not a component)",
-     93
-    ],
-    [
-     "Button",
-     5
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Overview Card",
-     1
-    ],
-    [
-     "Jira Annotation",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     30
-    ],
-    [
-     "Colour",
-     28
-    ],
-    [
-     "📖 01 · Getting Started",
-     12
-    ],
-    [
-     "Empty State",
-     5
-    ],
-    [
-     "Modal",
-     5
-    ],
-    [
-     "Overview",
-     4
-    ],
-    [
-     "Tone of Voice",
-     4
-    ],
-    [
-     "Annotation",
-     3
-    ]
-   ]
-  },
-  "on-primary · Semantic": {
-   "name": "on-primary",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-primary",
-   "values": {
-    "Light": "brand/milkyway",
-    "Dark": "brand/midnight"
-   },
-   "direct": 9,
-   "aliases": [
-    "ctx/on-primary"
-   ],
-   "layers": 185,
-   "productLayers": 26,
-   "components": [
-    [
-     "(documentation, not a component)",
-     159
-    ],
-    [
-     "Button",
-     18
-    ],
-    [
-     "Empty State",
-     2
-    ],
-    [
-     "Modal",
-     2
-    ],
-    [
-     "Overview Card",
-     2
-    ],
-    [
-     "Jira Annotation",
-     2
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     99
-    ],
-    [
-     "Colour",
-     20
-    ],
-    [
-     "📖 01 · Getting Started",
-     8
-    ],
-    [
-     "Tone of Voice",
-     8
-    ],
-    [
-     "Empty State",
-     8
-    ],
-    [
-     "Modal",
-     8
-    ],
-    [
-     "Overview",
-     6
-    ],
-    [
-     "Spacing, Grid & Layout",
-     4
-    ]
-   ]
-  },
-  "on-surface-success · Semantic": {
-   "name": "on-surface-success",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface-success",
-   "values": {
-    "Light": "success/40",
-    "Dark": "success/80"
-   },
-   "direct": 165,
-   "aliases": [],
-   "layers": 165,
-   "productLayers": 10,
-   "components": [
-    [
-     "(documentation, not a component)",
-     155
-    ],
-    [
-     "Jira Annotation",
-     4
-    ],
-    [
-     "Badge",
-     3
-    ],
-    [
-     "Progress Bar",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Badge",
-     13
-    ],
-    [
-     "Colour",
-     10
-    ],
-    [
-     "Annotation",
-     10
-    ],
-    [
-     "📖 01 · Getting Started",
-     9
-    ],
-    [
-     "Progress Bar",
-     8
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     6
-    ],
-    [
-     "Alert",
-     6
-    ],
-    [
-     "📝 02 · Changelog",
-     5
-    ]
-   ]
-  },
-  "success-container · Semantic": {
-   "name": "success-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--success-container",
-   "values": {
-    "Light": "success/95",
-    "Dark": "success/20"
-   },
-   "direct": 55,
-   "aliases": [],
-   "layers": 55,
-   "productLayers": 3,
-   "components": [
-    [
-     "(documentation, not a component)",
-     52
-    ],
-    [
-     "Badge",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "📖 01 · Getting Started",
-     14
-    ],
-    [
-     "Colour",
-     12
-    ],
-    [
-     "Badge",
-     8
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     6
-    ],
-    [
-     "📝 02 · Changelog",
-     5
-    ],
-    [
-     "Tone of Voice",
-     4
-    ],
-    [
-     "Alert",
-     4
-    ],
-    [
-     "Radius & Elevation",
-     1
-    ]
-   ]
-  },
-  "on-surface-info · Semantic": {
-   "name": "on-surface-info",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface-info",
-   "values": {
-    "Light": "info/40",
-    "Dark": "info/80"
-   },
-   "direct": 57,
-   "aliases": [],
-   "layers": 57,
-   "productLayers": 11,
-   "components": [
-    [
-     "(documentation, not a component)",
-     46
-    ],
-    [
-     "Jira Annotation",
-     7
-    ],
-    [
-     "Badge",
-     3
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Annotation",
-     15
-    ],
-    [
-     "Badge",
-     11
-    ],
-    [
-     "Colour",
-     10
-    ],
-    [
-     "Iconography",
-     9
-    ],
-    [
-     "📝 02 · Changelog",
-     4
-    ],
-    [
-     "Tone of Voice",
-     3
-    ],
-    [
-     "Alert",
-     3
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     1
-    ]
-   ]
-  },
-  "info-container · Semantic": {
-   "name": "info-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--info-container",
-   "values": {
-    "Light": "info/95",
-    "Dark": "info/20"
-   },
-   "direct": 46,
-   "aliases": [],
-   "layers": 46,
-   "productLayers": 5,
-   "components": [
-    [
-     "(documentation, not a component)",
-     41
-    ],
-    [
-     "Badge",
-     2
-    ],
-    [
-     "Jira Annotation",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     12
-    ],
-    [
-     "Iconography",
-     9
-    ],
-    [
-     "Badge",
-     8
-    ],
-    [
-     "Annotation",
-     5
-    ],
-    [
-     "📝 02 · Changelog",
-     4
-    ],
-    [
-     "Tone of Voice",
-     3
-    ],
-    [
-     "Alert",
-     3
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     1
-    ]
-   ]
-  },
-  "on-surface-warning · Semantic": {
-   "name": "on-surface-warning",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface-warning",
-   "values": {
-    "Light": "warning/40",
-    "Dark": "warning/80"
-   },
-   "direct": 65,
-   "aliases": [],
-   "layers": 65,
-   "productLayers": 6,
-   "components": [
-    [
-     "(documentation, not a component)",
-     59
-    ],
-    [
-     "Badge",
-     3
-    ],
-    [
-     "Progress Bar",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "📝 02 · Changelog",
-     18
-    ],
-    [
-     "Badge",
-     11
-    ],
-    [
-     "Colour",
-     10
-    ],
-    [
-     "📖 01 · Getting Started",
-     7
-    ],
-    [
-     "Progress Bar",
-     7
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     5
-    ],
-    [
-     "Alert",
-     3
-    ],
-    [
-     "Photography",
-     2
-    ]
-   ]
-  },
-  "warning-container · Semantic": {
-   "name": "warning-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--warning-container",
-   "values": {
-    "Light": "warning/95",
-    "Dark": "warning/20"
-   },
-   "direct": 59,
-   "aliases": [],
-   "layers": 59,
-   "productLayers": 3,
-   "components": [
-    [
-     "(documentation, not a component)",
-     56
-    ],
-    [
-     "Badge",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "📝 02 · Changelog",
-     19
-    ],
-    [
-     "Colour",
-     12
-    ],
-    [
-     "Badge",
-     8
-    ],
-    [
-     "📖 01 · Getting Started",
-     7
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     6
-    ],
-    [
-     "Alert",
-     3
-    ],
-    [
-     "Photography",
-     2
-    ],
-    [
-     "Iconography",
-     1
-    ]
-   ]
-  },
-  "on-surface-error · Semantic": {
-   "name": "on-surface-error",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-surface-error",
-   "values": {
-    "Light": "error/40",
-    "Dark": "error/80"
-   },
-   "direct": 219,
-   "aliases": [],
-   "layers": 219,
-   "productLayers": 23,
-   "components": [
-    [
-     "(documentation, not a component)",
-     196
-    ],
-    [
-     "File Uploader",
-     5
-    ],
-    [
-     "Form Field",
-     4
-    ],
-    [
-     "Badge",
-     3
-    ],
-    [
-     "Input",
-     2
-    ],
-    [
-     "Menu Item",
-     2
-    ],
-    [
-     "Progress Bar",
-     2
-    ],
-    [
-     "Search Bar",
-     2
-    ],
-    [
-     "Select",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "File Uploader",
-     22
-    ],
-    [
-     "Tone of Voice",
-     16
-    ],
-    [
-     "Form Field",
-     16
-    ],
-    [
-     "Badge",
-     13
-    ],
-    [
-     "Colour",
-     10
-    ],
-    [
-     "Input",
-     10
-    ],
-    [
-     "Menu Item",
-     9
-    ],
-    [
-     "Progress Bar",
-     9
-    ]
-   ]
-  },
-  "error-container · Semantic": {
-   "name": "error-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--error-container",
-   "values": {
-    "Light": "error/95",
-    "Dark": "error/20"
-   },
-   "direct": 49,
-   "aliases": [],
-   "layers": 49,
-   "productLayers": 3,
-   "components": [
-    [
-     "(documentation, not a component)",
-     46
-    ],
-    [
-     "Badge",
-     2
-    ],
-    [
-     "Alert",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Tone of Voice",
-     12
-    ],
-    [
-     "Colour",
-     12
-    ],
-    [
-     "📖 01 · Getting Started",
-     10
-    ],
-    [
-     "Badge",
-     8
-    ],
-    [
-     "Alert",
-     4
-    ],
-    [
-     "Radius & Elevation",
-     1
-    ],
-    [
-     "Iconography",
-     1
-    ],
-    [
-     "Photography",
-     1
-    ]
-   ]
-  },
-  "transparent · Semantic": {
-   "name": "transparent",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--transparent",
-   "values": {
-    "Light": "#00000000",
-    "Dark": "#00000000"
-   },
-   "direct": 92,
-   "aliases": [],
-   "layers": 92,
-   "productLayers": 15,
-   "components": [
-    [
-     "(documentation, not a component)",
-     77
-    ],
-    [
-     "Button",
-     6
-    ],
-    [
-     "Tab",
-     4
-    ],
-    [
-     "File Uploader",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Navigation Bar",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     34
-    ],
-    [
-     "Tab",
-     15
-    ],
-    [
-     "Colour",
-     6
-    ],
-    [
-     "Empty State",
-     5
-    ],
-    [
-     "Modal",
-     5
-    ],
-    [
-     "Navigation Bar",
-     5
-    ],
-    [
-     "Radius & Elevation",
-     4
-    ],
-    [
-     "File Uploader",
-     4
-    ]
-   ]
-  },
   "neutral/925 · Primitives": {
    "name": "neutral/925",
    "collection": "Primitives",
@@ -8786,227 +6568,6 @@
     ]
    ]
   },
-  "inverse-outline · Semantic": {
-   "name": "inverse-outline",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-outline",
-   "values": {
-    "Light": "brand/milkyway",
-    "Dark": "brand/midnight"
-   },
-   "direct": 0,
-   "aliases": [
-    "ctx/focus",
-    "ctx/outline"
-   ],
-   "layers": 57,
-   "productLayers": 10,
-   "components": [
-    [
-     "(documentation, not a component)",
-     47
-    ],
-    [
-     "Button",
-     7
-    ],
-    [
-     "File Uploader",
-     1
-    ],
-    [
-     "Navigation Bar",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     37
-    ],
-    [
-     "Colour",
-     6
-    ],
-    [
-     "File Uploader",
-     4
-    ],
-    [
-     "Navigation Bar",
-     4
-    ],
-    [
-     "Section / Let's Connect",
-     3
-    ],
-    [
-     "Page rhythm",
-     2
-    ],
-    [
-     "Tooltip",
-     1
-    ]
-   ]
-  },
-  "inverse-primary · Semantic": {
-   "name": "inverse-primary",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-primary",
-   "values": {
-    "Light": "brand/milkyway",
-    "Dark": "brand/midnight"
-   },
-   "direct": 8,
-   "aliases": [
-    "ctx/primary"
-   ],
-   "layers": 75,
-   "productLayers": 9,
-   "components": [
-    [
-     "(documentation, not a component)",
-     66
-    ],
-    [
-     "Button",
-     5
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Overview Card",
-     1
-    ],
-    [
-     "Jira Annotation",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     29
-    ],
-    [
-     "Colour",
-     14
-    ],
-    [
-     "📖 01 · Getting Started",
-     4
-    ],
-    [
-     "Tone of Voice",
-     4
-    ],
-    [
-     "Empty State",
-     4
-    ],
-    [
-     "Modal",
-     4
-    ],
-    [
-     "Overview",
-     3
-    ],
-    [
-     "Spacing, Grid & Layout",
-     2
-    ]
-   ]
-  },
-  "inverse-on-primary · Semantic": {
-   "name": "inverse-on-primary",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-on-primary",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/milkyway"
-   },
-   "direct": 8,
-   "aliases": [
-    "ctx/on-primary"
-   ],
-   "layers": 184,
-   "productLayers": 26,
-   "components": [
-    [
-     "(documentation, not a component)",
-     158
-    ],
-    [
-     "Button",
-     18
-    ],
-    [
-     "Empty State",
-     2
-    ],
-    [
-     "Modal",
-     2
-    ],
-    [
-     "Overview Card",
-     2
-    ],
-    [
-     "Jira Annotation",
-     2
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     98
-    ],
-    [
-     "Colour",
-     20
-    ],
-    [
-     "📖 01 · Getting Started",
-     8
-    ],
-    [
-     "Tone of Voice",
-     8
-    ],
-    [
-     "Empty State",
-     8
-    ],
-    [
-     "Modal",
-     8
-    ],
-    [
-     "Overview",
-     6
-    ],
-    [
-     "Spacing, Grid & Layout",
-     4
-    ]
-   ]
-  },
   "border-width/field · Dimension": {
    "name": "border-width/field",
    "collection": "Dimension",
@@ -9221,200 +6782,6 @@
     ]
    ]
   },
-  "on-accent-container · Semantic": {
-   "name": "on-accent-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-accent-container",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/midnight"
-   },
-   "direct": 197,
-   "aliases": [],
-   "layers": 197,
-   "productLayers": 29,
-   "components": [
-    [
-     "(documentation, not a component)",
-     168
-    ],
-    [
-     "Avatar",
-     12
-    ],
-    [
-     "Overview Card",
-     11
-    ],
-    [
-     "Team Card",
-     5
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     48
-    ],
-    [
-     "Avatar",
-     40
-    ],
-    [
-     "Group Cards",
-     36
-    ],
-    [
-     "Overview",
-     33
-    ],
-    [
-     "📝 02 · Changelog",
-     13
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     11
-    ],
-    [
-     "📖 01 · Getting Started",
-     4
-    ],
-    [
-     "Spacing, Grid & Layout",
-     4
-    ]
-   ]
-  },
-  "surface-container-highest · Semantic": {
-   "name": "surface-container-highest",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface-container-highest",
-   "values": {
-    "Light": "neutral/200",
-    "Dark": "neutral/800"
-   },
-   "direct": 41,
-   "aliases": [],
-   "layers": 41,
-   "productLayers": 4,
-   "components": [
-    [
-     "(documentation, not a component)",
-     37
-    ],
-    [
-     "Skeleton",
-     4
-    ]
-   ],
-   "pages": [
-    [
-     "Skeleton",
-     38
-    ],
-    [
-     "Colour",
-     2
-    ],
-    [
-     "⚛️ 05 · Components: Atoms",
-     1
-    ]
-   ]
-  },
-  "outline-medium · Semantic": {
-   "name": "outline-medium",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--outline-medium",
-   "values": {
-    "Light": "neutral/650",
-    "Dark": "neutral/600"
-   },
-   "direct": 54,
-   "aliases": [],
-   "layers": 54,
-   "productLayers": 12,
-   "components": [
-    [
-     "(documentation, not a component)",
-     42
-    ],
-    [
-     "Section / Full Width",
-     3
-    ],
-    [
-     "Search Bar",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "File Uploader",
-     1
-    ],
-    [
-     "Inline Edit",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Jira Annotation",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Section / Full Width",
-     10
-    ],
-    [
-     "Section / Showcase",
-     7
-    ],
-    [
-     "Search Bar",
-     6
-    ],
-    [
-     "Code Block",
-     5
-    ],
-    [
-     "File Uploader",
-     5
-    ],
-    [
-     "Empty State",
-     5
-    ],
-    [
-     "Inline Edit",
-     3
-    ],
-    [
-     "Annotation",
-     3
-    ]
-   ]
-  },
   "radius/surface · Dimension": {
    "name": "radius/surface",
    "collection": "Dimension",
@@ -9470,84 +6837,6 @@
     [
      "🧪 06 · Components: Molecules",
      2
-    ]
-   ]
-  },
-  "surface-container-high · Semantic": {
-   "name": "surface-container-high",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface-container-high",
-   "values": {
-    "Light": "neutral/100",
-    "Dark": "neutral/850"
-   },
-   "direct": 30,
-   "aliases": [],
-   "layers": 30,
-   "productLayers": 7,
-   "components": [
-    [
-     "(documentation, not a component)",
-     23
-    ],
-    [
-     "Menu Item",
-     2
-    ],
-    [
-     "Inline Edit",
-     1
-    ],
-    [
-     "Accordion Item",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Table",
-     1
-    ],
-    [
-     "Table Row",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Menu Item",
-     7
-    ],
-    [
-     "Colour",
-     6
-    ],
-    [
-     "Table",
-     4
-    ],
-    [
-     "Inline Edit",
-     3
-    ],
-    [
-     "Side Nav Item",
-     3
-    ],
-    [
-     "Accordion Item",
-     2
-    ],
-    [
-     "Table Row",
-     2
-    ],
-    [
-     "Combobox",
-     1
     ]
    ]
   },
@@ -9801,31 +7090,18 @@
    "aliases": [
     "ctx/on-surface-variant",
     "inverse-on-surface-variant",
-    "on-surface-placeholder",
-    "on-surface-variant"
+    "on-surface-placeholder"
    ],
-   "layers": 2714,
-   "productLayers": 146,
+   "layers": 372,
+   "productLayers": 77,
    "components": [
     [
      "(documentation, not a component)",
-     2568
-    ],
-    [
-     "Form Field",
-     18
+     295
     ],
     [
      "Overview Card",
      14
-    ],
-    [
-     "Search Bar",
-     12
-    ],
-    [
-     "Jira Annotation",
-     11
     ],
     [
      "Section / Columns",
@@ -9836,27 +7112,19 @@
      8
     ],
     [
-     ".Slider / In use demo",
-     6
+     "Form Field",
+     8
     ],
     [
-     "File Uploader",
-     6
-    ],
-    [
-     "Team Card",
-     5
-    ],
-    [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
+     "Search Bar",
+     8
     ],
     [
      "Select",
+     5
+    ],
+    [
+     "Team Card",
      5
     ],
     [
@@ -9864,23 +7132,7 @@
      4
     ],
     [
-     "Breadcrumb Item",
-     4
-    ],
-    [
-     "Menu Item",
-     4
-    ],
-    [
-     "Tab",
-     4
-    ],
-    [
-     "Table Row",
-     4
-    ],
-    [
-     "Section / Full Width",
+     "Combobox",
      3
     ],
     [
@@ -9888,7 +7140,7 @@
      3
     ],
     [
-     "Combobox",
+     "Section / Full Width",
      3
     ],
     [
@@ -9904,62 +7156,42 @@
      2
     ],
     [
-     "Drawer",
-     2
-    ],
-    [
-     "Stat Card",
-     1
-    ],
-    [
-     "Accordion Item",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
      "Code Block",
      1
     ]
    ],
    "pages": [
     [
-     "Colour",
-     358
-    ],
-    [
-     "📝 02 · Changelog",
-     126
-    ],
-    [
-     "Form Field",
-     105
-    ],
-    [
      "Group Cards",
-     95
+     42
+    ],
+    [
+     "Overview",
+     42
     ],
     [
      "Button",
-     84
+     30
     ],
     [
-     "Search Bar",
-     80
+     "Section / Columns",
+     30
+    ],
+    [
+     "Colour",
+     29
     ],
     [
      "Input",
-     71
+     27
     ],
     [
-     "Select",
-     70
+     "Form Field",
+     26
+    ],
+    [
+     "Search Bar",
+     25
     ]
    ]
   },
@@ -10335,362 +7567,6 @@
     ]
    ]
   },
-  "accent-red-container · Semantic": {
-   "name": "accent-red-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--accent-red-container",
-   "values": {
-    "Light": "accent/red-soft",
-    "Dark": "accent/red-soft"
-   },
-   "direct": 40,
-   "aliases": [],
-   "layers": 40,
-   "productLayers": 6,
-   "components": [
-    [
-     "(documentation, not a component)",
-     34
-    ],
-    [
-     "Avatar",
-     3
-    ],
-    [
-     "Overview Card",
-     2
-    ],
-    [
-     "Team Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     10
-    ],
-    [
-     "Avatar",
-     9
-    ],
-    [
-     "Group Cards",
-     7
-    ],
-    [
-     "Overview",
-     6
-    ],
-    [
-     "📝 02 · Changelog",
-     2
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     2
-    ],
-    [
-     "📖 01 · Getting Started",
-     1
-    ],
-    [
-     "🎨 04 · Foundations",
-     1
-    ]
-   ]
-  },
-  "accent-purple-container · Semantic": {
-   "name": "accent-purple-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--accent-purple-container",
-   "values": {
-    "Light": "accent/purple-soft",
-    "Dark": "accent/purple-soft"
-   },
-   "direct": 43,
-   "aliases": [],
-   "layers": 43,
-   "productLayers": 6,
-   "components": [
-    [
-     "(documentation, not a component)",
-     37
-    ],
-    [
-     "Avatar",
-     3
-    ],
-    [
-     "Overview Card",
-     2
-    ],
-    [
-     "Team Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     10
-    ],
-    [
-     "Avatar",
-     10
-    ],
-    [
-     "Group Cards",
-     7
-    ],
-    [
-     "Overview",
-     6
-    ],
-    [
-     "📝 02 · Changelog",
-     3
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     3
-    ],
-    [
-     "📖 01 · Getting Started",
-     1
-    ],
-    [
-     "🎨 04 · Foundations",
-     1
-    ]
-   ]
-  },
-  "accent-blue-container · Semantic": {
-   "name": "accent-blue-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--accent-blue-container",
-   "values": {
-    "Light": "accent/blue-soft",
-    "Dark": "accent/blue-soft"
-   },
-   "direct": 94,
-   "aliases": [],
-   "layers": 94,
-   "productLayers": 11,
-   "components": [
-    [
-     "(documentation, not a component)",
-     83
-    ],
-    [
-     "Overview Card",
-     5
-    ],
-    [
-     "Avatar",
-     3
-    ],
-    [
-     "Team Card",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Spacing, Grid & Layout",
-     23
-    ],
-    [
-     "Group Cards",
-     20
-    ],
-    [
-     "Overview",
-     15
-    ],
-    [
-     "Avatar",
-     11
-    ],
-    [
-     "Colour",
-     10
-    ],
-    [
-     "📝 02 · Changelog",
-     5
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     3
-    ],
-    [
-     "Skeleton",
-     2
-    ]
-   ]
-  },
-  "accent-stone-container · Semantic": {
-   "name": "accent-stone-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--accent-stone-container",
-   "values": {
-    "Light": "accent/stone-soft",
-    "Dark": "accent/stone-soft"
-   },
-   "direct": 49,
-   "aliases": [],
-   "layers": 49,
-   "productLayers": 6,
-   "components": [
-    [
-     "(documentation, not a component)",
-     43
-    ],
-    [
-     "Avatar",
-     3
-    ],
-    [
-     "Overview Card",
-     2
-    ],
-    [
-     "Team Card",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     10
-    ],
-    [
-     "Avatar",
-     10
-    ],
-    [
-     "📝 02 · Changelog",
-     7
-    ],
-    [
-     "Group Cards",
-     7
-    ],
-    [
-     "Overview",
-     6
-    ],
-    [
-     "🤝 03 · Contribution & Governance",
-     3
-    ],
-    [
-     "Iconography",
-     2
-    ],
-    [
-     "📖 01 · Getting Started",
-     1
-    ]
-   ]
-  },
-  "focus · Semantic": {
-   "name": "focus",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--focus",
-   "values": {
-    "Light": "brand/midnight",
-    "Dark": "brand/milkyway"
-   },
-   "direct": 47,
-   "aliases": [
-    "ctx/focus"
-   ],
-   "layers": 62,
-   "productLayers": 17,
-   "components": [
-    [
-     "(documentation, not a component)",
-     45
-    ],
-    [
-     "Button",
-     3
-    ],
-    [
-     "Checkbox",
-     3
-    ],
-    [
-     "Input",
-     2
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
-     "Toggle",
-     2
-    ],
-    [
-     "Form Field",
-     2
-    ],
-    [
-     "Select",
-     2
-    ],
-    [
-     "Slider",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     15
-    ],
-    [
-     "Checkbox",
-     9
-    ],
-    [
-     "Select",
-     7
-    ],
-    [
-     "Input",
-     6
-    ],
-    [
-     "Radio button",
-     6
-    ],
-    [
-     "Toggle",
-     6
-    ],
-    [
-     "Form Field",
-     6
-    ],
-    [
-     "Slider",
-     3
-    ]
-   ]
-  },
   "border-width/focus · Dimension": {
    "name": "border-width/focus",
    "collection": "Dimension",
@@ -10774,286 +7650,6 @@
     [
      "Slider",
      3
-    ]
-   ]
-  },
-  "inverse-on-surface-variant · Semantic": {
-   "name": "inverse-on-surface-variant",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-on-surface-variant",
-   "values": {
-    "Light": "neutral/500",
-    "Dark": "neutral/750"
-   },
-   "direct": 78,
-   "aliases": [
-    "ctx/on-surface-variant"
-   ],
-   "layers": 234,
-   "productLayers": 45,
-   "components": [
-    [
-     "(documentation, not a component)",
-     189
-    ],
-    [
-     "Overview Card",
-     14
-    ],
-    [
-     "Section / Columns",
-     9
-    ],
-    [
-     "Team Card",
-     5
-    ],
-    [
-     "Footer",
-     4
-    ],
-    [
-     "Section / Full Width",
-     3
-    ],
-    [
-     "Toast",
-     3
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Code Block",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Group Cards",
-     42
-    ],
-    [
-     "Overview",
-     42
-    ],
-    [
-     "Section / Columns",
-     30
-    ],
-    [
-     "Button",
-     30
-    ],
-    [
-     "Footer",
-     13
-    ],
-    [
-     "Section / Full Width",
-     13
-    ],
-    [
-     "Toast",
-     11
-    ],
-    [
-     "Page rhythm",
-     9
-    ]
-   ]
-  },
-  "primary-hover · Semantic": {
-   "name": "primary-hover",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--primary-hover",
-   "values": {
-    "Light": "neutral/850",
-    "Dark": "neutral/200"
-   },
-   "direct": 12,
-   "aliases": [
-    "ctx/primary-hover"
-   ],
-   "layers": 28,
-   "productLayers": 7,
-   "components": [
-    [
-     "(documentation, not a component)",
-     21
-    ],
-    [
-     "Button",
-     3
-    ],
-    [
-     "Checkbox",
-     2
-    ],
-    [
-     "Slider",
-     1
-    ],
-    [
-     "Toggle",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     15
-    ],
-    [
-     "Checkbox",
-     6
-    ],
-    [
-     "Slider",
-     3
-    ],
-    [
-     "Toggle",
-     3
-    ],
-    [
-     "📝 02 · Changelog",
-     1
-    ]
-   ]
-  },
-  "inverse-primary-hover · Semantic": {
-   "name": "inverse-primary-hover",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-primary-hover",
-   "values": {
-    "Light": "neutral/200",
-    "Dark": "neutral/850"
-   },
-   "direct": 0,
-   "aliases": [
-    "ctx/primary-hover"
-   ],
-   "layers": 16,
-   "productLayers": 3,
-   "components": [
-    [
-     "(documentation, not a component)",
-     13
-    ],
-    [
-     "Button",
-     3
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     15
-    ],
-    [
-     "📝 02 · Changelog",
-     1
-    ]
-   ]
-  },
-  "primary-pressed · Semantic": {
-   "name": "primary-pressed",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--primary-pressed",
-   "values": {
-    "Light": "neutral/800",
-    "Dark": "neutral/400"
-   },
-   "direct": 12,
-   "aliases": [
-    "ctx/primary-pressed"
-   ],
-   "layers": 17,
-   "productLayers": 5,
-   "components": [
-    [
-     "(documentation, not a component)",
-     12
-    ],
-    [
-     "Checkbox",
-     2
-    ],
-    [
-     "Button",
-     1
-    ],
-    [
-     "Slider",
-     1
-    ],
-    [
-     "Toggle",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Checkbox",
-     6
-    ],
-    [
-     "Button",
-     5
-    ],
-    [
-     "Slider",
-     3
-    ],
-    [
-     "Toggle",
-     3
-    ]
-   ]
-  },
-  "inverse-primary-pressed · Semantic": {
-   "name": "inverse-primary-pressed",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--inverse-primary-pressed",
-   "values": {
-    "Light": "neutral/400",
-    "Dark": "neutral/800"
-   },
-   "direct": 0,
-   "aliases": [
-    "ctx/primary-pressed"
-   ],
-   "layers": 5,
-   "productLayers": 1,
-   "components": [
-    [
-     "(documentation, not a component)",
-     4
-    ],
-    [
-     "Button",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Button",
-     5
     ]
    ]
   },
@@ -11770,142 +8366,6 @@
    "productLayers": 0,
    "components": [],
    "pages": []
-  },
-  "surface-hover · Semantic": {
-   "name": "surface-hover",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface-hover",
-   "values": {
-    "Light": "neutral/200",
-    "Dark": "neutral/850"
-   },
-   "direct": 41,
-   "aliases": [],
-   "layers": 41,
-   "productLayers": 13,
-   "components": [
-    [
-     "(documentation, not a component)",
-     28
-    ],
-    [
-     "Input",
-     2
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
-     "Form Field",
-     2
-    ],
-    [
-     "Search Bar",
-     2
-    ],
-    [
-     "Select",
-     2
-    ],
-    [
-     "Checkbox",
-     1
-    ],
-    [
-     "Toggle",
-     1
-    ],
-    [
-     "Combobox",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Input",
-     6
-    ],
-    [
-     "Radio button",
-     6
-    ],
-    [
-     "Form Field",
-     6
-    ],
-    [
-     "Search Bar",
-     6
-    ],
-    [
-     "Select",
-     6
-    ],
-    [
-     "Checkbox",
-     3
-    ],
-    [
-     "Toggle",
-     3
-    ],
-    [
-     "Combobox",
-     3
-    ]
-   ]
-  },
-  "surface-pressed · Semantic": {
-   "name": "surface-pressed",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--surface-pressed",
-   "values": {
-    "Light": "neutral/400",
-    "Dark": "neutral/800"
-   },
-   "direct": 14,
-   "aliases": [],
-   "layers": 14,
-   "productLayers": 4,
-   "components": [
-    [
-     "(documentation, not a component)",
-     10
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
-     "Checkbox",
-     1
-    ],
-    [
-     "Toggle",
-     1
-    ]
-   ],
-   "pages": [
-    [
-     "Radio button",
-     6
-    ],
-    [
-     "Checkbox",
-     3
-    ],
-    [
-     "Toggle",
-     3
-    ],
-    [
-     "Colour",
-     2
-    ]
-   ]
   },
   "error/10 · Primitives": {
    "name": "error/10",
@@ -12835,326 +9295,6 @@
     ]
    ]
   },
-  "on-error · Semantic": {
-   "name": "on-error",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-error",
-   "values": {
-    "Light": "brand/white",
-    "Dark": "brand/white"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "on-error-container · Semantic": {
-   "name": "on-error-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-error-container",
-   "values": {
-    "Light": "error/30",
-    "Dark": "error/90"
-   },
-   "direct": 13,
-   "aliases": [],
-   "layers": 13,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     13
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ],
-    [
-     "📖 01 · Getting Started",
-     5
-    ]
-   ]
-  },
-  "on-warning · Semantic": {
-   "name": "on-warning",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-warning",
-   "values": {
-    "Light": "brand/white",
-    "Dark": "brand/white"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "on-warning-container · Semantic": {
-   "name": "on-warning-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-warning-container",
-   "values": {
-    "Light": "warning/30",
-    "Dark": "warning/90"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "on-success · Semantic": {
-   "name": "on-success",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-success",
-   "values": {
-    "Light": "brand/white",
-    "Dark": "brand/white"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "on-success-container · Semantic": {
-   "name": "on-success-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-success-container",
-   "values": {
-    "Light": "success/30",
-    "Dark": "success/90"
-   },
-   "direct": 13,
-   "aliases": [],
-   "layers": 13,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     13
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ],
-    [
-     "📖 01 · Getting Started",
-     5
-    ]
-   ]
-  },
-  "on-info · Semantic": {
-   "name": "on-info",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-info",
-   "values": {
-    "Light": "brand/white",
-    "Dark": "brand/white"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "on-info-container · Semantic": {
-   "name": "on-info-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-info-container",
-   "values": {
-    "Light": "info/30",
-    "Dark": "info/90"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "error · Semantic": {
-   "name": "error",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--error",
-   "values": {
-    "Light": "error/40",
-    "Dark": "error/40"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "warning · Semantic": {
-   "name": "warning",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--warning",
-   "values": {
-    "Light": "warning/40",
-    "Dark": "warning/40"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "success · Semantic": {
-   "name": "success",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--success",
-   "values": {
-    "Light": "success/40",
-    "Dark": "success/40"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "info · Semantic": {
-   "name": "info",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--info",
-   "values": {
-    "Light": "info/40",
-    "Dark": "info/40"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
   "type-size/13 · Accessibility": {
    "name": "type-size/13",
    "collection": "Accessibility",
@@ -13760,10 +9900,6 @@
      5
     ],
     [
-     "Section / Full Width",
-     3
-    ],
-    [
      "File Uploader",
      3
     ],
@@ -13772,24 +9908,16 @@
      3
     ],
     [
-     "Section / Showcase",
-     2
+     "Section / Full Width",
+     3
     ],
     [
      "Section / Quote",
      2
     ],
     [
-     "Accordion Item",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
+     "Section / Showcase",
+     2
     ],
     [
      "Key Stakeholders Card",
@@ -13801,6 +9929,18 @@
     ],
     [
      "Side Navigation",
+     1
+    ],
+    [
+     "Accordion Item",
+     1
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
      1
     ]
    ],
@@ -19188,6 +15328,3814 @@
     [
      "Search and results",
      1
+    ]
+   ]
+  },
+  "accent-red-container · Semantic": {
+   "name": "accent-red-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--accent-red-container",
+   "values": {
+    "Light": "accent/red-soft",
+    "Dark": "accent/red-soft"
+   },
+   "direct": 40,
+   "aliases": [],
+   "layers": 40,
+   "productLayers": 6,
+   "components": [
+    [
+     "(documentation, not a component)",
+     34
+    ],
+    [
+     "Avatar",
+     3
+    ],
+    [
+     "Overview Card",
+     2
+    ],
+    [
+     "Team Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Avatar",
+     9
+    ],
+    [
+     "Group Cards",
+     7
+    ],
+    [
+     "Overview",
+     6
+    ],
+    [
+     "📝 02 · Changelog",
+     2
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     2
+    ],
+    [
+     "📖 01 · Getting Started",
+     1
+    ],
+    [
+     "🎨 04 · Foundations",
+     1
+    ]
+   ]
+  },
+  "accent-purple-container · Semantic": {
+   "name": "accent-purple-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--accent-purple-container",
+   "values": {
+    "Light": "accent/purple-soft",
+    "Dark": "accent/purple-soft"
+   },
+   "direct": 43,
+   "aliases": [],
+   "layers": 43,
+   "productLayers": 6,
+   "components": [
+    [
+     "(documentation, not a component)",
+     37
+    ],
+    [
+     "Avatar",
+     3
+    ],
+    [
+     "Overview Card",
+     2
+    ],
+    [
+     "Team Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Avatar",
+     10
+    ],
+    [
+     "Group Cards",
+     7
+    ],
+    [
+     "Overview",
+     6
+    ],
+    [
+     "📝 02 · Changelog",
+     3
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     3
+    ],
+    [
+     "📖 01 · Getting Started",
+     1
+    ],
+    [
+     "🎨 04 · Foundations",
+     1
+    ]
+   ]
+  },
+  "accent-blue-container · Semantic": {
+   "name": "accent-blue-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--accent-blue-container",
+   "values": {
+    "Light": "accent/blue-soft",
+    "Dark": "accent/blue-soft"
+   },
+   "direct": 94,
+   "aliases": [],
+   "layers": 94,
+   "productLayers": 11,
+   "components": [
+    [
+     "(documentation, not a component)",
+     83
+    ],
+    [
+     "Overview Card",
+     5
+    ],
+    [
+     "Avatar",
+     3
+    ],
+    [
+     "Team Card",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Spacing, Grid & Layout",
+     23
+    ],
+    [
+     "Group Cards",
+     20
+    ],
+    [
+     "Overview",
+     15
+    ],
+    [
+     "Avatar",
+     11
+    ],
+    [
+     "Colour",
+     10
+    ],
+    [
+     "📝 02 · Changelog",
+     5
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     3
+    ],
+    [
+     "Skeleton",
+     2
+    ]
+   ]
+  },
+  "accent-stone-container · Semantic": {
+   "name": "accent-stone-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--accent-stone-container",
+   "values": {
+    "Light": "accent/stone-soft",
+    "Dark": "accent/stone-soft"
+   },
+   "direct": 49,
+   "aliases": [],
+   "layers": 49,
+   "productLayers": 6,
+   "components": [
+    [
+     "(documentation, not a component)",
+     43
+    ],
+    [
+     "Avatar",
+     3
+    ],
+    [
+     "Overview Card",
+     2
+    ],
+    [
+     "Team Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Avatar",
+     10
+    ],
+    [
+     "📝 02 · Changelog",
+     7
+    ],
+    [
+     "Group Cards",
+     7
+    ],
+    [
+     "Overview",
+     6
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     3
+    ],
+    [
+     "Iconography",
+     2
+    ],
+    [
+     "📖 01 · Getting Started",
+     1
+    ]
+   ]
+  },
+  "focus · Semantic": {
+   "name": "focus",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--focus",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/milkyway"
+   },
+   "direct": 47,
+   "aliases": [
+    "ctx/focus"
+   ],
+   "layers": 62,
+   "productLayers": 17,
+   "components": [
+    [
+     "(documentation, not a component)",
+     45
+    ],
+    [
+     "Button",
+     3
+    ],
+    [
+     "Checkbox",
+     3
+    ],
+    [
+     "Input",
+     2
+    ],
+    [
+     "Radio",
+     2
+    ],
+    [
+     "Toggle",
+     2
+    ],
+    [
+     "Form Field",
+     2
+    ],
+    [
+     "Select",
+     2
+    ],
+    [
+     "Slider",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     15
+    ],
+    [
+     "Checkbox",
+     9
+    ],
+    [
+     "Select",
+     7
+    ],
+    [
+     "Input",
+     6
+    ],
+    [
+     "Radio button",
+     6
+    ],
+    [
+     "Toggle",
+     6
+    ],
+    [
+     "Form Field",
+     6
+    ],
+    [
+     "Slider",
+     3
+    ]
+   ]
+  },
+  "primary-hover · Semantic": {
+   "name": "primary-hover",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--primary-hover",
+   "values": {
+    "Light": "neutral/850",
+    "Dark": "neutral/200"
+   },
+   "direct": 12,
+   "aliases": [
+    "ctx/primary-hover"
+   ],
+   "layers": 28,
+   "productLayers": 7,
+   "components": [
+    [
+     "(documentation, not a component)",
+     21
+    ],
+    [
+     "Button",
+     3
+    ],
+    [
+     "Checkbox",
+     2
+    ],
+    [
+     "Slider",
+     1
+    ],
+    [
+     "Toggle",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     15
+    ],
+    [
+     "Checkbox",
+     6
+    ],
+    [
+     "Slider",
+     3
+    ],
+    [
+     "Toggle",
+     3
+    ],
+    [
+     "📝 02 · Changelog",
+     1
+    ]
+   ]
+  },
+  "inverse-primary-hover · Semantic": {
+   "name": "inverse-primary-hover",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-primary-hover",
+   "values": {
+    "Light": "neutral/200",
+    "Dark": "neutral/850"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/primary-hover"
+   ],
+   "layers": 16,
+   "productLayers": 3,
+   "components": [
+    [
+     "(documentation, not a component)",
+     13
+    ],
+    [
+     "Button",
+     3
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     15
+    ],
+    [
+     "📝 02 · Changelog",
+     1
+    ]
+   ]
+  },
+  "inverse-on-surface-variant · Semantic": {
+   "name": "inverse-on-surface-variant",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-on-surface-variant",
+   "values": {
+    "Light": "neutral/500",
+    "Dark": "neutral/750"
+   },
+   "direct": 78,
+   "aliases": [
+    "ctx/on-surface-variant"
+   ],
+   "layers": 234,
+   "productLayers": 45,
+   "components": [
+    [
+     "(documentation, not a component)",
+     189
+    ],
+    [
+     "Overview Card",
+     14
+    ],
+    [
+     "Section / Columns",
+     9
+    ],
+    [
+     "Team Card",
+     5
+    ],
+    [
+     "Footer",
+     4
+    ],
+    [
+     "Toast",
+     3
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Code Block",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Group Cards",
+     42
+    ],
+    [
+     "Overview",
+     42
+    ],
+    [
+     "Button",
+     30
+    ],
+    [
+     "Section / Columns",
+     30
+    ],
+    [
+     "Footer",
+     13
+    ],
+    [
+     "Section / Full Width",
+     13
+    ],
+    [
+     "Toast",
+     11
+    ],
+    [
+     "Page rhythm",
+     9
+    ]
+   ]
+  },
+  "primary-pressed · Semantic": {
+   "name": "primary-pressed",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--primary-pressed",
+   "values": {
+    "Light": "neutral/800",
+    "Dark": "neutral/400"
+   },
+   "direct": 12,
+   "aliases": [
+    "ctx/primary-pressed"
+   ],
+   "layers": 17,
+   "productLayers": 5,
+   "components": [
+    [
+     "(documentation, not a component)",
+     12
+    ],
+    [
+     "Checkbox",
+     2
+    ],
+    [
+     "Button",
+     1
+    ],
+    [
+     "Slider",
+     1
+    ],
+    [
+     "Toggle",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Checkbox",
+     6
+    ],
+    [
+     "Button",
+     5
+    ],
+    [
+     "Slider",
+     3
+    ],
+    [
+     "Toggle",
+     3
+    ]
+   ]
+  },
+  "inverse-primary-pressed · Semantic": {
+   "name": "inverse-primary-pressed",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-primary-pressed",
+   "values": {
+    "Light": "neutral/400",
+    "Dark": "neutral/800"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/primary-pressed"
+   ],
+   "layers": 5,
+   "productLayers": 1,
+   "components": [
+    [
+     "(documentation, not a component)",
+     4
+    ],
+    [
+     "Button",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     5
+    ]
+   ]
+  },
+  "surface-hover · Semantic": {
+   "name": "surface-hover",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface-hover",
+   "values": {
+    "Light": "neutral/200",
+    "Dark": "neutral/850"
+   },
+   "direct": 41,
+   "aliases": [],
+   "layers": 41,
+   "productLayers": 13,
+   "components": [
+    [
+     "(documentation, not a component)",
+     28
+    ],
+    [
+     "Input",
+     2
+    ],
+    [
+     "Radio",
+     2
+    ],
+    [
+     "Form Field",
+     2
+    ],
+    [
+     "Search Bar",
+     2
+    ],
+    [
+     "Select",
+     2
+    ],
+    [
+     "Checkbox",
+     1
+    ],
+    [
+     "Toggle",
+     1
+    ],
+    [
+     "Combobox",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Input",
+     6
+    ],
+    [
+     "Radio button",
+     6
+    ],
+    [
+     "Form Field",
+     6
+    ],
+    [
+     "Search Bar",
+     6
+    ],
+    [
+     "Select",
+     6
+    ],
+    [
+     "Checkbox",
+     3
+    ],
+    [
+     "Toggle",
+     3
+    ],
+    [
+     "Combobox",
+     3
+    ]
+   ]
+  },
+  "surface-pressed · Semantic": {
+   "name": "surface-pressed",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface-pressed",
+   "values": {
+    "Light": "neutral/400",
+    "Dark": "neutral/800"
+   },
+   "direct": 14,
+   "aliases": [],
+   "layers": 14,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     10
+    ],
+    [
+     "Radio",
+     2
+    ],
+    [
+     "Checkbox",
+     1
+    ],
+    [
+     "Toggle",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Radio button",
+     6
+    ],
+    [
+     "Checkbox",
+     3
+    ],
+    [
+     "Toggle",
+     3
+    ],
+    [
+     "Colour",
+     2
+    ]
+   ]
+  },
+  "on-error · Semantic": {
+   "name": "on-error",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-error",
+   "values": {
+    "Light": "brand/white",
+    "Dark": "brand/white"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "on-error-container · Semantic": {
+   "name": "on-error-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-error-container",
+   "values": {
+    "Light": "error/30",
+    "Dark": "error/90"
+   },
+   "direct": 13,
+   "aliases": [],
+   "layers": 13,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     13
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ],
+    [
+     "📖 01 · Getting Started",
+     5
+    ]
+   ]
+  },
+  "on-warning · Semantic": {
+   "name": "on-warning",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-warning",
+   "values": {
+    "Light": "brand/white",
+    "Dark": "brand/white"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "on-warning-container · Semantic": {
+   "name": "on-warning-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-warning-container",
+   "values": {
+    "Light": "warning/30",
+    "Dark": "warning/90"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "on-success · Semantic": {
+   "name": "on-success",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-success",
+   "values": {
+    "Light": "brand/white",
+    "Dark": "brand/white"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "on-success-container · Semantic": {
+   "name": "on-success-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-success-container",
+   "values": {
+    "Light": "success/30",
+    "Dark": "success/90"
+   },
+   "direct": 13,
+   "aliases": [],
+   "layers": 13,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     13
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ],
+    [
+     "📖 01 · Getting Started",
+     5
+    ]
+   ]
+  },
+  "on-info · Semantic": {
+   "name": "on-info",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-info",
+   "values": {
+    "Light": "brand/white",
+    "Dark": "brand/white"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "on-info-container · Semantic": {
+   "name": "on-info-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-info-container",
+   "values": {
+    "Light": "info/30",
+    "Dark": "info/90"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "error · Semantic": {
+   "name": "error",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--error",
+   "values": {
+    "Light": "error/40",
+    "Dark": "error/40"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "warning · Semantic": {
+   "name": "warning",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--warning",
+   "values": {
+    "Light": "warning/40",
+    "Dark": "warning/40"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "success · Semantic": {
+   "name": "success",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--success",
+   "values": {
+    "Light": "success/40",
+    "Dark": "success/40"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "info · Semantic": {
+   "name": "info",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--info",
+   "values": {
+    "Light": "info/40",
+    "Dark": "info/40"
+   },
+   "direct": 8,
+   "aliases": [],
+   "layers": 8,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     8
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     8
+    ]
+   ]
+  },
+  "inverse-outline · Semantic": {
+   "name": "inverse-outline",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-outline",
+   "values": {
+    "Light": "brand/milkyway",
+    "Dark": "brand/midnight"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/focus",
+    "ctx/outline"
+   ],
+   "layers": 57,
+   "productLayers": 10,
+   "components": [
+    [
+     "(documentation, not a component)",
+     47
+    ],
+    [
+     "Button",
+     7
+    ],
+    [
+     "File Uploader",
+     1
+    ],
+    [
+     "Navigation Bar",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     37
+    ],
+    [
+     "Colour",
+     6
+    ],
+    [
+     "File Uploader",
+     4
+    ],
+    [
+     "Navigation Bar",
+     4
+    ],
+    [
+     "Section / Let's Connect",
+     3
+    ],
+    [
+     "Page rhythm",
+     2
+    ],
+    [
+     "Tooltip",
+     1
+    ]
+   ]
+  },
+  "inverse-primary · Semantic": {
+   "name": "inverse-primary",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-primary",
+   "values": {
+    "Light": "brand/milkyway",
+    "Dark": "brand/midnight"
+   },
+   "direct": 8,
+   "aliases": [
+    "ctx/primary"
+   ],
+   "layers": 75,
+   "productLayers": 9,
+   "components": [
+    [
+     "(documentation, not a component)",
+     66
+    ],
+    [
+     "Button",
+     5
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Overview Card",
+     1
+    ],
+    [
+     "Jira Annotation",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     29
+    ],
+    [
+     "Colour",
+     14
+    ],
+    [
+     "📖 01 · Getting Started",
+     4
+    ],
+    [
+     "Tone of Voice",
+     4
+    ],
+    [
+     "Empty State",
+     4
+    ],
+    [
+     "Modal",
+     4
+    ],
+    [
+     "Overview",
+     3
+    ],
+    [
+     "Spacing, Grid & Layout",
+     2
+    ]
+   ]
+  },
+  "inverse-on-primary · Semantic": {
+   "name": "inverse-on-primary",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-on-primary",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/milkyway"
+   },
+   "direct": 8,
+   "aliases": [
+    "ctx/on-primary"
+   ],
+   "layers": 184,
+   "productLayers": 26,
+   "components": [
+    [
+     "(documentation, not a component)",
+     158
+    ],
+    [
+     "Button",
+     18
+    ],
+    [
+     "Empty State",
+     2
+    ],
+    [
+     "Modal",
+     2
+    ],
+    [
+     "Overview Card",
+     2
+    ],
+    [
+     "Jira Annotation",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     98
+    ],
+    [
+     "Colour",
+     20
+    ],
+    [
+     "📖 01 · Getting Started",
+     8
+    ],
+    [
+     "Tone of Voice",
+     8
+    ],
+    [
+     "Empty State",
+     8
+    ],
+    [
+     "Modal",
+     8
+    ],
+    [
+     "Overview",
+     6
+    ],
+    [
+     "Spacing, Grid & Layout",
+     4
+    ]
+   ]
+  },
+  "on-accent-container · Semantic": {
+   "name": "on-accent-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-accent-container",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/midnight"
+   },
+   "direct": 197,
+   "aliases": [],
+   "layers": 197,
+   "productLayers": 29,
+   "components": [
+    [
+     "(documentation, not a component)",
+     168
+    ],
+    [
+     "Avatar",
+     12
+    ],
+    [
+     "Overview Card",
+     11
+    ],
+    [
+     "Team Card",
+     5
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     48
+    ],
+    [
+     "Avatar",
+     40
+    ],
+    [
+     "Group Cards",
+     36
+    ],
+    [
+     "Overview",
+     33
+    ],
+    [
+     "📝 02 · Changelog",
+     13
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     11
+    ],
+    [
+     "📖 01 · Getting Started",
+     4
+    ],
+    [
+     "Spacing, Grid & Layout",
+     4
+    ]
+   ]
+  },
+  "surface-container-highest · Semantic": {
+   "name": "surface-container-highest",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface-container-highest",
+   "values": {
+    "Light": "neutral/200",
+    "Dark": "neutral/800"
+   },
+   "direct": 41,
+   "aliases": [],
+   "layers": 41,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     37
+    ],
+    [
+     "Skeleton",
+     4
+    ]
+   ],
+   "pages": [
+    [
+     "Skeleton",
+     38
+    ],
+    [
+     "Colour",
+     2
+    ],
+    [
+     "⚛️ 05 · Components: Atoms",
+     1
+    ]
+   ]
+  },
+  "outline-medium · Semantic": {
+   "name": "outline-medium",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--outline-medium",
+   "values": {
+    "Light": "neutral/650",
+    "Dark": "neutral/600"
+   },
+   "direct": 54,
+   "aliases": [],
+   "layers": 54,
+   "productLayers": 12,
+   "components": [
+    [
+     "(documentation, not a component)",
+     42
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Search Bar",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "File Uploader",
+     1
+    ],
+    [
+     "Inline Edit",
+     1
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Jira Annotation",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Section / Full Width",
+     10
+    ],
+    [
+     "Section / Showcase",
+     7
+    ],
+    [
+     "Search Bar",
+     6
+    ],
+    [
+     "Code Block",
+     5
+    ],
+    [
+     "File Uploader",
+     5
+    ],
+    [
+     "Empty State",
+     5
+    ],
+    [
+     "Inline Edit",
+     3
+    ],
+    [
+     "Annotation",
+     3
+    ]
+   ]
+  },
+  "surface-container-high · Semantic": {
+   "name": "surface-container-high",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface-container-high",
+   "values": {
+    "Light": "neutral/100",
+    "Dark": "neutral/850"
+   },
+   "direct": 30,
+   "aliases": [],
+   "layers": 30,
+   "productLayers": 7,
+   "components": [
+    [
+     "(documentation, not a component)",
+     23
+    ],
+    [
+     "Menu Item",
+     2
+    ],
+    [
+     "Inline Edit",
+     1
+    ],
+    [
+     "Accordion Item",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Table",
+     1
+    ],
+    [
+     "Table Row",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Menu Item",
+     7
+    ],
+    [
+     "Colour",
+     6
+    ],
+    [
+     "Table",
+     4
+    ],
+    [
+     "Inline Edit",
+     3
+    ],
+    [
+     "Side Nav Item",
+     3
+    ],
+    [
+     "Accordion Item",
+     2
+    ],
+    [
+     "Table Row",
+     2
+    ],
+    [
+     "Combobox",
+     1
+    ]
+   ]
+  },
+  "inverse-on-surface · Semantic": {
+   "name": "inverse-on-surface",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-on-surface",
+   "values": {
+    "Light": "brand/milkyway",
+    "Dark": "brand/midnight"
+   },
+   "direct": 237,
+   "aliases": [
+    "ctx/on-surface"
+   ],
+   "layers": 614,
+   "productLayers": 130,
+   "components": [
+    [
+     "(documentation, not a component)",
+     484
+    ],
+    [
+     "Overview Card",
+     17
+    ],
+    [
+     "Button",
+     12
+    ],
+    [
+     "Checkbox",
+     10
+    ],
+    [
+     "Toast",
+     10
+    ],
+    [
+     "Footer",
+     9
+    ],
+    [
+     "Section / Columns",
+     9
+    ],
+    [
+     "Side Navigation",
+     7
+    ],
+    [
+     "Team Card",
+     6
+    ],
+    [
+     "Navigation Bar",
+     6
+    ],
+    [
+     "Toggle",
+     5
+    ],
+    [
+     "Code Block",
+     5
+    ],
+    [
+     "Combobox",
+     4
+    ],
+    [
+     "Section / Quote",
+     4
+    ],
+    [
+     "Side Nav Item",
+     3
+    ],
+    [
+     "Key Stakeholders Card",
+     3
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     3
+    ],
+    [
+     "Tooltip",
+     2
+    ],
+    [
+     "File Uploader",
+     2
+    ],
+    [
+     "Empty State",
+     2
+    ],
+    [
+     "Modal",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Tab",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     76
+    ],
+    [
+     "Group Cards",
+     54
+    ],
+    [
+     "Overview",
+     51
+    ],
+    [
+     "Colour",
+     34
+    ],
+    [
+     "Checkbox",
+     34
+    ],
+    [
+     "Toast",
+     33
+    ],
+    [
+     "Section / Columns",
+     28
+    ],
+    [
+     "Footer",
+     27
+    ]
+   ]
+  },
+  "outline-variant · Semantic": {
+   "name": "outline-variant",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--outline-variant",
+   "values": {
+    "Light": "neutral/200",
+    "Dark": "neutral/800"
+   },
+   "direct": 715,
+   "aliases": [
+    "ctx/outline-variant"
+   ],
+   "layers": 753,
+   "productLayers": 57,
+   "components": [
+    [
+     "(documentation, not a component)",
+     696
+    ],
+    [
+     "Progress Bar",
+     8
+    ],
+    [
+     "Table",
+     7
+    ],
+    [
+     "Overview Card",
+     6
+    ],
+    [
+     "Slider",
+     5
+    ],
+    [
+     "Jira Annotation",
+     5
+    ],
+    [
+     "Table Row",
+     4
+    ],
+    [
+     ".Slider / In use demo",
+     3
+    ],
+    [
+     "Accordion Item",
+     3
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Divider",
+     2
+    ],
+    [
+     "Input",
+     2
+    ],
+    [
+     "Form Field",
+     2
+    ],
+    [
+     "Select",
+     2
+    ],
+    [
+     "Drawer",
+     2
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Alert",
+     1
+    ],
+    [
+     "Stat Card",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     165
+    ],
+    [
+     "📝 02 · Changelog",
+     118
+    ],
+    [
+     "Group Cards",
+     33
+    ],
+    [
+     "Progress Bar",
+     30
+    ],
+    [
+     "Table",
+     28
+    ],
+    [
+     "Overview",
+     25
+    ],
+    [
+     "Slider",
+     23
+    ],
+    [
+     "Annotation",
+     18
+    ]
+   ]
+  },
+  "outline · Semantic": {
+   "name": "outline",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--outline",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/milkyway"
+   },
+   "direct": 368,
+   "aliases": [
+    "ctx/outline"
+   ],
+   "layers": 410,
+   "productLayers": 98,
+   "components": [
+    [
+     "(documentation, not a component)",
+     312
+    ],
+    [
+     "Radio",
+     15
+    ],
+    [
+     "Toggle",
+     13
+    ],
+    [
+     "Checkbox",
+     11
+    ],
+    [
+     "Input",
+     8
+    ],
+    [
+     "Slider",
+     8
+    ],
+    [
+     "Form Field",
+     8
+    ],
+    [
+     ".Slider / In use demo",
+     6
+    ],
+    [
+     "Search Bar",
+     6
+    ],
+    [
+     "Select",
+     6
+    ],
+    [
+     "Button",
+     4
+    ],
+    [
+     "Combobox",
+     4
+    ],
+    [
+     "File Uploader",
+     2
+    ],
+    [
+     "Progress Bar",
+     2
+    ],
+    [
+     "Tab",
+     2
+    ],
+    [
+     "Navigation Bar",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ],
+    [
+     "Inline Edit",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Radio button",
+     50
+    ],
+    [
+     "Toggle",
+     45
+    ],
+    [
+     "Checkbox",
+     42
+    ],
+    [
+     "Slider",
+     33
+    ],
+    [
+     "Input",
+     27
+    ],
+    [
+     "Form Field",
+     27
+    ],
+    [
+     "Button",
+     22
+    ],
+    [
+     "Select",
+     22
+    ]
+   ]
+  },
+  "inverse-outline-variant · Semantic": {
+   "name": "inverse-outline-variant",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-outline-variant",
+   "values": {
+    "Light": "neutral/700",
+    "Dark": "neutral/600"
+   },
+   "direct": 8,
+   "aliases": [
+    "ctx/outline-variant"
+   ],
+   "layers": 46,
+   "productLayers": 11,
+   "components": [
+    [
+     "(documentation, not a component)",
+     35
+    ],
+    [
+     "Overview Card",
+     6
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Team Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Group Cards",
+     18
+    ],
+    [
+     "Overview",
+     18
+    ],
+    [
+     "Section / Quote",
+     7
+    ],
+    [
+     "🧪 06 · Components: Molecules",
+     2
+    ],
+    [
+     "Page rhythm",
+     1
+    ]
+   ]
+  },
+  "primary · Semantic": {
+   "name": "primary",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--primary",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/milkyway"
+   },
+   "direct": 35,
+   "aliases": [
+    "ctx/primary"
+   ],
+   "layers": 102,
+   "productLayers": 9,
+   "components": [
+    [
+     "(documentation, not a component)",
+     93
+    ],
+    [
+     "Button",
+     5
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Overview Card",
+     1
+    ],
+    [
+     "Jira Annotation",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     30
+    ],
+    [
+     "Colour",
+     28
+    ],
+    [
+     "📖 01 · Getting Started",
+     12
+    ],
+    [
+     "Empty State",
+     5
+    ],
+    [
+     "Modal",
+     5
+    ],
+    [
+     "Tone of Voice",
+     4
+    ],
+    [
+     "Overview",
+     4
+    ],
+    [
+     "Annotation",
+     3
+    ]
+   ]
+  },
+  "on-primary · Semantic": {
+   "name": "on-primary",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-primary",
+   "values": {
+    "Light": "brand/milkyway",
+    "Dark": "brand/midnight"
+   },
+   "direct": 9,
+   "aliases": [
+    "ctx/on-primary"
+   ],
+   "layers": 185,
+   "productLayers": 26,
+   "components": [
+    [
+     "(documentation, not a component)",
+     159
+    ],
+    [
+     "Button",
+     18
+    ],
+    [
+     "Empty State",
+     2
+    ],
+    [
+     "Modal",
+     2
+    ],
+    [
+     "Overview Card",
+     2
+    ],
+    [
+     "Jira Annotation",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     99
+    ],
+    [
+     "Colour",
+     20
+    ],
+    [
+     "📖 01 · Getting Started",
+     8
+    ],
+    [
+     "Tone of Voice",
+     8
+    ],
+    [
+     "Empty State",
+     8
+    ],
+    [
+     "Modal",
+     8
+    ],
+    [
+     "Overview",
+     6
+    ],
+    [
+     "Spacing, Grid & Layout",
+     4
+    ]
+   ]
+  },
+  "on-surface-success · Semantic": {
+   "name": "on-surface-success",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface-success",
+   "values": {
+    "Light": "success/40",
+    "Dark": "success/80"
+   },
+   "direct": 165,
+   "aliases": [],
+   "layers": 165,
+   "productLayers": 10,
+   "components": [
+    [
+     "(documentation, not a component)",
+     155
+    ],
+    [
+     "Jira Annotation",
+     4
+    ],
+    [
+     "Badge",
+     3
+    ],
+    [
+     "Progress Bar",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Badge",
+     13
+    ],
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Annotation",
+     10
+    ],
+    [
+     "📖 01 · Getting Started",
+     9
+    ],
+    [
+     "Progress Bar",
+     8
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     6
+    ],
+    [
+     "Alert",
+     6
+    ],
+    [
+     "📝 02 · Changelog",
+     5
+    ]
+   ]
+  },
+  "success-container · Semantic": {
+   "name": "success-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--success-container",
+   "values": {
+    "Light": "success/95",
+    "Dark": "success/20"
+   },
+   "direct": 55,
+   "aliases": [],
+   "layers": 55,
+   "productLayers": 3,
+   "components": [
+    [
+     "(documentation, not a component)",
+     52
+    ],
+    [
+     "Badge",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "📖 01 · Getting Started",
+     14
+    ],
+    [
+     "Colour",
+     12
+    ],
+    [
+     "Badge",
+     8
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     6
+    ],
+    [
+     "📝 02 · Changelog",
+     5
+    ],
+    [
+     "Tone of Voice",
+     4
+    ],
+    [
+     "Alert",
+     4
+    ],
+    [
+     "Radius & Elevation",
+     1
+    ]
+   ]
+  },
+  "on-surface-info · Semantic": {
+   "name": "on-surface-info",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface-info",
+   "values": {
+    "Light": "info/40",
+    "Dark": "info/80"
+   },
+   "direct": 57,
+   "aliases": [],
+   "layers": 57,
+   "productLayers": 11,
+   "components": [
+    [
+     "(documentation, not a component)",
+     46
+    ],
+    [
+     "Jira Annotation",
+     7
+    ],
+    [
+     "Badge",
+     3
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Annotation",
+     15
+    ],
+    [
+     "Badge",
+     11
+    ],
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Iconography",
+     9
+    ],
+    [
+     "📝 02 · Changelog",
+     4
+    ],
+    [
+     "Tone of Voice",
+     3
+    ],
+    [
+     "Alert",
+     3
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     1
+    ]
+   ]
+  },
+  "info-container · Semantic": {
+   "name": "info-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--info-container",
+   "values": {
+    "Light": "info/95",
+    "Dark": "info/20"
+   },
+   "direct": 46,
+   "aliases": [],
+   "layers": 46,
+   "productLayers": 5,
+   "components": [
+    [
+     "(documentation, not a component)",
+     41
+    ],
+    [
+     "Badge",
+     2
+    ],
+    [
+     "Jira Annotation",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     12
+    ],
+    [
+     "Iconography",
+     9
+    ],
+    [
+     "Badge",
+     8
+    ],
+    [
+     "Annotation",
+     5
+    ],
+    [
+     "📝 02 · Changelog",
+     4
+    ],
+    [
+     "Tone of Voice",
+     3
+    ],
+    [
+     "Alert",
+     3
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     1
+    ]
+   ]
+  },
+  "on-surface-warning · Semantic": {
+   "name": "on-surface-warning",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface-warning",
+   "values": {
+    "Light": "warning/40",
+    "Dark": "warning/80"
+   },
+   "direct": 65,
+   "aliases": [],
+   "layers": 65,
+   "productLayers": 6,
+   "components": [
+    [
+     "(documentation, not a component)",
+     59
+    ],
+    [
+     "Badge",
+     3
+    ],
+    [
+     "Progress Bar",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "📝 02 · Changelog",
+     18
+    ],
+    [
+     "Badge",
+     11
+    ],
+    [
+     "Colour",
+     10
+    ],
+    [
+     "📖 01 · Getting Started",
+     7
+    ],
+    [
+     "Progress Bar",
+     7
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     5
+    ],
+    [
+     "Alert",
+     3
+    ],
+    [
+     "Photography",
+     2
+    ]
+   ]
+  },
+  "warning-container · Semantic": {
+   "name": "warning-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--warning-container",
+   "values": {
+    "Light": "warning/95",
+    "Dark": "warning/20"
+   },
+   "direct": 59,
+   "aliases": [],
+   "layers": 59,
+   "productLayers": 3,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Badge",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "📝 02 · Changelog",
+     19
+    ],
+    [
+     "Colour",
+     12
+    ],
+    [
+     "Badge",
+     8
+    ],
+    [
+     "📖 01 · Getting Started",
+     7
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     6
+    ],
+    [
+     "Alert",
+     3
+    ],
+    [
+     "Photography",
+     2
+    ],
+    [
+     "Iconography",
+     1
+    ]
+   ]
+  },
+  "on-surface-error · Semantic": {
+   "name": "on-surface-error",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface-error",
+   "values": {
+    "Light": "error/40",
+    "Dark": "error/80"
+   },
+   "direct": 219,
+   "aliases": [],
+   "layers": 219,
+   "productLayers": 23,
+   "components": [
+    [
+     "(documentation, not a component)",
+     196
+    ],
+    [
+     "File Uploader",
+     5
+    ],
+    [
+     "Form Field",
+     4
+    ],
+    [
+     "Badge",
+     3
+    ],
+    [
+     "Input",
+     2
+    ],
+    [
+     "Menu Item",
+     2
+    ],
+    [
+     "Progress Bar",
+     2
+    ],
+    [
+     "Search Bar",
+     2
+    ],
+    [
+     "Select",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "File Uploader",
+     22
+    ],
+    [
+     "Tone of Voice",
+     16
+    ],
+    [
+     "Form Field",
+     16
+    ],
+    [
+     "Badge",
+     13
+    ],
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Input",
+     10
+    ],
+    [
+     "Menu Item",
+     9
+    ],
+    [
+     "Progress Bar",
+     9
+    ]
+   ]
+  },
+  "surface · Semantic": {
+   "name": "surface",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface",
+   "values": {
+    "Light": "brand/milkyway",
+    "Dark": "brand/midnight"
+   },
+   "direct": 229,
+   "aliases": [
+    "ctx/logo",
+    "ctx/logo-glyph",
+    "ctx/surface"
+   ],
+   "layers": 315,
+   "productLayers": 25,
+   "components": [
+    [
+     "(documentation, not a component)",
+     290
+    ],
+    [
+     "Section / Full Width",
+     4
+    ],
+    [
+     "Overview Card",
+     3
+    ],
+    [
+     "Section / Columns",
+     3
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     ".Slider / In use demo",
+     3
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Footer",
+     1
+    ],
+    [
+     "Navigation Bar",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     37
+    ],
+    [
+     "Group Cards",
+     19
+    ],
+    [
+     "Section / Full Width",
+     14
+    ],
+    [
+     "Overview",
+     11
+    ],
+    [
+     "Section / Columns",
+     11
+    ],
+    [
+     "Section / Header",
+     11
+    ],
+    [
+     "Section / Showcase",
+     9
+    ],
+    [
+     "Page rhythm",
+     8
+    ]
+   ]
+  },
+  "error-container · Semantic": {
+   "name": "error-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--error-container",
+   "values": {
+    "Light": "error/95",
+    "Dark": "error/20"
+   },
+   "direct": 49,
+   "aliases": [],
+   "layers": 49,
+   "productLayers": 3,
+   "components": [
+    [
+     "(documentation, not a component)",
+     46
+    ],
+    [
+     "Badge",
+     2
+    ],
+    [
+     "Alert",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Tone of Voice",
+     12
+    ],
+    [
+     "Colour",
+     12
+    ],
+    [
+     "📖 01 · Getting Started",
+     10
+    ],
+    [
+     "Badge",
+     8
+    ],
+    [
+     "Alert",
+     4
+    ],
+    [
+     "Radius & Elevation",
+     1
+    ],
+    [
+     "Iconography",
+     1
+    ],
+    [
+     "Photography",
+     1
+    ]
+   ]
+  },
+  "transparent · Semantic": {
+   "name": "transparent",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--transparent",
+   "values": {
+    "Light": "#00000000",
+    "Dark": "#00000000"
+   },
+   "direct": 92,
+   "aliases": [],
+   "layers": 92,
+   "productLayers": 15,
+   "components": [
+    [
+     "(documentation, not a component)",
+     77
+    ],
+    [
+     "Button",
+     6
+    ],
+    [
+     "Tab",
+     4
+    ],
+    [
+     "File Uploader",
+     1
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Navigation Bar",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Button",
+     34
+    ],
+    [
+     "Tab",
+     15
+    ],
+    [
+     "Colour",
+     6
+    ],
+    [
+     "Empty State",
+     5
+    ],
+    [
+     "Modal",
+     5
+    ],
+    [
+     "Navigation Bar",
+     5
+    ],
+    [
+     "Radius & Elevation",
+     4
+    ],
+    [
+     "File Uploader",
+     4
+    ]
+   ]
+  },
+  "surface-container · Semantic": {
+   "name": "surface-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface-container",
+   "values": {
+    "Light": "brand/white",
+    "Dark": "neutral/900"
+   },
+   "direct": 704,
+   "aliases": [
+    "ctx/surface-container"
+   ],
+   "layers": 707,
+   "productLayers": 122,
+   "components": [
+    [
+     "(documentation, not a component)",
+     585
+    ],
+    [
+     "Input",
+     11
+    ],
+    [
+     "Form Field",
+     11
+    ],
+    [
+     "Search Bar",
+     9
+    ],
+    [
+     "Select",
+     9
+    ],
+    [
+     "Radio",
+     7
+    ],
+    [
+     "Slider",
+     6
+    ],
+    [
+     ".Slider / In use demo",
+     6
+    ],
+    [
+     "Accordion Item",
+     6
+    ],
+    [
+     "Checkbox",
+     4
+    ],
+    [
+     "Toggle",
+     4
+    ],
+    [
+     "Combobox",
+     4
+    ],
+    [
+     "Menu Item",
+     4
+    ],
+    [
+     "File Uploader",
+     3
+    ],
+    [
+     "Inline Edit",
+     3
+    ],
+    [
+     "Drawer",
+     3
+    ],
+    [
+     "Table",
+     3
+    ],
+    [
+     "Alert",
+     2
+    ],
+    [
+     "Side Navigation",
+     2
+    ],
+    [
+     "Table Row",
+     2
+    ],
+    [
+     "Overview Card",
+     1
+    ],
+    [
+     "Avatar",
+     1
+    ],
+    [
+     "Badge",
+     1
+    ],
+    [
+     "Button",
+     1
+    ],
+    [
+     "Divider",
+     1
+    ],
+    [
+     "Skeleton",
+     1
+    ],
+    [
+     "Breadcrumb Item",
+     1
+    ],
+    [
+     "Progress Bar",
+     1
+    ],
+    [
+     "Stat Card",
+     1
+    ],
+    [
+     "Tab",
+     1
+    ],
+    [
+     "Toast",
+     1
+    ],
+    [
+     "Tooltip",
+     1
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Footer",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Navigation Bar",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Section / Columns",
+     1
+    ],
+    [
+     "Section / Full Width",
+     1
+    ],
+    [
+     "Section / Header",
+     1
+    ],
+    [
+     "Section / Quote",
+     1
+    ],
+    [
+     "Section / Showcase",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Input",
+     37
+    ],
+    [
+     "Form Field",
+     37
+    ],
+    [
+     "Select",
+     36
+    ],
+    [
+     "🤝 03 · Contribution & Governance",
+     32
+    ],
+    [
+     "Search Bar",
+     29
+    ],
+    [
+     "Slider",
+     27
+    ],
+    [
+     "Radius & Elevation",
+     25
+    ],
+    [
+     "Radio button",
+     25
+    ]
+   ]
+  },
+  "surface-container-low · Semantic": {
+   "name": "surface-container-low",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--surface-container-low",
+   "values": {
+    "Light": "neutral/50",
+    "Dark": "neutral/925"
+   },
+   "direct": 675,
+   "aliases": [],
+   "layers": 675,
+   "productLayers": 16,
+   "components": [
+    [
+     "(documentation, not a component)",
+     659
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Badge",
+     2
+    ],
+    [
+     "Tab",
+     2
+    ],
+    [
+     "Jira Annotation",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Table",
+     2
+    ],
+    [
+     "Table Row",
+     2
+    ],
+    [
+     "File Uploader",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🧪 06 · Components: Molecules",
+     33
+    ],
+    [
+     "📝 02 · Changelog",
+     24
+    ],
+    [
+     "⚛️ 05 · Components: Atoms",
+     21
+    ],
+    [
+     "🎨 04 · Foundations",
+     19
+    ],
+    [
+     "Section / Full Width",
+     19
+    ],
+    [
+     "Badge",
+     18
+    ],
+    [
+     "Group Cards",
+     18
+    ],
+    [
+     "🧱 07 · Components: Organisms",
+     17
+    ]
+   ]
+  },
+  "inverse-surface · Semantic": {
+   "name": "inverse-surface",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-surface",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/milkyway"
+   },
+   "direct": 122,
+   "aliases": [
+    "ctx/logo",
+    "ctx/logo-glyph",
+    "ctx/surface",
+    "ctx/surface-container"
+   ],
+   "layers": 211,
+   "productLayers": 39,
+   "components": [
+    [
+     "(documentation, not a component)",
+     172
+    ],
+    [
+     "Overview Card",
+     4
+    ],
+    [
+     "Section / Full Width",
+     4
+    ],
+    [
+     "Combobox",
+     4
+    ],
+    [
+     "Tooltip",
+     4
+    ],
+    [
+     "Section / Columns",
+     3
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Toast",
+     3
+    ],
+    [
+     "Footer",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Navigation Bar",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Tab",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Side Navigation",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     18
+    ],
+    [
+     "Tooltip",
+     15
+    ],
+    [
+     "Combobox",
+     14
+    ],
+    [
+     "Section / Full Width",
+     13
+    ],
+    [
+     "Overview",
+     12
+    ],
+    [
+     "Group Cards",
+     12
+    ],
+    [
+     "Toast",
+     11
+    ],
+    [
+     "Section / Columns",
+     10
+    ]
+   ]
+  },
+  "on-surface · Semantic": {
+   "name": "on-surface",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface",
+   "values": {
+    "Light": "brand/midnight",
+    "Dark": "brand/milkyway"
+   },
+   "direct": 3165,
+   "aliases": [
+    "ctx/on-surface"
+   ],
+   "layers": 3542,
+   "productLayers": 289,
+   "components": [
+    [
+     "(documentation, not a component)",
+     3253
+    ],
+    [
+     "Jira Annotation",
+     22
+    ],
+    [
+     "Alert",
+     18
+    ],
+    [
+     "Search Bar",
+     18
+    ],
+    [
+     "Table",
+     17
+    ],
+    [
+     "Overview Card",
+     17
+    ],
+    [
+     "Form Field",
+     16
+    ],
+    [
+     "Checkbox",
+     15
+    ],
+    [
+     "Select",
+     15
+    ],
+    [
+     "Table Row",
+     12
+    ],
+    [
+     "Button",
+     12
+    ],
+    [
+     "Radio",
+     10
+    ],
+    [
+     "Toggle",
+     10
+    ],
+    [
+     "Footer",
+     9
+    ],
+    [
+     "Section / Columns",
+     9
+    ],
+    [
+     "File Uploader",
+     8
+    ],
+    [
+     ".Slider / In use demo",
+     6
+    ],
+    [
+     "Accordion Item",
+     6
+    ],
+    [
+     "Drawer",
+     6
+    ],
+    [
+     "Team Card",
+     6
+    ],
+    [
+     "Navigation Bar",
+     6
+    ],
+    [
+     "Input",
+     4
+    ],
+    [
+     "Menu Item",
+     4
+    ],
+    [
+     "Tab",
+     4
+    ],
+    [
+     "Section / Quote",
+     4
+    ],
+    [
+     "Badge",
+     3
+    ],
+    [
+     "Inline Edit",
+     3
+    ],
+    [
+     "Empty State",
+     3
+    ],
+    [
+     "Modal",
+     3
+    ],
+    [
+     "Side Nav Item",
+     3
+    ],
+    [
+     "Key Stakeholders Card",
+     3
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     3
+    ],
+    [
+     "Breadcrumb Item",
+     2
+    ],
+    [
+     "Side Navigation",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Combobox",
+     1
+    ],
+    [
+     "Stat Card",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "📝 02 · Changelog",
+     195
+    ],
+    [
+     "Colour",
+     134
+    ],
+    [
+     "Group Cards",
+     123
+    ],
+    [
+     "Button",
+     113
+    ],
+    [
+     "Select",
+     105
+    ],
+    [
+     "Search Bar",
+     97
+    ],
+    [
+     "Checkbox",
+     95
+    ],
+    [
+     "Alert",
+     95
+    ]
+   ]
+  },
+  "on-surface-variant · Semantic": {
+   "name": "on-surface-variant",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface-variant",
+   "values": {
+    "Light": "neutral/500",
+    "Dark": "neutral/500"
+   },
+   "direct": 2342,
+   "aliases": [
+    "ctx/on-surface-variant"
+   ],
+   "layers": 2498,
+   "productLayers": 109,
+   "components": [
+    [
+     "(documentation, not a component)",
+     2389
+    ],
+    [
+     "Overview Card",
+     14
+    ],
+    [
+     "Jira Annotation",
+     11
+    ],
+    [
+     "Form Field",
+     10
+    ],
+    [
+     "Section / Columns",
+     9
+    ],
+    [
+     ".Slider / In use demo",
+     6
+    ],
+    [
+     "File Uploader",
+     6
+    ],
+    [
+     "Team Card",
+     5
+    ],
+    [
+     "Alert",
+     5
+    ],
+    [
+     "Table",
+     5
+    ],
+    [
+     "Breadcrumb Item",
+     4
+    ],
+    [
+     "Menu Item",
+     4
+    ],
+    [
+     "Search Bar",
+     4
+    ],
+    [
+     "Tab",
+     4
+    ],
+    [
+     "Table Row",
+     4
+    ],
+    [
+     "Footer",
+     3
+    ],
+    [
+     "Section / Full Width",
+     3
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
+    ],
+    [
+     "Drawer",
+     2
+    ],
+    [
+     "Stat Card",
+     1
+    ],
+    [
+     "Accordion Item",
+     1
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     333
+    ],
+    [
+     "📝 02 · Changelog",
+     126
+    ],
+    [
+     "Group Cards",
+     95
+    ],
+    [
+     "Form Field",
+     79
+    ],
+    [
+     "Overview",
+     66
+    ],
+    [
+     "Spacing, Grid & Layout",
+     56
+    ],
+    [
+     "Search Bar",
+     55
+    ],
+    [
+     "Button",
+     54
+    ]
+   ]
+  },
+  "on-surface-placeholder · Semantic": {
+   "name": "on-surface-placeholder",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-surface-placeholder",
+   "values": {
+    "Light": "neutral/750",
+    "Dark": "neutral/600"
+   },
+   "direct": 137,
+   "aliases": [],
+   "layers": 137,
+   "productLayers": 32,
+   "components": [
+    [
+     "(documentation, not a component)",
+     105
+    ],
+    [
+     "Input",
+     8
+    ],
+    [
+     "Form Field",
+     8
+    ],
+    [
+     "Search Bar",
+     8
+    ],
+    [
+     "Select",
+     5
+    ],
+    [
+     "Combobox",
+     3
+    ]
+   ],
+   "pages": [
+    [
+     "Input",
+     27
+    ],
+    [
+     "Form Field",
+     26
+    ],
+    [
+     "Search Bar",
+     25
+    ],
+    [
+     "Colour",
+     20
+    ],
+    [
+     "Select",
+     17
+    ],
+    [
+     "Combobox",
+     10
+    ],
+    [
+     "🧪 06 · Components: Molecules",
+     4
+    ],
+    [
+     "Form with validation",
+     3
     ]
    ]
   }
