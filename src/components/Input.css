@@ -6,7 +6,9 @@
   color: var(--on-surface); background: var(--surface-container);
   border: var(--border-width-field) solid var(--outline); border-radius: var(--field-radius);
 }
+input.ds-input { text-overflow: ellipsis; }
 .ds-input::placeholder { color: var(--on-surface-placeholder); opacity: 1; }
+input.ds-input::placeholder { text-overflow: ellipsis; }
 .ds-input:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }
 .ds-input[aria-invalid='true'] { border-color: var(--on-surface-error); }
 .ds-input:disabled { border-color: var(--outline-variant); opacity: 0.4; cursor: not-allowed; }

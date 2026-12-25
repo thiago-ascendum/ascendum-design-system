@@ -9,11 +9,13 @@
 .ds-search__icon { flex: none; color: var(--on-surface); }
 .ds-search__input {
   flex: 1; min-width: 0; margin: 0; padding: 0; border: 0; outline: 0; background: transparent;
-  font: 400 var(--text-body-lg-size)/1.25 Barlow, system-ui, sans-serif; color: var(--on-surface);
+  font: 400 var(--text-body-lg-size)/1.25 Barlow, system-ui, sans-serif; color: var(--on-surface); text-overflow: ellipsis;
 }
-.ds-search__input::placeholder { color: var(--on-surface-placeholder); opacity: 1; }
+.ds-search__input::placeholder { color: var(--on-surface-placeholder); opacity: 1; text-overflow: ellipsis; }
 .ds-search--muted { border-color: var(--outline-medium); }
 .ds-search--muted .ds-search__icon { color: var(--on-surface-variant); }
 .ds-search--error { border-color: var(--on-surface-error); }
 .ds-search:hover { background: var(--surface-hover); }
 .ds-search:has(.ds-search__input:focus-visible) { background: var(--surface-container); border-color: var(--outline); }
+/* Keyboard focus: the same ring as Input and Select, as in Figma. */
+.ds-search:has(.ds-search__input:focus-visible) { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }

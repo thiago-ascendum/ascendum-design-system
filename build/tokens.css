@@ -1,4 +1,4 @@
-/* Generated from the design system snapshot live, Figma version 2430675263578257077 "Send to code: Button padding back to 28". Do not edit by hand. */
+/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2436981259099208827 "Read for code: missing states, Dec 25". Do not edit by hand. */
 :root, [data-theme="light"] {
   --accent-blue: #89cff0;
   --accent-blue-soft: #cae6f3;
@@ -94,6 +94,7 @@
   --inverse-primary-hover: var(--neutral-200);
   --inverse-primary-pressed: var(--neutral-400);
   --inverse-surface: var(--brand-midnight);
+  --inverse-surface-hover: var(--neutral-850);
   --on-accent-container: var(--brand-midnight);
   --on-error: var(--brand-white);
   --on-error-container: var(--error-30);
@@ -233,7 +234,8 @@
   --form-field-gap: 8px;
   --group-card-body-gap-h: 12px;
   --group-card-body-gap-v: 8px;
-  --group-card-gap: 16px;
+  --group-card-gap: 20px;
+  --group-card-list-gap: 16px;
   --group-card-padding-h: 20px;
   --group-card-padding-v: 20px;
   --inline-edit-padding-h: 12px;
@@ -337,6 +339,7 @@
   --inverse-primary-hover: var(--neutral-850);
   --inverse-primary-pressed: var(--neutral-800);
   --inverse-surface: var(--brand-milkyway);
+  --inverse-surface-hover: var(--neutral-200);
   --on-error-container: var(--error-90);
   --on-info-container: var(--info-90);
   --on-primary: var(--brand-midnight);
@@ -344,7 +347,7 @@
   --on-surface: var(--brand-milkyway);
   --on-surface-error: var(--error-80);
   --on-surface-info: var(--info-80);
-  --on-surface-placeholder: var(--neutral-600);
+  --on-surface-placeholder: var(--neutral-500);
   --on-surface-success: var(--success-80);
   --on-surface-variant: var(--neutral-500);
   --on-surface-warning: var(--warning-80);

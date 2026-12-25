@@ -135,6 +135,20 @@
       95,
       "PERCENT"
     ],
+    "name": "UI/Avatar Medium",
+    "size": 17,
+    "weight": "Bold"
+  },
+  {
+    "family": "Barlow",
+    "letterSpacing": [
+      -2,
+      "PERCENT"
+    ],
+    "lineHeight": [
+      95,
+      "PERCENT"
+    ],
     "name": "UI/Button",
     "size": 17,
     "weight": "Bold"
@@ -221,6 +235,20 @@
     ],
     "name": "UI/Pill",
     "size": 15,
+    "weight": "Bold"
+  },
+  {
+    "family": "Barlow",
+    "letterSpacing": [
+      -2,
+      "PERCENT"
+    ],
+    "lineHeight": [
+      130,
+      "PERCENT"
+    ],
+    "name": "UI/Avatar Small",
+    "size": 14,
     "weight": "Bold"
   },
   {

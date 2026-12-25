@@ -24,7 +24,7 @@ export default {
         ['radius/card', '--radius-card', 'Corners'],
         ['component/modal/max-width', '--modal-max-width', 'Width'],
         ['component/annotation/padding-h', '--annotation-padding-h', 'Left and right padding'],
-        ['info-container', '--info-container', 'Status badge and Review Focus fill'],
+        ['info-container', '--info-container', 'Status badge and Review focus fill'],
         ['info', '--on-surface-info', 'Status text and chevrons'],
         ['success', '--on-surface-success', 'Check marks'],
         ['on-surface', '--on-surface', 'Text'],

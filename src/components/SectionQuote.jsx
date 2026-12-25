@@ -6,7 +6,7 @@ import './SectionQuote.css';
  * The 2px rule beside the attribution is a border. On a dark band, set data-context="inverted" on a parent.
  * Children replace the attribution (author and role). Props mirror the Figma component: Quote, Size.
  */
-export function SectionQuote({ quote = '“They didn\'t just build what we asked for.”', size = 'h1', children }) {
+export function SectionQuote({ quote = '“They didn’t just build what we asked for.”', size = 'h1', children }) {
   return (
     <figure className={`ds-section-quote ds-section-quote--${size}`}>
       <blockquote className="ds-section-quote__quote">{quote}</blockquote>

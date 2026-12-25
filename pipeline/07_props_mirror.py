@@ -8,7 +8,10 @@ The rule, in one place:
   Figma option        -> lower case, spaces to hyphens "Line Large" -> line-large, "LG" -> lg
   True/False variant  -> a prop of the same name; any type ("Count" carries the number itself)
   State               -> only the states a person sets. Hover, Focus, Pressed and Filled come from
-                         the browser, so they are not options in code.
+                         the browser, so they are not options in code. The same goes for a browser state
+                         combined with a resting state of the same property ("Active focus" is keyboard focus
+                         on an active item): <resting>-<browser state> is a browser state too. Both come from
+                         browserStates in governance/props-mirror.json; there is no second list.
   Extra props in code are allowed only when they are plumbing: events, ids, form wiring, children,
   ariaX for accessibility, and defaultX for an X that Figma has. The list is in governance/props-mirror.json.
 """
@@ -61,7 +64,8 @@ for f in sorted(os.listdir(src_dir)):
         if opts <= {"true", "false"}:
             continue
         if p["name"].strip().lower() == "state":
-            opts -= BROWSER
+            resting = opts - BROWSER
+            opts = resting - {f"{r}-{b}" for r in resting for b in BROWSER}
         code = {a or b for a, b in re.findall(r"'([^']+)'|\b(true|false)\b", types[pn])} if "oneOf(" in types[pn] else None
         if code is None:
             fails.append(f"{name}.{pn}: Figma has {sorted(opts)}; code is not a list of options")

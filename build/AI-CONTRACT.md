@@ -1,6 +1,6 @@
 # Ascendum Design System · contract for AI tools
 
-Generated from snapshot `live` on 2026-12-08. Do not edit by hand: change the design system, then regenerate.
+Generated from snapshot `5lhRMZkLHZijqgdigjk3J1` on 2026-12-25. Do not edit by hand: change the design system, then regenerate.
 
 Read this file instead of the Figma pages. The pages are documentation for people; their layout is not a pattern to copy.
 
@@ -139,6 +139,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--inverse-primary-hover` | inverse-primary-hover | #ECECEC | #444444 | Inverse-primary under the pointer. |
 | `--inverse-primary-pressed` | inverse-primary-pressed | #D6D6D6 | #555555 | Inverse-primary while pressed. |
 | `--inverse-surface` | inverse-surface | #212121 | #F5F5F5 | A surface that is the opposite of the page: dark bands, toasts, tooltips. |
+| `--inverse-surface-hover` | inverse-surface-hover | #444444 | #ECECEC | Hover background for a row that sits on inverse-surface, for example a Side Nav Item |
 | `--on-accent-container` | on-accent-container | #212121 |  | Text and icons on any accent container. |
 | `--on-error` | on-error | #FFFFFF |  | Text and icons on the solid error fill |
 | `--on-error-container` | on-error-container | #7A2D31 | #F4DDDF | Text and icons on an error container. |
@@ -150,7 +151,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--on-surface` | on-surface | #212121 | #F5F5F5 | Main text and icons on any surface. |
 | `--on-surface-error` | on-surface-error | #B02A32 | #E9BBBE | Error text, icons and borders on any surface |
 | `--on-surface-info` | on-surface-info | #2369AA | #B3C9DF | Info text, icons and borders on any surface |
-| `--on-surface-placeholder` | on-surface-placeholder | #6F6F6F | #999999 | Placeholder text inside empty fields. |
+| `--on-surface-placeholder` | on-surface-placeholder | #6F6F6F | #C0C0C0 | Placeholder text inside empty fields. |
 | `--on-surface-success` | on-surface-success | #1C7A4A | #AECEBB | Success text, icons and borders on any surface |
 | `--on-surface-variant` | on-surface-variant | #6F6F6F | #C0C0C0 | Secondary text, labels and quiet icons. |
 | `--on-surface-warning` | on-surface-warning | #8A5A00 | #DAC49B | Warning text, icons and borders on any surface |

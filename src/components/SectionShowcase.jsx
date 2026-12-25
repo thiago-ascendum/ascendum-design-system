@@ -7,9 +7,12 @@ import './SectionShowcase.css';
  * On a dark band, set data-context="inverted" on a parent. Props mirror the Figma component: MediaLeft (prop medialeft).
  */
 export function SectionShowcase({ medialeft = false, children }) {
+  // The order follows the Figma layers, so MediaLeft keeps the media first when the columns stack.
+  const media = <div className="ds-section-showcase__media" role="img" aria-label="Media placeholder" />;
   return (
     <section className={`ds-section-showcase${medialeft ? ' ds-section-showcase--media-left' : ''}`}>
       <div className="ds-section-showcase__row">
+        {medialeft ? media : null}
         <div className="ds-section-showcase__text">
           {children || (
             <>
@@ -18,7 +21,7 @@ export function SectionShowcase({ medialeft = false, children }) {
             </>
           )}
         </div>
-        <div className="ds-section-showcase__media" role="img" aria-label="Media placeholder" />
+        {medialeft ? null : media}
       </div>
     </section>
   );

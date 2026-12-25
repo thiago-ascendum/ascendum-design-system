@@ -1,12 +1,16 @@
-/* Combobox. Tokens sit inside the field; focus is the border going solid, with no separate ring, as in Figma. */
+/* Combobox. Tokens sit inside the field. Keyboard focus draws the same ring as Input and Select, as in Figma. */
 .ds-combobox {
   display: flex; flex-wrap: wrap; align-items: center; box-sizing: border-box; width: 100%;
   gap: var(--combobox-gap); min-height: var(--combobox-min-height); padding: var(--combobox-padding-v) var(--combobox-padding-h);
   background: var(--surface-container); color: var(--on-surface);
   border: var(--border-width-field) solid var(--outline); border-radius: var(--field-radius);
 }
-.ds-combobox:hover { background: var(--surface-hover); }
+.ds-combobox:hover:not(.ds-combobox--disabled) { background: var(--surface-hover); }
 .ds-combobox:has(.ds-combobox__input:focus-visible) { background: var(--surface-container); }
+.ds-combobox:has(.ds-combobox__input:focus-visible) { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }
+.ds-combobox--error { border-color: var(--on-surface-error); }
+.ds-combobox--disabled { border-color: var(--outline-variant); opacity: 0.4; cursor: not-allowed; }
+.ds-combobox--disabled .ds-combobox__input, .ds-combobox--disabled .ds-combobox__remove { cursor: not-allowed; }
 .ds-combobox__token {
   display: inline-flex; align-items: center; gap: var(--combobox-gap); box-sizing: border-box;
   height: var(--combobox-token-height); padding: 0 var(--combobox-padding-h);

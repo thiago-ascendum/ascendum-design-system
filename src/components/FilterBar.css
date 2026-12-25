@@ -1,0 +1,11 @@
+/* Filter Bar. Search Bar, Button and Badge are the coded components; this only lays them out, as in Figma. */
+.ds-filter-bar {
+  display: flex; flex-direction: column; gap: var(--space-2xs); box-sizing: border-box; width: 100%; max-width: var(--container-width);
+  font-family: Barlow, system-ui, sans-serif;
+}
+.ds-filter-bar__controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs); }
+.ds-filter-bar__search { flex: 1 1 var(--columns-five); min-width: 0; }
+.ds-filter-bar__result { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3xs) var(--space-2xs); }
+.ds-filter-bar__count { margin: 0; font-size: var(--text-body-size); line-height: 1.25; color: var(--on-surface-variant); }
+.ds-filter-bar__filters { display: flex; flex-wrap: wrap; gap: var(--space-3xs); margin: 0; padding: 0; list-style: none; }
+.ds-filter-bar__filters > li { display: flex; }

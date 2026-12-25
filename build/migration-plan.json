@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 101,
+  "variablesCreated": 103,
   "variablesRenamed": 51,
-  "variablesUpdated": 240
+  "variablesUpdated": 242
  },
  "variables": {
   "create": [
@@ -133,6 +133,12 @@
     "collection": "Accessibility",
     "id": "VariableID:1122:37464",
     "name": "type-size/56",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1237:4630",
+    "name": "component/group-card/list-gap",
     "type": "FLOAT"
    },
    {
@@ -553,6 +559,12 @@
     "collection": "Semantic",
     "id": "VariableID:1110:13479",
     "name": "inverse-primary-pressed",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1237:4629",
+    "name": "inverse-surface-hover",
     "type": "COLOR"
    },
    {
@@ -1711,7 +1723,33 @@
     "name": "component/group-card/gap",
     "scopes": [
      "GAP"
-    ]
+    ],
+    "values": {
+     "Desktop": {
+      "value": 20
+     },
+     "Mobile": {
+      "value": 20
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--group-card-list-gap)",
+    "collection": "Component",
+    "description": "Group cards: vertical gap between the people in the list.",
+    "id": "VariableID:1237:4630",
+    "name": "component/group-card/list-gap",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 16
+     },
+     "Mobile": {
+      "value": 16
+     }
+    }
    },
    {
     "codeSyntax": "var(--group-card-padding-h)",
@@ -3951,6 +3989,32 @@
     "name": "inverse-surface"
    },
    {
+    "codeSyntax": "var(--inverse-surface-hover)",
+    "collection": "Semantic",
+    "description": "Hover background for a row that sits on inverse-surface, for example a Side Nav Item. Mirrors surface-hover.",
+    "id": "VariableID:1237:4629",
+    "name": "inverse-surface-hover",
+    "scopes": [
+     "FRAME_FILL",
+     "SHAPE_FILL",
+     "STROKE_COLOR"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "neutral/200"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "neutral/850"
+      ]
+     }
+    }
+   },
+   {
     "codeSyntax": "var(--on-accent-container)",
     "collection": "Semantic",
     "description": "Text and icons on any accent container.",
@@ -4152,6 +4216,12 @@
     "id": "VariableID:9:9",
     "name": "on-surface-placeholder",
     "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "neutral/500"
+      ]
+     },
      "Light": {
       "alias": [
        "Primitives",

@@ -5,6 +5,6 @@
   color: var(--on-surface-variant); text-decoration: none;
 }
 .ds-breadcrumb-item__label:hover { color: var(--on-surface); }
-.ds-breadcrumb-item__label:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 2px; }
+.ds-breadcrumb-item__label:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }
 .ds-breadcrumb-item--current .ds-breadcrumb-item__label { font-weight: 600; color: var(--on-surface); cursor: default; }
 .ds-breadcrumb-item__separator { flex: none; width: var(--size-icon-sm); height: var(--size-icon-sm); color: var(--on-surface-variant); }

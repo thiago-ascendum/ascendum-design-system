@@ -19,6 +19,8 @@ export default {
       avoid: ['Hiding content people need to compare.', 'Nesting one accordion inside another.'],
       tokens: [
         ['surface-container', '--surface-container', 'Fill of the row'],
+        ['surface-hover', '--surface-hover', 'Fill of the header on hover'],
+        ['focus, border-width/focus', '--focus, --border-width-focus', 'Focus ring, drawn inside the header'],
         ['outline-variant', '--outline-variant', 'Bottom stroke'],
         ['border-width/hairline', '--border-width-hairline', 'Stroke width'],
         ['on-surface', '--on-surface', 'Title and chevron'],
