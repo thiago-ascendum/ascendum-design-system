@@ -4,14 +4,14 @@ export default {
   title: 'Components/Section · Quote',
   component: SectionQuote,
   tags: ['autodocs'],
-  args: { quote: '“They didn\'t just build what we asked for.”', size: 'h1' },
+  args: { quote: '“They didn’t just build what we asked for.”', size: 'h1' },
   parameters: {
     ds: {
       lead: 'Pull quote with attribution. Use it once per page to give weight to a customer\'s or leader\'s words.',
       group: 'Organisms',
       figma: '90:64',
       code: 'src/components/SectionQuote.jsx',
-      sample: { quote: '“They didn\'t just build what we asked for.”' },
+      sample: { quote: '“They didn’t just build what we asked for.”' },
     },
   },
 };

@@ -35,7 +35,6 @@ export default {
       ],
       open: [
         'Help text now shows only on error. The design review suggests an info icon for optional help. Not built yet.',
-        'Disabled sets 40% opacity on the field and again on the whole component. Which is intended?',
       ],
     },
   },

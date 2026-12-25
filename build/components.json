@@ -35,15 +35,19 @@
         "options": [
           "Collapsed",
           "Hover",
-          "Expanded"
+          "Expanded",
+          "Focus",
+          "Expanded focus"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 3,
+    "variantCount": 5,
     "variants": [
       "State=Collapsed",
       "State=Expanded",
+      "State=Expanded focus",
+      "State=Focus",
       "State=Hover"
     ]
   },
@@ -187,14 +191,16 @@
         "options": [
           "Link",
           "Hover",
-          "Current"
+          "Current",
+          "Focus"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 3,
+    "variantCount": 4,
     "variants": [
       "State=Current",
+      "State=Focus",
       "State=Hover",
       "State=Link"
     ]
@@ -324,18 +330,77 @@
           "Empty",
           "Filled",
           "Focus",
-          "Hover"
+          "Hover",
+          "Error",
+          "Disabled"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 4,
+    "variantCount": 6,
     "variants": [
+      "State=Disabled",
       "State=Empty",
+      "State=Error",
       "State=Filled",
       "State=Focus",
       "State=Hover"
     ]
+  },
+  {
+    "description": "A card that links to one piece of content: a case study or a news article. Media on top, optional tags, a title, a short summary and a link.",
+    "name": "Content Card",
+    "page": "Content Card",
+    "properties": [
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Text",
+        "type": "TEXT"
+      },
+      {
+        "name": "Link label",
+        "type": "TEXT"
+      },
+      {
+        "name": "Tags",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "State",
+        "options": [
+          "Default",
+          "Hover",
+          "Focus"
+        ],
+        "type": "VARIANT"
+      }
+    ],
+    "variantCount": 3,
+    "variants": [
+      "State=Default",
+      "State=Focus",
+      "State=Hover"
+    ]
+  },
+  {
+    "description": "Consent for cookies. It sits on the inverted surface, at the bottom of the page, until the person chooses. Reject and Accept carry the same weight on purpose.",
+    "name": "Cookie Banner",
+    "page": "Cookie Banner",
+    "properties": [
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Text",
+        "type": "TEXT"
+      }
+    ],
+    "variantCount": 0,
+    "variants": []
   },
   {
     "description": "A thin line that separates groups of content. Use it between sections of a list or items in a toolbar when spacing alone is not clear enough. Do not stack it with borders or cards that already separate the content.\n\nOne hairline in border/default, horizontal or vertical. Stretch it to the width or height of the content it divides.",
@@ -399,17 +464,42 @@
         "options": [
           "Idle",
           "Active",
-          "Error"
+          "Error",
+          "Focus",
+          "Uploading",
+          "Uploaded",
+          "Disabled"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 3,
+    "variantCount": 7,
     "variants": [
       "State=Active",
+      "State=Disabled",
       "State=Error",
-      "State=Idle"
+      "State=Focus",
+      "State=Idle",
+      "State=Uploaded",
+      "State=Uploading"
     ]
+  },
+  {
+    "description": "Search, a filter button and the result count for a long list. Active filters show as badges with a way to clear them.",
+    "name": "Filter Bar",
+    "page": "Filter Bar",
+    "properties": [
+      {
+        "name": "Count",
+        "type": "TEXT"
+      },
+      {
+        "name": "Active filters",
+        "type": "BOOLEAN"
+      }
+    ],
+    "variantCount": 0,
+    "variants": []
   },
   {
     "description": "Page footer: a row of links above a legal bar. Use it once, at the bottom of every page. The legal bar is always dark, in both variants and both modes, so it anchors the page.",
@@ -493,14 +583,16 @@
         "options": [
           "Read",
           "Hover",
-          "Editing"
+          "Editing",
+          "Focus"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 3,
+    "variantCount": 4,
     "variants": [
       "State=Editing",
+      "State=Focus",
       "State=Hover",
       "State=Read"
     ]
@@ -582,6 +674,27 @@
     ]
   },
   {
+    "description": "One office: city, address and phone. Use it on the contact page.",
+    "name": "Location Card",
+    "page": "Location Card",
+    "properties": [
+      {
+        "name": "City",
+        "type": "TEXT"
+      },
+      {
+        "name": "Address",
+        "type": "TEXT"
+      },
+      {
+        "name": "Phone",
+        "type": "TEXT"
+      }
+    ],
+    "variantCount": 0,
+    "variants": []
+  },
+  {
     "description": "Ascendum logo. Full is the wordmark lockup, Compact is the mark only. Colours are deliberately not bound to Light and Dark: a logo is chosen, not recoloured by a theme. The choice is the Context mode: Default gives the dark logo, Inverted gives the light one. The light mark has no backing layer and reads only on a dark surface.",
     "name": "Logo",
     "page": "Logo",
@@ -600,6 +713,23 @@
       "Size=Compact",
       "Size=Full"
     ]
+  },
+  {
+    "description": "A row of client or award logos. Each slot holds one logo, in one colour. It follows the Context mode of the section around it.",
+    "name": "Logo Strip",
+    "page": "Logo Strip",
+    "properties": [
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show title",
+        "type": "BOOLEAN"
+      }
+    ],
+    "variantCount": 0,
+    "variants": []
   },
   {
     "description": "One row in a dropdown or context menu. Use Default for everyday actions and Error for the one action that destroys something. Selected shows a tick for a choice that is on. Do not use it for navigation between pages.",
@@ -623,17 +753,20 @@
         "options": [
           "Default",
           "Hover",
-          "Selected"
+          "Selected",
+          "Focus"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 5,
+    "variantCount": 7,
     "variants": [
       "Tone=Default, State=Default",
+      "Tone=Default, State=Focus",
       "Tone=Default, State=Hover",
       "Tone=Default, State=Selected",
       "Tone=Error, State=Default",
+      "Tone=Error, State=Focus",
       "Tone=Error, State=Hover"
     ]
   },
@@ -653,13 +786,15 @@
       {
         "name": "Variant",
         "options": [
-          "Default"
+          "Default",
+          "Compact"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 1,
+    "variantCount": 2,
     "variants": [
+      "Variant=Compact",
       "Variant=Default"
     ]
   },
@@ -680,6 +815,35 @@
     "variants": [
       "Inverted=False"
     ]
+  },
+  {
+    "description": "One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts.",
+    "name": "Person Card",
+    "page": "Person Card",
+    "properties": [
+      {
+        "name": "Name",
+        "type": "TEXT"
+      },
+      {
+        "name": "Role",
+        "type": "TEXT"
+      },
+      {
+        "name": "Bio text",
+        "type": "TEXT"
+      },
+      {
+        "name": "Bio",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Link label",
+        "type": "TEXT"
+      }
+    ],
+    "variantCount": 0,
+    "variants": []
   },
   {
     "description": "Determinate progress for a task with a known length, such as an upload or a migration. Set the width of the Fill layer on the instance to show the value. Use Small inside cards and tables and Large when the bar is the main thing on screen. Pair it with a label and a percentage. Do not use it when the length is unknown.",
@@ -998,15 +1162,19 @@
         "options": [
           "Default",
           "Hover",
-          "Active"
+          "Active",
+          "Focus",
+          "Active focus"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 3,
+    "variantCount": 5,
     "variants": [
       "State=Active",
+      "State=Active focus",
       "State=Default",
+      "State=Focus",
       "State=Hover"
     ]
   },
@@ -1099,7 +1267,9 @@
         "options": [
           "Default",
           "Hover",
-          "Active"
+          "Active",
+          "Focus",
+          "Active focus"
         ],
         "type": "VARIANT"
       },
@@ -1112,12 +1282,16 @@
         "type": "VARIANT"
       }
     ],
-    "variantCount": 6,
+    "variantCount": 10,
     "variants": [
+      "State=Active focus, Count=False",
+      "State=Active focus, Count=True",
       "State=Active, Count=False",
       "State=Active, Count=True",
       "State=Default, Count=False",
       "State=Default, Count=True",
+      "State=Focus, Count=False",
+      "State=Focus, Count=True",
       "State=Hover, Count=False",
       "State=Hover, Count=True"
     ]
@@ -1141,14 +1315,16 @@
           "Default",
           "Hover",
           "Selected",
-          "Header"
+          "Header",
+          "Focus"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 4,
+    "variantCount": 5,
     "variants": [
       "State=Default",
+      "State=Focus",
       "State=Header",
       "State=Hover",
       "State=Selected"

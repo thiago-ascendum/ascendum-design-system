@@ -17,9 +17,10 @@ export default {
       avoid: ['Mixing Header rows into the body.', 'Highlighting more than one row.'],
       tokens: [
         ['surface-container', '--surface-container', 'Row fill'],
-        ['surface-container-high', '--surface-container-high', 'Hover fill'],
+        ['surface-hover', '--surface-hover', 'Hover fill'],
         ['surface-container-low', '--surface-container-low', 'Selected and Header fill'],
         ['outline-variant', '--outline-variant', 'Bottom hairline'],
+        ['focus, border-width/focus', '--focus, --border-width-focus', 'Focus ring, drawn inside the row'],
         ['component/table/cell-padding-h', '--table-cell-padding-h', 'Left, right and gap between cells'],
         ['component/table/cell-padding-v', '--table-cell-padding-v', 'Top and bottom padding'],
       ],

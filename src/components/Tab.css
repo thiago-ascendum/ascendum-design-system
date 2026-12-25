@@ -1,4 +1,5 @@
-/* Tab. Every value is a token from build/tokens.css, bound the same way as the Figma component. */
+/* Tab. Every value is a token from build/tokens.css, bound the same way as the Figma component.
+   Every state keeps the same line box, so the label stays vertically centred. */
 .ds-tab {
   display: inline-flex; align-items: center; gap: var(--tabs-count-gap);
   padding: var(--tabs-padding-v) 0;
@@ -7,12 +8,12 @@
   border: 0; border-bottom: var(--border-width-button) solid var(--transparent); border-radius: 0;
 }
 .ds-tab:hover { color: var(--on-surface); }
-.ds-tab:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 2px; }
+.ds-tab:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }
 .ds-tab__count {
   display: inline-flex; align-items: center; justify-content: center;
   padding: var(--tabs-count-padding-v) var(--tabs-count-padding-h); border-radius: var(--radius-pill);
   font: 700 var(--text-label-size)/1.3 Barlow, system-ui, sans-serif;
   background: var(--surface-container-low); color: var(--on-surface-variant);
 }
-.ds-tab--active { font: 700 var(--text-button-size)/0.95 Barlow, system-ui, sans-serif; color: var(--on-surface); border-bottom-color: var(--outline); }
+.ds-tab--active { font: 700 var(--text-button-size)/1.3 Barlow, system-ui, sans-serif; color: var(--on-surface); border-bottom-color: var(--outline); }
 .ds-tab--active .ds-tab__count { background: var(--inverse-surface); color: var(--inverse-on-surface); }

@@ -12,7 +12,7 @@ export function Table({ children, ...rest }) {
     <div role="table" className="ds-table" {...rest}>
       {children !== undefined ? children : (
         <>
-          <TableToolbar title="Projects" count="24 items" />
+          <TableToolbar title="Projects" count="4 items" />
           <TableRow state="header">{['Project', 'Team', 'Status', 'Updated']}</TableRow>
           <TableRow>{['Website redesign', 'Design', 'In review', '2 days ago']}</TableRow>
           <TableRow>{['Mortgage portal', 'Engineering', 'In progress', 'Today']}</TableRow>

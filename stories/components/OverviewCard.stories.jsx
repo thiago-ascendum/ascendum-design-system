@@ -13,7 +13,7 @@ const group = (title, rows) => (
 );
 
 const content = [
-  <OverviewCard.Header key="h" title="Project Overview">
+  <OverviewCard.Header key="h" title="Project overview">
     <p>The platform is evolving into a modern, scalable enterprise solution designed to simplify complex workflows and provide a more cohesive user experience.</p>
     <p>The project focuses on improving usability, streamlining key processes, and establishing a reusable design foundation that supports future growth and fits into the existing development workflow.</p>
   </OverviewCard.Header>,
@@ -22,7 +22,7 @@ const content = [
       <KeyStakeholdersCard.Row name="Meridian Bank" relationship="Client" />
       <KeyStakeholdersCard.Row name="Ascendum Solutions, Inc" relationship="Implementation partner" logo />
     </KeyStakeholdersCard>
-    {group('Product & Strategy', [
+    {group('Product & strategy', [
       ['Daniel Okoye', 'Product Development Manager, Meridian', 'blue'],
       ['Priya Nair', 'Product Manager, Ascendum', 'purple'],
       ['Tom Hendricks', 'Head of Design, Ascendum', 'red'],
@@ -38,7 +38,7 @@ const content = [
     ])}
   </OverviewCard.Team>,
   <OverviewCard.Footer key="f" caption="Design by Ascendum Solutions © 2026 All Rights Reserved">
-    <Button label="Visit Website" />
+    <Button label="Visit website" />
   </OverviewCard.Footer>,
 ];
 
@@ -76,7 +76,7 @@ export default {
       ],
       a11y: [
         'The card is an article with a level 2 title and level 3 sections, so headings give the outline.',
-        'The Visit Website button is a real button with a visible focus ring.',
+        'The Visit website button is a real button with a visible focus ring.',
         'Text passes AA contrast in both Context modes.',
       ],
       open: ['This documents a project, it is not product UI. Should it live in a separate documentation kit?'],

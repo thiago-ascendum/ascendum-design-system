@@ -26,7 +26,7 @@ Clean-up after the design review of 5 November.
 ### Type scale: H1 to H7, one size layer, Text 200%
 
 - Headings run H1 to H7 without gaps, biggest first. `Heading/H3` (20 px) is now `Heading/H5` and `Body/Large Bold` is now `Heading/H6`, so no text changed size. New: `Heading/H1` (48 / 36), `Heading/H3` (32 / 28), `Heading/H7` (16 bold).
-- Every size comes from one Accessibility layer (`type-size/13` to `type-size/56`), as in the DS StratNova. Roles in Dimension (`font-size/*`) point to it per Desktop and Mobile.
+- Every size comes from one Accessibility layer (`type-size/13` to `type-size/56`). Roles in Dimension (`font-size/*`) point to it per Desktop and Mobile.
 - Text 200% doubles every size, as browser zoom does (WCAG 1.4.4). In code sizes are rem, and `[data-text-scale="200"]` reproduces the mode.
 - In code, `--text-h3-size` for the 20 px size becomes `--text-h5-size`.
 
@@ -58,7 +58,7 @@ Code mirrors Figma, name for name. A new blocking check, `pipeline/07_props_mirr
 ### Status colours, solid and tonal
 
 - Error, warning, success and info are tonal palettes of 11 tones (10 to 98), built from the four colours already approved (tones 40, 95, 20, 60). Tone is CIE L*: two tones 50 apart pass 4.5:1.
-- Five roles per status, as in the DS StratNova: `error` is the solid fill, tone 40 in both modes, with `on-error` (white) on it; `error-container` with `on-error-container`; `on-surface-error` for text, icons and borders on any surface (tone 40 Light, 80 Dark).
+- Five roles per status: `error` is the solid fill, tone 40 in both modes, with `on-error` (white) on it; `error-container` with `on-error-container`; `on-surface-error` for text, icons and borders on any surface (tone 40 Light, 80 Dark).
 - The old `error` role is now `on-surface-error`: every binding kept its colour. In code, `--error` used for text becomes `--on-surface-error`.
 - In Dark mode status text moved from tone 60 to 80: lighter, and AA on surface, container and container-low. On container-high, highest, hover and pressed, text uses on-surface only.
 - `outline-medium` (search field at rest, drop zones, placeholders) was 1.3:1 on the Light page and 2.2:1 on container-high in Dark, under the 3:1 a control border needs. It now points to neutral/650 in Light and neutral/600 in Dark: 3.3:1 or more on every surface where it sits. Visible: those borders are darker in Light and lighter in Dark.

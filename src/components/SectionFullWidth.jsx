@@ -10,9 +10,12 @@ import './SectionFullWidth.css';
 export function SectionFullWidth({ layout = 'text-left', children }) {
   const hasText = layout !== 'media-only';
   const hasMedia = layout !== 'text-only';
+  // The order follows the Figma layers, so Text Right keeps the media first when the columns stack.
+  const media = hasMedia ? <div className="ds-section-full-width__media" role="img" aria-label="Media placeholder" /> : null;
   return (
     <section className={`ds-section-full-width ds-section-full-width--${layout}`}>
       <div className="ds-section-full-width__row">
+        {layout === 'text-right' ? media : null}
         {hasText ? (
           <div className="ds-section-full-width__text">
             {children || (
@@ -23,9 +26,7 @@ export function SectionFullWidth({ layout = 'text-left', children }) {
             )}
           </div>
         ) : null}
-        {hasMedia ? (
-          <div className="ds-section-full-width__media" role="img" aria-label="Media placeholder" />
-        ) : null}
+        {layout === 'text-right' ? null : media}
       </div>
     </section>
   );

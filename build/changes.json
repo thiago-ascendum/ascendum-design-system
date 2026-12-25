@@ -11,6 +11,12 @@
  "components": {
   "added": [
    ".Slider / In use demo (3 variants)",
+   "Content Card (3 variants)",
+   "Cookie Banner (1 variants)",
+   "Filter Bar (1 variants)",
+   "Location Card (1 variants)",
+   "Logo Strip (1 variants)",
+   "Person Card (1 variants)",
    "Stat Card (1 variants)"
   ],
   "descriptionsChanged": 45,
@@ -24,6 +30,16 @@
    ]
   ],
   "variants": [
+   {
+    "after": 5,
+    "before": 3,
+    "component": "Accordion Item",
+    "gone": [],
+    "new": [
+     "State=Expanded focus",
+     "State=Focus"
+    ]
+   },
    {
     "after": 12,
     "before": 20,
@@ -78,7 +94,7 @@
     "new": []
    },
    {
-    "after": 3,
+    "after": 4,
     "before": 6,
     "component": "Breadcrumb Item",
     "gone": [
@@ -91,6 +107,7 @@
     ],
     "new": [
      "State=Current",
+     "State=Focus",
      "State=Hover",
      "State=Link"
     ]
@@ -158,12 +175,26 @@
     ]
    },
    {
-    "after": 4,
+    "after": 6,
     "before": 3,
     "component": "Combobox",
     "gone": [],
     "new": [
+     "State=Disabled",
+     "State=Error",
      "State=Hover"
+    ]
+   },
+   {
+    "after": 7,
+    "before": 3,
+    "component": "File Uploader",
+    "gone": [],
+    "new": [
+     "State=Disabled",
+     "State=Focus",
+     "State=Uploaded",
+     "State=Uploading"
     ]
    },
    {
@@ -183,6 +214,15 @@
     "new": [
      "Type=Text, State=Hover",
      "Type=Textarea, State=Hover"
+    ]
+   },
+   {
+    "after": 4,
+    "before": 3,
+    "component": "Inline Edit",
+    "gone": [],
+    "new": [
+     "State=Focus"
     ]
    },
    {
@@ -220,7 +260,7 @@
     ]
    },
    {
-    "after": 5,
+    "after": 7,
     "before": 6,
     "component": "Menu Item",
     "gone": [
@@ -229,18 +269,22 @@
      "Tone=Danger, State=Selected"
     ],
     "new": [
+     "Tone=Default, State=Focus",
      "Tone=Error, State=Default",
+     "Tone=Error, State=Focus",
      "Tone=Error, State=Hover"
     ]
    },
    {
-    "after": 1,
+    "after": 2,
     "before": 2,
     "component": "Navigation Bar",
     "gone": [
      "Variant=Inverted"
     ],
-    "new": []
+    "new": [
+     "Variant=Compact"
+    ]
    },
    {
     "after": 1,
@@ -398,11 +442,42 @@
    {
     "after": 5,
     "before": 3,
+    "component": "Side Nav Item",
+    "gone": [],
+    "new": [
+     "State=Active focus",
+     "State=Focus"
+    ]
+   },
+   {
+    "after": 5,
+    "before": 3,
     "component": "Slider",
     "gone": [],
     "new": [
      "State=Hover",
      "State=Pressed"
+    ]
+   },
+   {
+    "after": 10,
+    "before": 6,
+    "component": "Tab",
+    "gone": [],
+    "new": [
+     "State=Active focus, Count=False",
+     "State=Active focus, Count=True",
+     "State=Focus, Count=False",
+     "State=Focus, Count=True"
+    ]
+   },
+   {
+    "after": 5,
+    "before": 4,
+    "component": "Table Row",
+    "gone": [],
+    "new": [
+     "State=Focus"
     ]
    },
    {
@@ -427,7 +502,7 @@
     ]
    }
   ],
-  "variantsAfter": 210,
+  "variantsAfter": 233,
   "variantsBefore": 243
  },
  "from": "2026-11-25T22:35:13.816Z",
@@ -436,7 +511,9 @@
    "Heading/H1",
    "Heading/H5",
    "Heading/H6",
-   "Heading/H7"
+   "Heading/H7",
+   "UI/Avatar Medium",
+   "UI/Avatar Small"
   ],
   "changed": [
    [
@@ -451,29 +528,29 @@
   ]
  },
  "summary": {
-  "added": 101,
+  "added": 103,
   "components": [
    47,
-   48
+   54
   ],
-  "componentsWithNewVariants": 27,
+  "componentsWithNewVariants": 33,
   "removed": 32,
   "renamed": 51,
   "styles": [
    27,
-   28
+   30
   ],
-  "valueChanges": 48,
+  "valueChanges": 51,
   "variables": [
    254,
-   323
+   325
   ],
   "variants": [
    243,
-   210
+   233
   ]
  },
- "to": "2026-12-08T17:22:35.242Z",
+ "to": "2026-12-25T18:17:11.732Z",
  "variables": {
   "added": [
    [
@@ -560,6 +637,11 @@
     "Accessibility",
     "type-size/56",
     "Default: 56; Text 200%: 112"
+   ],
+   [
+    "Component",
+    "component/group-card/list-gap",
+    "Desktop: 16; Mobile: 16"
    ],
    [
     "Component",
@@ -913,6 +995,11 @@
    ],
    [
     "Semantic",
+    "inverse-surface-hover",
+    "Dark: neutral/200; Light: neutral/850"
+   ],
+   [
+    "Semantic",
     "on-error",
     "Dark: brand/white; Light: brand/white"
    ],
@@ -983,6 +1070,20 @@
    ]
   ],
   "changed": [
+   [
+    "Component",
+    "component/group-card/gap",
+    "Desktop",
+    "16",
+    "20"
+   ],
+   [
+    "Component",
+    "component/group-card/gap",
+    "Mobile",
+    "16",
+    "20"
+   ],
    [
     "Component",
     "component/inline-edit/padding-h",
@@ -1276,6 +1377,13 @@
     "Dark",
     "status/info",
     "info/80"
+   ],
+   [
+    "Semantic",
+    "on-surface-placeholder",
+    "Dark",
+    "neutral/600",
+    "neutral/500"
    ],
    [
     "Semantic",

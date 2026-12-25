@@ -23,10 +23,16 @@ images_dir = sys.argv[sys.argv.index("--images") + 1] if "--images" in sys.argv 
 
 
 def bux(code, limit="2000000"):
-    r = subprocess.run([BUX, "eval", "-", limit], input=code, capture_output=True, text=True,
+    # Output goes to a file, not a pipe: through a pipe the CLI answer is cut at 64 KB (measured 25 Dec 2026).
+    import tempfile
+    with tempfile.TemporaryFile("w+") as tmp:
+        subprocess.run([BUX, "eval", "-", limit], input=code, stdout=tmp, stderr=subprocess.DEVNULL, text=True,
                        cwd=os.path.dirname(BUX), env=dict(os.environ, BRIDGEUX_FILE=FILE), timeout=600)
+        tmp.seek(0); raw = tmp.read()
+    # The background Figma prints a notice line ("BridgeUX: ...") before the JSON: skip notice lines.
+    out = "\n".join(l for l in raw.splitlines() if not l.startswith("BridgeUX:")).strip()
     try:
-        return json.loads(r.stdout.strip())
+        return json.loads(out)
     except Exception:
         return None
 

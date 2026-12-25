@@ -17,7 +17,7 @@ export default {
       avoid: ['Using the Error tone for anything that can be undone.', 'Showing a tick and a shortcut on the same row.'],
       tokens: [
         ['surface-container', '--surface-container', 'Fill of the row'],
-        ['surface-container-high', '--surface-container-high', 'Fill on hover'],
+        ['surface-hover', '--surface-hover', 'Fill on hover'],
         ['on-surface', '--on-surface', 'Label and tick'],
         ['on-surface-variant', '--on-surface-variant', 'Shortcut'],
         ['on-surface-error', '--on-surface-error', 'Label of the Error tone'],
@@ -25,7 +25,7 @@ export default {
         ['component/menu-item/padding-h', '--menu-item-padding-h', 'Left and right padding'],
         ['component/menu-item/padding-v', '--menu-item-padding-v', 'Top and bottom padding'],
       ],
-      a11y: ['The row is a button with role="menuitem"; a Selected row is a "menuitemcheckbox" with aria-checked.', 'A focus ring is drawn inside the row. Figma draws none: an open point.', 'The row is 42px high, under the 44px touch target.'],
+      a11y: ['The row is a button with role="menuitem"; a Selected row is a "menuitemcheckbox" with aria-checked.', 'Keyboard focus is a 2px ring drawn inside the row, so the list never clips it.', 'The row is 42px high, under the 44px touch target.'],
       open: ['Shortcuts are written as Ctrl+D. Should Mac symbols be shown too?'],
     },
   },

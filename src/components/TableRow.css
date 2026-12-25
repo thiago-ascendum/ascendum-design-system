@@ -8,6 +8,9 @@
 }
 .ds-table-row__cell { flex: 1 1 0; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ds-table-row__cell:first-child { flex-grow: 1.5; }
-.ds-table-row:hover { background: var(--surface-container-high); }
+.ds-table-row:hover { background: var(--surface-hover); }
+/* Keyboard focus, drawn inside the edge so the table never clips it. A row is not focusable by itself:
+   this shows when the row gets a tabIndex, or when something inside it has keyboard focus. */
+.ds-table-row:focus-visible, .ds-table-row:has(:focus-visible) { outline: var(--border-width-focus) solid var(--focus); outline-offset: calc(-2 * var(--border-width-focus)); }
 .ds-table-row--selected { background: var(--surface-container-low); }
 .ds-table-row--header, .ds-table-row--header:hover { background: var(--surface-container-low); color: var(--on-surface-variant); font: 700 var(--text-label-size)/1.2 Barlow, system-ui, sans-serif; }

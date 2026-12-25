@@ -8,7 +8,7 @@ export default {
   decorators: [(Story) => <div style={{ width: 440 }}><Story /></div>],
   parameters: {
     ds: {
-      lead: 'A drop zone for adding files. It says what is accepted, and when an upload fails it says why and offers a way to try again.',
+      lead: 'A drop zone for adding files. It says what is accepted, shows the file while it uploads and once it is in, and when an upload fails it says why and offers a way to try again.',
       group: 'Molecules',
       figma: '84:147',
       code: 'src/components/FileUploader.jsx',
@@ -20,6 +20,9 @@ export default {
 export const Idle = {};
 export const Active = { args: { state: 'active' } };
 export const Error = { args: { state: 'error' } };
+export const Uploading = { args: { state: 'uploading', value: { name: 'project-brief.pdf', progress: 40 } } };
+export const Uploaded = { args: { state: 'uploaded', value: { name: 'project-brief.pdf', size: '2.4 MB' } } };
+export const Disabled = { args: { state: 'disabled' } };
 
 export const InUse = {
   name: 'In use: a project brief form',

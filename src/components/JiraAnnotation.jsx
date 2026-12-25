@@ -50,7 +50,7 @@ export function JiraAnnotation() {
       </div>
       <div className="ds-jira-annotation__section">
         <div className="ds-jira-annotation__focus">
-          <h3 className="ds-jira-annotation__label">Review Focus</h3>
+          <h3 className="ds-jira-annotation__label">Review focus</h3>
           <ul className="ds-jira-annotation__list">
             {FOCUS.map((t) => (
               <li className="ds-jira-annotation__item" key={t}><span className="ds-jira-annotation__chevron"><Chevron /></span><span className="ds-jira-annotation__text">{t}</span></li>
@@ -59,7 +59,7 @@ export function JiraAnnotation() {
         </div>
       </div>
       <div className="ds-jira-annotation__section ds-jira-annotation__section--ruled">
-        <h3 className="ds-jira-annotation__label">Design Requirements</h3>
+        <h3 className="ds-jira-annotation__label">Design requirements</h3>
         <ol className="ds-jira-annotation__list">
           {REQUIREMENTS.map((t, i) => (
             <li className="ds-jira-annotation__item" key={t}><span className="ds-jira-annotation__number" aria-hidden="true">{i + 1}.</span><span className="ds-jira-annotation__text">{t}</span></li>
@@ -67,7 +67,7 @@ export function JiraAnnotation() {
         </ol>
       </div>
       <div className="ds-jira-annotation__section ds-jira-annotation__section--ruled">
-        <h3 className="ds-jira-annotation__label">Acceptance Criteria</h3>
+        <h3 className="ds-jira-annotation__label">Acceptance criteria</h3>
         <ul className="ds-jira-annotation__list">
           {CRITERIA.map((t) => (
             <li className="ds-jira-annotation__item" key={t}><span className="ds-jira-annotation__check"><Check /></span><span className="ds-jira-annotation__text">{t}</span></li>

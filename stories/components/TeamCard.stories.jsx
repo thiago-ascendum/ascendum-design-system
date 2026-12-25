@@ -8,7 +8,7 @@ const people = [
   ['Liam Walsh', 'UX Designer, Ascendum', 'blue'],
 ];
 const content = [
-  <TeamCard.Title key="t">Product &amp; Strategy</TeamCard.Title>,
+  <TeamCard.Title key="t">Product &amp; strategy</TeamCard.Title>,
   <TeamCard.List key="l">
     {people.map(([name, role, tone]) => <TeamCard.Member key={name} name={name} role={role} tone={tone} />)}
   </TeamCard.List>,
@@ -35,6 +35,7 @@ export default {
       avoid: ['Listing more than six people in one card.', 'Adding contact details here.'],
       tokens: [
         ['component/group-card/gap', '--group-card-gap', 'Space between the title and the rows'],
+        ['component/group-card/list-gap', '--group-card-list-gap', 'Space between one row and the next'],
         ['component/group-card/padding-h', '--group-card-padding-h', 'Left and right padding'],
         ['component/group-card/padding-v', '--group-card-padding-v', 'Top and bottom padding'],
         ['surface', '--ctx-surface', 'Fill, follows the Context mode'],

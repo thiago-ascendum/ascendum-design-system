@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-26T19:00:19.988Z",
- "count": 50,
+ "generatedAt": "2026-12-25T18:22:52.603Z",
+ "count": 56,
  "docs": {
   "Avatar": {
    "name": "Avatar",
@@ -98,6 +98,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -147,7 +151,7 @@
       {
        "kind": "row",
        "a": "Text style",
-       "b": "UI/Label"
+       "b": "UI/Avatar Small"
       },
       {
        "kind": "text",
@@ -302,6 +306,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -422,7 +430,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Neutral is the only tone without a meaning. Is one enough?"
+       "text": "Neutral is the default and has no meaning of its own. Is one such tone enough?"
       },
       {
        "kind": "text",
@@ -810,7 +818,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Should internal tools get rounded corners? The audit raises it at 9:30."
+       "text": "Should internal tools get rounded corners? The audit raises it."
       },
       {
        "kind": "text",
@@ -938,6 +946,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -987,7 +999,7 @@
       {
        "kind": "row",
        "a": "Corner radius",
-       "b": "0"
+       "b": "3 (box)"
       },
       {
        "kind": "row",
@@ -1121,6 +1133,10 @@
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -1294,6 +1310,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -1421,6 +1441,11 @@
        "kind": "check",
        "title": "Contrast",
        "text": "Text 5.0:1 on its background in light mode. Passes AA."
+      },
+      {
+       "kind": "check",
+       "title": "Error",
+       "text": "The red border is never the only signal. Put a short message under the field, as Form Field does."
       }
      ]
     },
@@ -1531,6 +1556,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -1580,7 +1609,7 @@
       {
        "kind": "row",
        "a": "Corner radius",
-       "b": "0"
+       "b": "999 (ring)"
       },
       {
        "kind": "row",
@@ -1667,7 +1696,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Six states, none repeated."
+       "text": "Five states for each value, none repeated."
       },
       {
        "kind": "check",
@@ -1683,11 +1712,6 @@
        "kind": "check",
        "title": "Disabled",
        "text": "Muted, for either one."
-      },
-      {
-       "kind": "text",
-       "style": "UI/Caption",
-       "text": "Selected and focus used to look alike. They no longer do."
       }
      ]
     },
@@ -1754,6 +1778,10 @@
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -1893,7 +1921,7 @@
    "page": "Slider",
    "docId": "1104:2566",
    "title": "Slider",
-   "lead": "Picks a value inside a range. The label and the current value always sit beside it.",
+   "lead": "Picks a value inside a range. The label and the current value always sit above it.",
    "chips": [
     "Atom",
     "Proposed, not reviewed",
@@ -1937,6 +1965,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -1976,7 +2008,7 @@
       {
        "kind": "row",
        "a": "Corner radius",
-       "b": "0"
+       "b": "2 (track), round thumb"
       },
       {
        "kind": "text",
@@ -2188,6 +2220,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -2237,7 +2273,7 @@
       {
        "kind": "row",
        "a": "Corner radius",
-       "b": "0"
+       "b": "999 (track)"
       },
       {
        "kind": "row",
@@ -2259,12 +2295,6 @@
        "swatch": "surface-container",
        "name": "surface-container",
        "value": "#FFFFFF"
-      },
-      {
-       "kind": "token",
-       "swatch": "outline",
-       "name": "outline",
-       "value": "#212121"
       },
       {
        "kind": "token",
@@ -2309,6 +2339,12 @@
        "value": "24"
       },
       {
+       "kind": "token",
+       "swatch": null,
+       "name": "component/toggle/knob",
+       "value": "17"
+      },
+      {
        "kind": "text",
        "style": "UI/Caption",
        "text": "and 3 more"
@@ -2341,7 +2377,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Disabled is kept, with the same question as Checkbox."
+       "text": "Disabled is kept. Is a disabled setting the right experience, or should the setting be hidden with a reason?"
       },
       {
        "kind": "text",
@@ -2403,6 +2439,10 @@
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -2580,7 +2620,7 @@
    "chips": [
     "Molecule",
     "Proposed, not reviewed",
-    "3 variants",
+    "4 variants",
     "Properties: State, Separator"
    ],
    "rows": [
@@ -2599,8 +2639,8 @@
        "set": "Breadcrumb Item"
       },
       {
-       "label": "Current",
-       "variant": "State=Current",
+       "label": "Focus",
+       "variant": "State=Focus",
        "set": "Breadcrumb Item"
       }
      ]
@@ -2623,11 +2663,20 @@
        "label": "Current",
        "variant": "State=Current",
        "set": "Breadcrumb Item"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
+       "set": "Breadcrumb Item"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -2723,7 +2772,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring around the link, drawn as its own state. The current page is not a link and takes no focus."
       },
       {
        "kind": "check",
@@ -2783,6 +2832,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -2822,12 +2875,12 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "12 · 16 (header), 16 (body)"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "8 (between lines)"
       },
       {
        "kind": "row",
@@ -2949,7 +3002,7 @@
    "chips": [
     "Molecule",
     "Proposed, not reviewed",
-    "4 variants",
+    "6 variants",
     "Properties: State"
    ],
    "rows": [
@@ -2976,11 +3029,25 @@
        "label": "Focus",
        "variant": "State=Focus",
        "set": "Combobox"
+      },
+      {
+       "label": "Error",
+       "variant": "State=Error",
+       "set": "Combobox"
+      },
+      {
+       "label": "Disabled",
+       "variant": "State=Disabled",
+       "set": "Combobox"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -3112,7 +3179,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "A Focus state exists, without a separate ring."
+       "text": "A visible ring, drawn as its own state."
       },
       {
        "kind": "check",
@@ -3123,6 +3190,11 @@
        "kind": "check",
        "title": "Contrast",
        "text": "Text 5.0:1 on its background in light mode. Passes AA."
+      },
+      {
+       "kind": "check",
+       "title": "Error",
+       "text": "The red border is never the only signal. Put a short message under the field, as Form Field does."
       }
      ]
     },
@@ -3151,11 +3223,11 @@
    "page": "File Uploader",
    "docId": "1104:3347",
    "title": "File Uploader",
-   "lead": "A drop zone for adding files. It says what is accepted, and when an upload fails it says why and offers a way to try again.",
+   "lead": "A drop zone for adding files. It says what is accepted, shows progress while a file uploads and confirms when it is in. When an upload fails it says why and offers a way to try again.",
    "chips": [
     "Molecule",
     "Proposed, not reviewed",
-    "3 variants",
+    "7 variants",
     "Properties: State"
    ],
    "rows": [
@@ -3177,11 +3249,35 @@
        "label": "Error",
        "variant": "State=Error",
        "set": "File Uploader"
+      },
+      {
+       "label": "Uploading",
+       "variant": "State=Uploading",
+       "set": "File Uploader"
+      },
+      {
+       "label": "Uploaded",
+       "variant": "State=Uploaded",
+       "set": "File Uploader"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
+       "set": "File Uploader"
+      },
+      {
+       "label": "Disabled",
+       "variant": "State=Disabled",
+       "set": "File Uploader"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -3312,7 +3408,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring around the drop zone, drawn as its own state. Try again is a Button and brings its own ring."
       },
       {
        "kind": "check",
@@ -3328,6 +3424,11 @@
        "kind": "text",
        "style": "UI/Footnote",
        "text": "The UI icon set has no upload icon and no error icon. Plus and Warning stand in for them."
+      },
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "Uploading and Uploaded are new and proposed: the file name, then a Progress Bar or a tick. Disabled is drawn at 40% opacity, the rule of the system. Should the zone be hidden instead of disabled?"
       },
       {
        "kind": "text",
@@ -3431,6 +3532,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -3480,7 +3585,7 @@
       {
        "kind": "row",
        "a": "Corner radius",
-       "b": "0"
+       "b": "4 (field)"
       },
       {
        "kind": "row",
@@ -3564,7 +3669,7 @@
       {
        "kind": "check",
        "title": "Target",
-       "text": "73 px high. Meets the 44 px touch target."
+       "text": "The field is 47 px high. Meets the 44 px touch target."
       },
       {
        "kind": "check",
@@ -3579,7 +3684,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Help text now shows only on error. The audit suggests an info icon for optional help. Not built yet."
+       "text": "Today the message is drawn only in the Error state. The audit suggests an info icon for optional help. Not built yet."
       },
       {
        "kind": "text",
@@ -3605,7 +3710,7 @@
    "chips": [
     "Molecule",
     "Proposed, not reviewed",
-    "3 variants",
+    "4 variants",
     "Properties: State"
    ],
    "rows": [
@@ -3627,11 +3732,20 @@
        "label": "Editing",
        "variant": "State=Editing",
        "set": "Inline Edit"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
+       "set": "Inline Edit"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -3734,7 +3848,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring, drawn as its own state. Enter starts editing."
       },
       {
        "kind": "check",
@@ -3775,11 +3889,11 @@
    "page": "Menu Item",
    "docId": "1104:3769",
    "title": "Menu Item",
-   "lead": "One action in a menu. A shortcut sits on the right, or a tick if the choice is on. The Error tone is reserved for the action that cannot be undone.",
+   "lead": "One action in a menu. A shortcut sits on the right, or a tick if the choice is on. The Error tone is reserved for the action that cannot be undone. It has no Selected state: an action that deletes is never a setting.",
    "chips": [
     "Molecule",
     "Proposed, not reviewed",
-    "5 variants",
+    "7 variants",
     "Properties: Tone, State"
    ],
    "rows": [
@@ -3801,6 +3915,11 @@
        "label": "Selected",
        "variant": "Tone=Default, State=Selected",
        "set": "Menu Item"
+      },
+      {
+       "label": "Focus",
+       "variant": "Tone=Default, State=Focus",
+       "set": "Menu Item"
       }
      ]
     },
@@ -3817,11 +3936,20 @@
        "label": "Hover",
        "variant": "Tone=Error, State=Hover",
        "set": "Menu Item"
+      },
+      {
+       "label": "Focus",
+       "variant": "Tone=Error, State=Focus",
+       "set": "Menu Item"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -3935,7 +4063,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring, drawn inside the row so the menu never clips it."
       },
       {
        "kind": "check",
@@ -4038,6 +4166,10 @@
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -4228,6 +4360,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -4355,7 +4491,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "A Focus state exists, without a separate ring."
+       "text": "A visible ring, drawn as its own state."
       },
       {
        "kind": "check",
@@ -4366,6 +4502,11 @@
        "kind": "check",
        "title": "Contrast",
        "text": "Text 5.0:1 on its background in light mode. Passes AA."
+      },
+      {
+       "kind": "check",
+       "title": "Error",
+       "text": "The red border is never the only signal. Put a short message under the field, as Form Field does."
       }
      ]
     },
@@ -4375,7 +4516,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Muted and Compact have no rule for when to use them."
+       "text": "Muted has no rule for when to use it."
       },
       {
        "kind": "text",
@@ -4468,6 +4609,10 @@
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -4615,6 +4760,11 @@
        "kind": "check",
        "title": "Contrast",
        "text": "Text 5.0:1 on its background in light mode. Passes AA."
+      },
+      {
+       "kind": "check",
+       "title": "Error",
+       "text": "The red border is never the only signal. Put a short message under the field, as Form Field does."
       }
      ]
     },
@@ -4703,6 +4853,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -4742,7 +4896,7 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "24 · 24 · 24 · 24"
       },
       {
        "kind": "row",
@@ -4825,7 +4979,7 @@
       {
        "kind": "check",
        "title": "Contrast",
-       "text": "Text 21.0:1 on its background in light mode. Passes AA."
+       "text": "Text 16.1:1 on its background in light mode. Passes AA."
       }
      ]
     },
@@ -4881,6 +5035,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -4915,7 +5073,7 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "416 × 157 px"
+       "b": "416 × 165 px"
       },
       {
        "kind": "row",
@@ -4925,7 +5083,7 @@
       {
        "kind": "row",
        "a": "Gap",
-       "b": "16"
+       "b": "20"
       },
       {
        "kind": "row",
@@ -4986,7 +5144,7 @@
        "kind": "token",
        "swatch": null,
        "name": "component/group-card/gap",
-       "value": "16"
+       "value": "20"
       },
       {
        "kind": "token",
@@ -5108,7 +5266,7 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "416 × 277 px"
+       "b": "416 × 297 px"
       },
       {
        "kind": "row",
@@ -5118,7 +5276,7 @@
       {
        "kind": "row",
        "a": "Gap",
-       "b": "16"
+       "b": "20"
       },
       {
        "kind": "row",
@@ -5197,7 +5355,7 @@
        "kind": "token",
        "swatch": null,
        "name": "component/group-card/gap",
-       "value": "16"
+       "value": "20"
       },
       {
        "kind": "text",
@@ -5245,7 +5403,7 @@
    "chips": [
     "Molecule",
     "Proposed, not reviewed",
-    "6 variants",
+    "10 variants",
     "Properties: State, Count"
    ],
    "rows": [
@@ -5266,6 +5424,16 @@
       {
        "label": "Active",
        "variant": "State=Active, Count=False",
+       "set": "Tab"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus, Count=False",
+       "set": "Tab"
+      },
+      {
+       "label": "Active focus",
+       "variant": "State=Active focus, Count=False",
        "set": "Tab"
       }
      ]
@@ -5288,11 +5456,25 @@
        "label": "Active",
        "variant": "State=Active, Count=True",
        "set": "Tab"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus, Count=True",
+       "set": "Tab"
+      },
+      {
+       "label": "Active focus",
+       "variant": "State=Active focus, Count=True",
+       "set": "Tab"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -5361,7 +5543,7 @@
        "kind": "token",
        "swatch": "transparent",
        "name": "transparent",
-       "value": "#000000"
+       "value": "#00000000"
       },
       {
        "kind": "token",
@@ -5395,7 +5577,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring around the whole tab, 6 px outside, for inactive and active tabs."
       },
       {
        "kind": "check",
@@ -5467,6 +5649,10 @@
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -5654,6 +5840,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -5693,17 +5883,17 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "8 · 12 · 8 · 12 (bubble)"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "-7"
+       "b": "-7 (arrow overlap)"
       },
       {
        "kind": "row",
        "a": "Corner radius",
-       "b": "0"
+       "b": "4 (bubble)"
       },
       {
        "kind": "row",
@@ -5794,7 +5984,7 @@
    "chips": [
     "Organism",
     "Proposed, not reviewed",
-    "3 variants",
+    "5 variants",
     "Properties: State"
    ],
    "rows": [
@@ -5816,11 +6006,25 @@
        "label": "Expanded",
        "variant": "State=Expanded",
        "set": "Accordion Item"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
+       "set": "Accordion Item"
+      },
+      {
+       "label": "Expanded focus",
+       "variant": "State=Expanded focus",
+       "set": "Accordion Item"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -5863,7 +6067,7 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "24 · 24 · 24 · 24 (header)"
       },
       {
        "kind": "row",
@@ -5935,7 +6139,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring inside the header, collapsed and expanded."
       },
       {
        "kind": "check",
@@ -5996,7 +6200,16 @@
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -6034,12 +6247,12 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "32 · 32 · 32 · 32 (header)"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "16 (body)"
       },
       {
        "kind": "row",
@@ -6166,6 +6379,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -6200,7 +6417,7 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "520 × 325 px"
+       "b": "520 × 357 px"
       },
       {
        "kind": "row",
@@ -6210,7 +6427,7 @@
       {
        "kind": "row",
        "a": "Gap",
-       "b": "20"
+       "b": "20, and 52 above the actions"
       },
       {
        "kind": "row",
@@ -6266,7 +6483,7 @@
        "kind": "token",
        "swatch": "transparent",
        "name": "transparent",
-       "value": "#000000"
+       "value": "#00000000"
       },
       {
        "kind": "token",
@@ -6381,17 +6598,17 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "1366 × 235 px"
+       "b": "1366 × 243 px"
       },
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "48 · 96 (links), 16 · 96 (legal bar)"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "16 (heading to links), 8 (links)"
       },
       {
        "kind": "row",
@@ -6504,7 +6721,7 @@
    "page": "Page rhythm",
    "docId": "1104:9561",
    "title": "Page rhythm",
-   "lead": "The signature alternation from DESIGN.md: light, light, dark, light, dark. Depth comes from contrast between sections, not from shadow. Every block here is an instance; change the component and every page using this pattern follows.",
+   "lead": "The signature alternation: light, light, dark, light, dark. Depth comes from contrast between sections, not from shadow. Every block here is an instance; change the component and every page using this pattern follows.",
    "chips": [
     "Pattern",
     "Proposed, not reviewed",
@@ -6585,6 +6802,10 @@
     {
      "name": "In use",
      "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
     }
    ],
    "side": [
@@ -6624,12 +6845,12 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "24 · 32 · 24 · 32"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "12 (between buttons)"
       },
       {
        "kind": "row",
@@ -6679,7 +6900,7 @@
        "kind": "token",
        "swatch": "transparent",
        "name": "transparent",
-       "value": "#000000"
+       "value": "#00000000"
       },
       {
        "kind": "token",
@@ -6805,17 +7026,17 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "480 × 1154 px"
+       "b": "480 × 1202 px"
       },
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "32 · 32 · 20 · 32"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "16 (between cards)"
       },
       {
        "kind": "row",
@@ -6985,17 +7206,17 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "480 × 1031 px"
+       "b": "480 × 1034 px"
       },
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "32 · 32 · 32 · 32"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "20 (inside a section)"
       },
       {
        "kind": "row",
@@ -7118,11 +7339,11 @@
    "page": "Navigation Bar",
    "docId": "1104:5134",
    "title": "Navigation Bar",
-   "lead": "The top bar of a page: logo, a few links and one call to action.",
+   "lead": "The top bar of a page: logo, a few links and one call to action. Compact is for narrow screens: the mark and one Menu button.",
    "chips": [
     "Organism",
     "Proposed, not reviewed",
-    "1 variant",
+    "2 variants",
     "Properties: Context mode"
    ],
    "rows": [
@@ -7139,11 +7360,20 @@
        "label": "Inverted surface",
        "variant": "Variant=Default",
        "set": "Navigation Bar"
+      },
+      {
+       "label": "Compact",
+       "variant": "Variant=Compact",
+       "set": "Navigation Bar"
       }
      ]
     }
    ],
    "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
     {
      "name": "In use",
      "inverted": false
@@ -7191,7 +7421,7 @@
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "32 (between links)"
       },
       {
        "kind": "row",
@@ -7229,7 +7459,7 @@
        "kind": "token",
        "swatch": "transparent",
        "name": "transparent",
-       "value": "#000000"
+       "value": "#00000000"
       },
       {
        "kind": "token",
@@ -7294,6 +7524,11 @@
       },
       {
        "kind": "text",
+       "style": "UI/Footnote",
+       "text": "Compact is new and proposed. The menu it opens is not drawn yet, and the icon set has no menu icon."
+      },
+      {
+       "kind": "text",
        "style": "UI/Caption",
        "text": "For the owner to answer. Nothing here was decided for them."
       }
@@ -7313,7 +7548,7 @@
    "chips": [
     "Organism",
     "Proposed, not reviewed",
-    "3 variants",
+    "5 variants",
     "Properties: State"
    ],
    "rows": [
@@ -7333,6 +7568,16 @@
       },
       {
        "label": "Active",
+       "variant": null,
+       "set": null
+      },
+      {
+       "label": "Focus",
+       "variant": null,
+       "set": null
+      },
+      {
+       "label": "Active focus",
        "variant": null,
        "set": null
       }
@@ -7436,7 +7681,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring inside the row, for inactive and active items. It takes the colour of the row text."
       },
       {
        "kind": "check",
@@ -7446,7 +7691,7 @@
       {
        "kind": "check",
        "title": "Contrast",
-       "text": "Text 14.8:1 on its real background, inverse-surface. Passes AA. The Hover state is drawn at 15% opacity and was not measured."
+       "text": "Text 14.8:1 on its real background, inverse-surface. Passes AA. On Hover the text keeps its colour and is 8.9:1 on inverse-surface-hover."
       }
      ]
     },
@@ -7456,12 +7701,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Hover is drawn at 15% opacity and is hard to read in both modes."
-      },
-      {
-       "kind": "text",
-       "style": "UI/Caption",
-       "text": "For the owner to answer. Nothing here was decided for them."
+       "text": "None open."
       }
      ]
     }
@@ -7670,17 +7910,17 @@
      "inverted": false,
      "cells": [
       {
-       "label": "2",
+       "label": "2 columns",
        "variant": "Columns=2",
        "set": "Section / Columns"
       },
       {
-       "label": "3",
+       "label": "3 columns",
        "variant": "Columns=3",
        "set": "Section / Columns"
       },
       {
-       "label": "4",
+       "label": "4 columns",
        "variant": "Columns=4",
        "set": "Section / Columns"
       }
@@ -7691,17 +7931,17 @@
      "inverted": true,
      "cells": [
       {
-       "label": "2",
+       "label": "2 columns",
        "variant": "Columns=2",
        "set": "Section / Columns"
       },
       {
-       "label": "3",
+       "label": "3 columns",
        "variant": "Columns=3",
        "set": "Section / Columns"
       },
       {
-       "label": "4",
+       "label": "4 columns",
        "variant": "Columns=4",
        "set": "Section / Columns"
       }
@@ -7926,7 +8166,7 @@
       {
        "kind": "rule",
        "tag": "Avoid",
-       "text": "Resize the media by hand, switch the mode"
+       "text": "Resize the media by hand"
       },
       {
        "kind": "rule",
@@ -8046,11 +8286,6 @@
        "kind": "text",
        "style": "UI/Footnote",
        "text": "This is a website section. The audit says the system is first for internal tools. Should website sections live in this library, or in a website file?"
-      },
-      {
-       "kind": "text",
-       "style": "UI/Footnote",
-       "text": "Eight variants that differ by layout. Could layout be a property of one section?"
       },
       {
        "kind": "text",
@@ -8439,7 +8674,7 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Quote": "“They didn't just build what we asked for.”"
+    "Quote": "“They didn’t just build what we asked for.”"
    },
    "figmaId": "90:64"
   },
@@ -8751,7 +8986,7 @@
        "kind": "token",
        "swatch": "transparent",
        "name": "transparent",
-       "value": "#000000"
+       "value": "#00000000"
       },
       {
        "kind": "token",
@@ -8826,6 +9061,1098 @@
    "defaults": {},
    "figmaId": "90:77"
   },
+  "Content Card": {
+   "name": "Content Card",
+   "page": "Content Card",
+   "docId": "1262:107",
+   "title": "Content Card",
+   "lead": "A card that links to one piece of content: a case study or a news article. Media on top, optional tags, a title, a short summary and a link.",
+   "chips": [
+    "Organism",
+    "Proposed, not reviewed",
+    "3 variants",
+    "Properties: Title, Text, Link label, Tags, State"
+   ],
+   "rows": [
+    {
+     "title": "all",
+     "inverted": false,
+     "cells": [
+      {
+       "label": "Default",
+       "variant": "State=Default",
+       "set": "Content Card"
+      },
+      {
+       "label": "Hover",
+       "variant": "State=Hover",
+       "set": "Content Card"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
+       "set": "Content Card"
+      }
+     ]
+    }
+   ],
+   "inUse": [],
+   "side": [
+    {
+     "title": "Use",
+     "items": [
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Use one card for one case study or one article"
+      },
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Keep the title to two lines and the summary to three"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Put a button inside it; the whole card is the link"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Mix cards with and without media in one row"
+      }
+     ]
+    },
+    {
+     "title": "Measures",
+     "items": [
+      {
+       "kind": "row",
+       "a": "Size",
+       "b": "400 × 439 px"
+      },
+      {
+       "kind": "row",
+       "a": "Padding",
+       "b": "32 · 32 · 32 · 32 (body)"
+      },
+      {
+       "kind": "row",
+       "a": "Gap",
+       "b": "16"
+      },
+      {
+       "kind": "row",
+       "a": "Corner radius",
+       "b": "20"
+      },
+      {
+       "kind": "row",
+       "a": "Border",
+       "b": "1"
+      },
+      {
+       "kind": "row",
+       "a": "Text style",
+       "b": "Heading/H5"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "Default variant, desktop."
+      }
+     ]
+    },
+    {
+     "title": "Key tokens",
+     "items": [
+      {
+       "kind": "token",
+       "swatch": "surface-container",
+       "name": "surface-container",
+       "value": "#FFFFFF"
+      },
+      {
+       "kind": "token",
+       "swatch": "outline-variant",
+       "name": "outline-variant",
+       "value": "#ECECEC"
+      },
+      {
+       "kind": "token",
+       "swatch": "surface-container-low",
+       "name": "surface-container-low",
+       "value": "#FAFAFA"
+      },
+      {
+       "kind": "token",
+       "swatch": "outline-medium",
+       "name": "outline-medium",
+       "value": "#888888"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface",
+       "name": "on-surface",
+       "value": "#212121"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface-variant",
+       "name": "on-surface-variant",
+       "value": "#6F6F6F"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "radius/container",
+       "value": "20"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "border-width/hairline",
+       "value": "1"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "radius/none",
+       "value": "0"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "and 3 more"
+      }
+     ]
+    },
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "kind": "check",
+       "title": "Focus",
+       "text": "A visible ring, 6 px outside the card. The whole card is one link."
+      },
+      {
+       "kind": "check",
+       "title": "Target",
+       "text": "The whole card."
+      },
+      {
+       "kind": "check",
+       "title": "Contrast",
+       "text": "Text 16.1:1 on its background in light mode. Passes AA."
+      }
+     ]
+    },
+    {
+     "title": "Open questions",
+     "items": [
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "Hover darkens the border only. Should the media react too?"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "The media is a placeholder until photographs are supplied."
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "For the owner to answer. Nothing here was decided for them."
+      }
+     ]
+    }
+   ],
+   "footer": "New on 24 December 2026, not in a release yet · Owner: to be named · Reviewed by: nobody yet",
+   "defaults": {
+    "Title": "A network of networks",
+    "Text": "A care network needed one place for its members to share what works. We built it with them.",
+    "Link label": "View case study",
+    "Tags": true
+   },
+   "figmaId": "1244:8069"
+  },
+  "Person Card": {
+   "name": "Person Card",
+   "page": "Person Card",
+   "docId": "1262:502",
+   "title": "Person Card",
+   "lead": "One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts.",
+   "chips": [
+    "Organism",
+    "Proposed, not reviewed",
+    "One component",
+    "Properties: Name, Role, Bio text, Bio, Link label"
+   ],
+   "rows": [
+    {
+     "title": "all",
+     "inverted": false,
+     "cells": [
+      {
+       "label": "Default",
+       "variant": "Person Card",
+       "set": "Person Card"
+      }
+     ]
+    }
+   ],
+   "inUse": [],
+   "side": [
+    {
+     "title": "Use",
+     "items": [
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Use the Avatar until an approved photograph exists"
+      },
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Keep the bio to three lines, or hide it"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Use it for organisations; use Key Stakeholders Card"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Add contact details beyond one link"
+      }
+     ]
+    },
+    {
+     "title": "Measures",
+     "items": [
+      {
+       "kind": "row",
+       "a": "Size",
+       "b": "320 × 293 px"
+      },
+      {
+       "kind": "row",
+       "a": "Padding",
+       "b": "32 · 32 · 32 · 32"
+      },
+      {
+       "kind": "row",
+       "a": "Gap",
+       "b": "16"
+      },
+      {
+       "kind": "row",
+       "a": "Corner radius",
+       "b": "20"
+      },
+      {
+       "kind": "row",
+       "a": "Border",
+       "b": "1"
+      },
+      {
+       "kind": "row",
+       "a": "Text style",
+       "b": "Heading/H6"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "Default variant, desktop."
+      }
+     ]
+    },
+    {
+     "title": "Key tokens",
+     "items": [
+      {
+       "kind": "token",
+       "swatch": "surface-container",
+       "name": "surface-container",
+       "value": "#FFFFFF"
+      },
+      {
+       "kind": "token",
+       "swatch": "outline-variant",
+       "name": "outline-variant",
+       "value": "#ECECEC"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface",
+       "name": "on-surface",
+       "value": "#212121"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface-variant",
+       "name": "on-surface-variant",
+       "value": "#6F6F6F"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/2xs",
+       "value": "16"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/xs",
+       "value": "32"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "radius/container",
+       "value": "20"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "border-width/hairline",
+       "value": "1"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/3xs",
+       "value": "8"
+      }
+     ]
+    },
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "kind": "check",
+       "title": "Target",
+       "text": "The link row is 24 px high. Give it room on mobile."
+      },
+      {
+       "kind": "check",
+       "title": "Contrast",
+       "text": "Text 16.1:1 on its background in light mode. Passes AA."
+      }
+     ]
+    },
+    {
+     "title": "Open questions",
+     "items": [
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "The website shows photographs. Photo avatars are not drawn in Avatar yet."
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "For the owner to answer. Nothing here was decided for them."
+      }
+     ]
+    }
+   ],
+   "footer": "New on 24 December 2026, not in a release yet · Owner: to be named · Reviewed by: nobody yet",
+   "defaults": {
+    "Name": "Amara Bello",
+    "Role": "Design lead",
+    "Bio text": "Amara leads design across our product work. She joined in 2019 from a product studio in Lagos.",
+    "Bio": true,
+    "Link label": "LinkedIn"
+   },
+   "figmaId": "1244:8071"
+  },
+  "Location Card": {
+   "name": "Location Card",
+   "page": "Location Card",
+   "docId": "1262:715",
+   "title": "Location Card",
+   "lead": "One office: city, address and phone. Use it on the contact page.",
+   "chips": [
+    "Organism",
+    "Proposed, not reviewed",
+    "One component",
+    "Properties: City, Address, Phone"
+   ],
+   "rows": [
+    {
+     "title": "all",
+     "inverted": false,
+     "cells": [
+      {
+       "label": "Default",
+       "variant": "Location Card",
+       "set": "Location Card"
+      }
+     ]
+    }
+   ],
+   "inUse": [],
+   "side": [
+    {
+     "title": "Use",
+     "items": [
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Use one card for one office"
+      },
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Write the phone number in international format"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Add opening hours or a map here"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Use it for people; use Person Card"
+      }
+     ]
+    },
+    {
+     "title": "Measures",
+     "items": [
+      {
+       "kind": "row",
+       "a": "Size",
+       "b": "320 × 153 px"
+      },
+      {
+       "kind": "row",
+       "a": "Padding",
+       "b": "32 · 32 · 32 · 32"
+      },
+      {
+       "kind": "row",
+       "a": "Gap",
+       "b": "16"
+      },
+      {
+       "kind": "row",
+       "a": "Corner radius",
+       "b": "20"
+      },
+      {
+       "kind": "row",
+       "a": "Border",
+       "b": "1"
+      },
+      {
+       "kind": "row",
+       "a": "Text style",
+       "b": "Heading/H6"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "Default variant, desktop."
+      }
+     ]
+    },
+    {
+     "title": "Key tokens",
+     "items": [
+      {
+       "kind": "token",
+       "swatch": "surface-container",
+       "name": "surface-container",
+       "value": "#FFFFFF"
+      },
+      {
+       "kind": "token",
+       "swatch": "outline-variant",
+       "name": "outline-variant",
+       "value": "#ECECEC"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface",
+       "name": "on-surface",
+       "value": "#212121"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface-variant",
+       "name": "on-surface-variant",
+       "value": "#6F6F6F"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/2xs",
+       "value": "16"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/xs",
+       "value": "32"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "radius/container",
+       "value": "20"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "border-width/hairline",
+       "value": "1"
+      }
+     ]
+    },
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "kind": "check",
+       "title": "Contrast",
+       "text": "Text 16.1:1 on its background in light mode. Passes AA."
+      }
+     ]
+    },
+    {
+     "title": "Open questions",
+     "items": [
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "None open."
+      }
+     ]
+    }
+   ],
+   "footer": "New on 24 December 2026, not in a release yet · Owner: to be named · Reviewed by: nobody yet",
+   "defaults": {
+    "City": "Cincinnati, USA",
+    "Address": "10290 Alliance Road\nCincinnati, OH 45242",
+    "Phone": "+1 513 792 5100"
+   },
+   "figmaId": "1244:8084"
+  },
+  "Logo Strip": {
+   "name": "Logo Strip",
+   "page": "Logo Strip",
+   "docId": "1262:902",
+   "title": "Logo Strip",
+   "lead": "A row of client or award logos. Each slot holds one logo, in one colour. It follows the Context mode of the section around it.",
+   "chips": [
+    "Organism",
+    "Proposed, not reviewed",
+    "One component",
+    "Properties: Title, Show title"
+   ],
+   "rows": [
+    {
+     "title": "all",
+     "inverted": false,
+     "cells": [
+      {
+       "label": "Default",
+       "variant": "Logo Strip",
+       "set": "Logo Strip"
+      }
+     ]
+    }
+   ],
+   "inUse": [],
+   "side": [
+    {
+     "title": "Use",
+     "items": [
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Show every logo in one colour"
+      },
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Keep four to eight logos in a strip"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Mix award badges and client logos in one strip"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Scale a logo by hand; fit it to its slot"
+      }
+     ]
+    },
+    {
+     "title": "Measures",
+     "items": [
+      {
+       "kind": "row",
+       "a": "Size",
+       "b": "1366 × 206 px"
+      },
+      {
+       "kind": "row",
+       "a": "Padding",
+       "b": "48 · 96 · 48 · 96"
+      },
+      {
+       "kind": "row",
+       "a": "Gap",
+       "b": "32"
+      },
+      {
+       "kind": "row",
+       "a": "Corner radius",
+       "b": "0"
+      },
+      {
+       "kind": "row",
+       "a": "Text style",
+       "b": "Heading/H5"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "Default variant, desktop."
+      }
+     ]
+    },
+    {
+     "title": "Key tokens",
+     "items": [
+      {
+       "kind": "token",
+       "swatch": "ctx/surface",
+       "name": "ctx/surface",
+       "value": "#F5F5F5"
+      },
+      {
+       "kind": "token",
+       "swatch": "ctx/on-surface",
+       "name": "ctx/on-surface",
+       "value": "#212121"
+      },
+      {
+       "kind": "token",
+       "swatch": "surface-container-low",
+       "name": "surface-container-low",
+       "value": "#FAFAFA"
+      },
+      {
+       "kind": "token",
+       "swatch": "outline-medium",
+       "name": "outline-medium",
+       "value": "#888888"
+      },
+      {
+       "kind": "token",
+       "swatch": "on-surface-variant",
+       "name": "on-surface-variant",
+       "value": "#6F6F6F"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/xs",
+       "value": "32"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/md",
+       "value": "96"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/sm",
+       "value": "48"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "size/full-width",
+       "value": "1366"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "and 3 more"
+      }
+     ]
+    },
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "kind": "check",
+       "title": "Contrast",
+       "text": "Title 14.8:1 on its background in light mode. Passes AA."
+      }
+     ]
+    },
+    {
+     "title": "Open questions",
+     "items": [
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "The slots are placeholders. Real logos come from the brand owner."
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "For the owner to answer. Nothing here was decided for them."
+      }
+     ]
+    }
+   ],
+   "footer": "New on 24 December 2026, not in a release yet · Owner: to be named · Reviewed by: nobody yet",
+   "defaults": {
+    "Title": "Proudly recognised",
+    "Show title": true
+   },
+   "figmaId": "1244:8089"
+  },
+  "Filter Bar": {
+   "name": "Filter Bar",
+   "page": "Filter Bar",
+   "docId": "1262:1117",
+   "title": "Filter Bar",
+   "lead": "Search, a filter button and the result count for a long list. Active filters show as badges with a way to clear them.",
+   "chips": [
+    "Organism",
+    "Proposed, not reviewed",
+    "One component",
+    "Properties: Count, Active filters"
+   ],
+   "rows": [
+    {
+     "title": "all",
+     "inverted": false,
+     "cells": [
+      {
+       "label": "Default",
+       "variant": "Filter Bar",
+       "set": "Filter Bar"
+      }
+     ]
+    }
+   ],
+   "inUse": [],
+   "side": [
+    {
+     "title": "Use",
+     "items": [
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Place it right above the list it filters"
+      },
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Say how many results are showing"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Hide the filters that are active"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Use it for a list of fewer than ten items"
+      }
+     ]
+    },
+    {
+     "title": "Measures",
+     "items": [
+      {
+       "kind": "row",
+       "a": "Size",
+       "b": "1174 × 116 px"
+      },
+      {
+       "kind": "row",
+       "a": "Padding",
+       "b": "0 · 0 · 0 · 0"
+      },
+      {
+       "kind": "row",
+       "a": "Gap",
+       "b": "16"
+      },
+      {
+       "kind": "row",
+       "a": "Corner radius",
+       "b": "0"
+      },
+      {
+       "kind": "row",
+       "a": "Text style",
+       "b": "Body/Default"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "Default variant, desktop."
+      }
+     ]
+    },
+    {
+     "title": "Key tokens",
+     "items": [
+      {
+       "kind": "token",
+       "swatch": "on-surface-variant",
+       "name": "on-surface-variant",
+       "value": "#6F6F6F"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/2xs",
+       "value": "16"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "size/container",
+       "value": "1174"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/3xs",
+       "value": "8"
+      }
+     ]
+    },
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "kind": "check",
+       "title": "Focus",
+       "text": "Search Bar and both buttons bring their own ring."
+      },
+      {
+       "kind": "check",
+       "title": "Contrast",
+       "text": "Text 5.0:1 on its background in light mode. Passes AA."
+      }
+     ]
+    },
+    {
+     "title": "Open questions",
+     "items": [
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "The filter panel itself is not drawn. Drawer can hold it."
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "For the owner to answer. Nothing here was decided for them."
+      }
+     ]
+    }
+   ],
+   "footer": "New on 24 December 2026, not in a release yet · Owner: to be named · Reviewed by: nobody yet",
+   "defaults": {
+    "Count": "Showing 12 of 86 case studies",
+    "Active filters": true
+   },
+   "figmaId": "1244:8105"
+  },
+  "Cookie Banner": {
+   "name": "Cookie Banner",
+   "page": "Cookie Banner",
+   "docId": "1262:1357",
+   "title": "Cookie Banner",
+   "lead": "Consent for cookies. It sits on the inverted surface, at the bottom of the page, until the person chooses. Reject and Accept carry the same weight on purpose.",
+   "chips": [
+    "Organism",
+    "Proposed, not reviewed",
+    "One component",
+    "Properties: Title, Text"
+   ],
+   "rows": [
+    {
+     "title": "all",
+     "inverted": false,
+     "cells": [
+      {
+       "label": "Default",
+       "variant": "Cookie Banner",
+       "set": "Cookie Banner"
+      }
+     ]
+    }
+   ],
+   "inUse": [],
+   "side": [
+    {
+     "title": "Use",
+     "items": [
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Give Reject all and Accept all the same weight"
+      },
+      {
+       "kind": "rule",
+       "tag": "Do",
+       "text": "Keep the text to two lines"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Block the page until the person chooses"
+      },
+      {
+       "kind": "rule",
+       "tag": "Avoid",
+       "text": "Hide the link to the cookie settings"
+      }
+     ]
+    },
+    {
+     "title": "Measures",
+     "items": [
+      {
+       "kind": "row",
+       "a": "Size",
+       "b": "560 × 188 px"
+      },
+      {
+       "kind": "row",
+       "a": "Padding",
+       "b": "32 · 32 · 32 · 32"
+      },
+      {
+       "kind": "row",
+       "a": "Gap",
+       "b": "16"
+      },
+      {
+       "kind": "row",
+       "a": "Corner radius",
+       "b": "20"
+      },
+      {
+       "kind": "row",
+       "a": "Text style",
+       "b": "Heading/H6"
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "Default variant, desktop."
+      }
+     ]
+    },
+    {
+     "title": "Key tokens",
+     "items": [
+      {
+       "kind": "token",
+       "swatch": "inverse-surface",
+       "name": "inverse-surface",
+       "value": "#212121"
+      },
+      {
+       "kind": "token",
+       "swatch": "inverse-on-surface",
+       "name": "inverse-on-surface",
+       "value": "#F5F5F5"
+      },
+      {
+       "kind": "token",
+       "swatch": "inverse-on-surface-variant",
+       "name": "inverse-on-surface-variant",
+       "value": "#C0C0C0"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/2xs",
+       "value": "16"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/xs",
+       "value": "32"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "radius/container",
+       "value": "20"
+      },
+      {
+       "kind": "token",
+       "swatch": null,
+       "name": "space/3xs",
+       "value": "8"
+      }
+     ]
+    },
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "kind": "check",
+       "title": "Focus",
+       "text": "The three buttons bring their own ring."
+      },
+      {
+       "kind": "check",
+       "title": "Contrast",
+       "text": "Text 14.8:1 on its background in light mode. Passes AA."
+      }
+     ]
+    },
+    {
+     "title": "Open questions",
+     "items": [
+      {
+       "kind": "text",
+       "style": "UI/Footnote",
+       "text": "Its place on the page is not set by the component: bottom right on desktop and full width on mobile, to confirm."
+      },
+      {
+       "kind": "text",
+       "style": "UI/Caption",
+       "text": "For the owner to answer. Nothing here was decided for them."
+      }
+     ]
+    }
+   ],
+   "footer": "New on 24 December 2026, not in a release yet · Owner: to be named · Reviewed by: nobody yet",
+   "defaults": {
+    "Title": "Cookies on this site",
+    "Text": "We use essential cookies to run the site and, with your consent, analytics cookies to improve it."
+   },
+   "figmaId": "1244:8131"
+  },
   "Table": {
    "name": "Table",
    "page": "Table",
@@ -8893,12 +10220,12 @@
       {
        "kind": "row",
        "a": "Padding",
-       "b": "0 · 0 · 0 · 0"
+       "b": "16 · 20 (toolbar and rows)"
       },
       {
        "kind": "row",
        "a": "Gap",
-       "b": "0"
+       "b": "20 (between cells)"
       },
       {
        "kind": "row",
@@ -9025,7 +10352,7 @@
    "chips": [
     "Data display",
     "Proposed, not reviewed",
-    "4 variants",
+    "5 variants",
     "Properties: State"
    ],
    "rows": [
@@ -9051,6 +10378,11 @@
       {
        "label": "Header",
        "variant": "State=Header",
+       "set": "Table Row"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
        "set": "Table Row"
       }
      ]
@@ -9165,7 +10497,7 @@
       {
        "kind": "check",
        "title": "Focus",
-       "text": "No focus state is drawn. Decide whether this component can take focus."
+       "text": "A visible ring, drawn inside the row so the table never clips it."
       },
       {
        "kind": "check",
@@ -9310,7 +10642,7 @@
    "page": "Search and results",
    "docId": "1104:9716",
    "title": "Search and results",
-   "lead": "Search, filter tabs and a result table. Swap the Table for an Empty State instance to show the zero-result case; that swap is the whole point of building both.",
+   "lead": "Search, filter tabs and a result table. Swap the Table for an Empty State instance to show the zero-result case.",
    "chips": [
     "Pattern",
     "Proposed, not reviewed",
@@ -9367,7 +10699,7 @@
    "chips": [
     "Pattern",
     "Proposed, not reviewed",
-    "1 component"
+    "3 components"
    ],
    "rows": [],
    "inUse": [],

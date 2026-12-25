@@ -40,8 +40,8 @@ export default {
       a11y: [
         'Each tab is a button with role="tab" and aria-selected. The row needs role="tablist" and a label.',
         'Only the selected tab is in the tab order (tabindex 0). Move between tabs with the arrow keys, as the example shows.',
-        'Focus is a 2px ring set 2px from the tab. The ring in Button is set 4px away.',
-        'An unselected tab is about 48px high and the selected tab about 42px, because its line height is tighter. The selected tab is under the 44px touch target by about 2px.',
+        'Focus is a 2px ring set 4px away around the whole tab, underline included, as in Button.',
+        'Both states share one line box, so the label is centred and the tab does not change height when selected.',
       ],
       open: [
         'The count is shown as a pill. Is that the right treatment for a number of items?',

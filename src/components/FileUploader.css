@@ -8,15 +8,19 @@
 }
 .ds-file-uploader--active { background: var(--surface-container); border: var(--border-width-button) solid var(--outline); }
 .ds-file-uploader--error { background: var(--surface-container); border: var(--border-width-button) solid var(--on-surface-error); }
+.ds-file-uploader--disabled { opacity: 0.4; cursor: not-allowed; }
+/* The keyboard focus ring goes around the whole zone, as in Figma, when its browse link has focus. */
+.ds-file-uploader:has(.ds-file-uploader__browse:focus-visible) { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }
 .ds-file-uploader__icon { display: inline-flex; color: var(--on-surface); }
 .ds-file-uploader--error .ds-file-uploader__icon { color: var(--on-surface-error); }
 .ds-file-uploader p { margin: 0; }
-.ds-file-uploader__title { font-weight: 700; font-size: var(--text-h6-size); color: var(--on-surface); }
+.ds-file-uploader__title { font-weight: 700; font-size: var(--text-h6-size); color: var(--on-surface); overflow-wrap: anywhere; }
 .ds-file-uploader--error .ds-file-uploader__title { color: var(--on-surface-error); }
 .ds-file-uploader__text { color: var(--on-surface-variant); }
 .ds-file-uploader__hint { font-size: var(--text-footnote-size); color: var(--on-surface-variant); }
 .ds-file-uploader__browse {
   padding: 0; border: 0; background: transparent; font: inherit; color: inherit; text-decoration: underline; cursor: pointer;
 }
-.ds-file-uploader__browse:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }
+.ds-file-uploader__browse:focus-visible { outline: none; }
+.ds-file-uploader__browse:disabled { cursor: not-allowed; }
 .ds-file-uploader__file { display: none; }

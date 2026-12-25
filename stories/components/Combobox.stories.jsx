@@ -20,6 +20,8 @@ export default {
 
 export const Empty = { args: { state: 'empty' } };
 export const Filled = {};
+export const Error = { args: { state: 'error' } };
+export const Disabled = { args: { state: 'disabled', value: [] } };
 
 export const InUse = {
   name: 'In use: choosing reviewers for a project',

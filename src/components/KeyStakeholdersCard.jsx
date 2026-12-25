@@ -23,7 +23,7 @@ function LogoMark() {
 export function KeyStakeholdersCard({ boolean = false, inverted = false, children }) {
   return (
     <section className="ds-key-stakeholders-card" {...(inverted ? { 'data-context': 'inverted' } : {})}>
-      <h3 className="ds-key-stakeholders-card__title">Key Stakeholders</h3>
+      <h3 className="ds-key-stakeholders-card__title">Key stakeholders</h3>
       <ul className="ds-key-stakeholders-card__list" data-boolean={boolean ? 'true' : undefined}>{children}</ul>
     </section>
   );

@@ -4,6 +4,7 @@
   padding: var(--space-2xs) var(--space-md); background: var(--ctx-surface); color: var(--ctx-on-surface); border-radius: 0;
 }
 .ds-navigation-bar__logo { font: 700 32px/1 Barlow, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--ctx-logo); text-decoration: none; }
+.ds-navigation-bar--compact .ds-navigation-bar__logo { display: inline-flex; }
 .ds-navigation-bar__nav { display: flex; align-items: center; gap: var(--space-xs); }
 .ds-navigation-bar__link { font: 400 var(--text-button-size)/1.2 Barlow, system-ui, sans-serif; color: var(--ctx-on-surface); text-decoration: none; }
 .ds-navigation-bar__link:hover { text-decoration: underline; }

@@ -8,8 +8,8 @@
   background: var(--surface-container); color: var(--on-surface);
   font: 700 var(--text-h4-size)/1.2 Barlow, system-ui, sans-serif;
 }
-.ds-accordion-item__header:hover { background: var(--surface-container-high); }
-.ds-accordion-item__header:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: -2px; }
+.ds-accordion-item__header:hover { background: var(--surface-hover); }
+.ds-accordion-item__header:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: calc(-2 * var(--border-width-focus)); }
 .ds-accordion-item__chevron { flex: none; color: var(--on-surface); }
 .ds-accordion-item--expanded .ds-accordion-item__chevron { transform: rotate(180deg); }
 .ds-accordion-item__body { padding: 0 var(--accordion-padding-h) var(--accordion-padding-v); }

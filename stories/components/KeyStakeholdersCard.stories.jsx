@@ -27,6 +27,7 @@ export default {
       avoid: ['Mixing people into this card, use Team Card.', 'Drawing a logo by hand: place the logo or an Avatar.'],
       tokens: [
         ['component/group-card/gap', '--group-card-gap', 'Space between the title and the rows'],
+        ['component/group-card/list-gap', '--group-card-list-gap', 'Space between one row and the next'],
         ['component/group-card/padding-h', '--group-card-padding-h', 'Left and right padding'],
         ['component/group-card/padding-v', '--group-card-padding-v', 'Top and bottom padding'],
         ['surface', '--ctx-surface', 'Fill, follows the Context mode'],
@@ -57,7 +58,7 @@ export const InUse = {
       <div style={{ width: 416 }}><KeyStakeholdersCard>{rows}</KeyStakeholdersCard></div>
       <div style={{ width: 416 }}>
         <TeamCard>
-          <TeamCard.Title>Product &amp; Strategy</TeamCard.Title>
+          <TeamCard.Title>Product &amp; strategy</TeamCard.Title>
           <TeamCard.List>
             <TeamCard.Member name="Daniel Okoye" role="Product Development Manager, Meridian" />
             <TeamCard.Member name="Priya Nair" role="Product Manager, Ascendum" tone="purple" />

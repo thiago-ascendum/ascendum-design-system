@@ -107,7 +107,9 @@ jobs:
           name: preview-site
           path: dist
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        # The site is published only where the repository variable PUBLISH_SITE is 'true'.
+        # A copy of this repository does not publish anything until its admin turns that on.
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.PUBLISH_SITE == 'true'
         with:
           path: dist
 
@@ -116,7 +118,7 @@ jobs:
     # A job of its own: deploying in the same job as the upload sometimes ran before GitHub listed the
     # artifact ("No artifacts named github-pages were found"). Re-running this job reuses the same artifact.
     needs: publish
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.PUBLISH_SITE == 'true'
     runs-on: ubuntu-latest
     permissions:
       actions: read
