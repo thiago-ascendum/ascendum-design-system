@@ -8,4 +8,6 @@
 .ds-filter-bar__result { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3xs) var(--space-2xs); }
 .ds-filter-bar__count { margin: 0; font-size: var(--text-body-size); line-height: 1.25; color: var(--on-surface-variant); }
 .ds-filter-bar__filters { display: flex; flex-wrap: wrap; gap: var(--space-3xs); margin: 0; padding: 0; list-style: none; }
-.ds-filter-bar__filters > li { display: flex; }
+.ds-filter-bar__filters > li { display: flex; min-width: 0; max-width: 100%; }
+/* A long filter name wraps instead of pushing the bar wider than the screen. */
+.ds-filter-bar__filters .ds-badge { min-width: 0; white-space: normal; overflow-wrap: anywhere; }

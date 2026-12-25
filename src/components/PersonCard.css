@@ -14,5 +14,6 @@
   display: inline-flex; align-items: center; gap: var(--space-3xs);
   font-size: var(--text-button-size); font-weight: 700; line-height: 0.95; color: var(--on-surface); text-decoration: none;
 }
+.ds-person-card__link:hover { text-decoration: underline; }
 .ds-person-card__link:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 2px; }
 .ds-person-card__arrow { flex: none; }

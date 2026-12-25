@@ -5,7 +5,7 @@ export default {
   component: PersonCard,
   tags: ['autodocs'],
   // Drawn at 320 wide in Figma. In code the card fills its column, so the story sets the width.
-  decorators: [(Story, context) => (context.name.startsWith('In use') ? <Story /> : <div style={{ width: 320, maxWidth: '100%' }}><Story /></div>)],
+  decorators: [(Story, context) => (context.name.startsWith('In use') ? <Story /> : <div style={{ width: 320, maxWidth: 'calc(100vw - 2rem)' }}><Story /></div>)],
   args: { name: 'Amara Bello', role: 'Design lead', bioText: 'Amara leads design across our product work. She joined in 2019 from a product studio in Lagos.', bio: true, linkLabel: 'LinkedIn', href: 'https://www.linkedin.com/company/ascendum/' },
   parameters: {
     ds: {
@@ -48,7 +48,7 @@ export const InUse = {
   name: 'In use: two people',
   decorators: [],
   render: () => (
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 24, width: 664, maxWidth: '100%' }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 24, width: 664, maxWidth: 'calc(100vw - 2rem)' }}>
       <PersonCard href="https://www.linkedin.com/company/ascendum/" />
       <PersonCard name="Daniel Okoye" role="Engineering manager" bio={false} href="https://www.linkedin.com/company/ascendum/" />
     </div>

@@ -5,7 +5,7 @@ export default {
   component: ContentCard,
   tags: ['autodocs'],
   // Drawn at 400 wide in Figma. In code the card fills its column, so the story sets the width.
-  decorators: [(Story, context) => (context.name.startsWith('In use') ? <Story /> : <div style={{ width: 400, maxWidth: '100%' }}><Story /></div>)],
+  decorators: [(Story, context) => (context.name.startsWith('In use') ? <Story /> : <div style={{ width: 400, maxWidth: 'calc(100vw - 2rem)' }}><Story /></div>)],
   args: { title: 'A network of networks', text: 'A care network needed one place for its members to share what works. We built it with them.', linkLabel: 'View case study', tags: true, href: 'https://www.ascendum.com/' },
   parameters: {
     ds: {
@@ -49,7 +49,7 @@ export const InUse = {
   name: 'In use: a row of two',
   decorators: [],
   render: () => (
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 24, width: 824, maxWidth: '100%' }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 24, width: 824, maxWidth: 'calc(100vw - 2rem)' }}>
       <ContentCard href="https://www.ascendum.com/" />
       <ContentCard title="One record per patient" tags={['Healthcare']} href="https://www.ascendum.com/" />
     </div>
