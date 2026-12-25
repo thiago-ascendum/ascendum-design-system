@@ -25,8 +25,6 @@ import rules from './img/type-rules.png';
 import rulesDark from './img/type-rules-dark.png';
 import doavoid from './img/type-doavoid.png';
 import doavoidDark from './img/type-doavoid-dark.png';
-import findings from './img/type-findings.png';
-import findingsDark from './img/type-findings-dark.png';
 import './foundations.css';
 
 /**
@@ -100,7 +98,6 @@ const TypographyPage = () => (
     <Figma src={inuse} dark={inuseDark} alt="In use." />
     <Figma src={rules} dark={rulesDark} alt="Rules." />
     <Figma src={doavoid} dark={doavoidDark} alt="Do and avoid." />
-    <Figma src={findings} dark={findingsDark} alt="Findings." />
   </div>
 );
 

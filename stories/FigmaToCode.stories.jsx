@@ -11,7 +11,6 @@ import './figma-to-code.css';
  * same order. How a change travels from the Figma file to the code and the site, what the plugin does, what the gate
  * stops, and why the file is built the way it is. The pictures are the real components; the numbers are counted.
  */
-const SITE = 'https://thiago-ascendum.github.io/ascendum-design-system/';
 const REPO = 'https://github.com/thiago-ascendum/ascendum-design-system';
 const count = (o) => Object.entries(o).reduce((n, [k, v]) => (k.startsWith('$') ? n : v && typeof v === 'object' && '$value' in v ? n + 1 : v && typeof v === 'object' ? n + count(v) : n), 0);
 const nVars = count(tokens);
@@ -76,7 +75,7 @@ const Page = () => (
         ))}
       </div>
       <div className="f2c-links">
-        <a href={SITE + 'report/'} target="_top">Health report →</a>
+        <a href="report/" target="_top">Health report →</a>
         <a href={REPO} target="_blank" rel="noreferrer">Repository →</a>
         <a href="https://www.figma.com/design/5lhRMZkLHZijqgdigjk3J1/Ascendum-Design-System?node-id=1124-7904" target="_blank" rel="noreferrer">This page in Figma →</a>
       </div>
