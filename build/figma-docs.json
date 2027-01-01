@@ -7924,7 +7924,7 @@
    "page": "Section / Columns",
    "docId": "1104:9058",
    "title": "Section / Columns",
-   "lead": "Feature block with two to four columns. Use it to set out parallel points of equal weight.",
+   "lead": "Use two to four columns for points of equal weight. The 1 px outline marks the section boundary in this guide only.",
    "chips": [
     "Organism",
     "Proposed, not reviewed",
