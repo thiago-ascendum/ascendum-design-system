@@ -11,7 +11,7 @@ const LINK_LABEL = 'LinkedIn';
 /**
  * One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts.
  * Not for organisations (use Key Stakeholders Card).
- * Props mirror the Figma component: Name, Role, Bio text, Bio, Link label.
+ * Props mirror the Figma component: State, Name, Role, Bio text, Bio, Link label.
  */
 export function PersonCard({ state = 'default', name = NAME, role = ROLE, bioText = BIO_TEXT, bio = true, linkLabel = LINK_LABEL, href, onClick }) {
   const nameId = useId();
