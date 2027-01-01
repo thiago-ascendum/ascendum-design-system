@@ -516,6 +516,54 @@ def props_of(n):
     return out
 
 
+def inherit_scaled_style(layer, node, index, text_names):
+    """Infer only when instance geometry and independent style metrics agree."""
+    parts = node["id"].split(";")
+    if len(parts) < 2 or not parts[0].startswith("I"):
+        return
+    root, master = index.get(parts[0][1:]), index.get(parts[-1])
+    if not root or not master or master["type"] != node["type"]:
+        return
+    base = index.get(root.get("componentId"))
+    if not base:
+        return
+    # REST omits scaleFactor. Dimensions alone are ambiguous after a resize.
+    def scaled(scale):
+        if not scale or scale <= 0 or abs(scale - 1) < 1e-5:
+            return False
+        def agrees(a, b, keys):
+            return any(b.get(k) and a.get(k) and abs(a[k] / b[k] - scale) < .0001 for k in keys)
+        return (agrees(root.get("absoluteBoundingBox", {}), base.get("absoluteBoundingBox", {}), ("width", "height"))
+                and agrees(root, base, ("strokeWeight", "paddingLeft", "paddingTop", "itemSpacing", "cornerRadius")))
+
+    styles = master.get("styles") or {}
+    if node["type"] == "TEXT" and not layer["text"]["style"] and styles.get("text") in text_names:
+        a, b = node.get("style") or {}, master.get("style") or {}
+        if not b.get("fontSize") or not layer["text"]["size"]:
+            return
+        k = layer["text"]["size"] / b["fontSize"]
+        fields = ("fontFamily", "fontStyle", "fontWeight", "textCase", "leadingTrim", "textDecoration", "lineHeightUnit")
+        if (scaled(k) and len(segments(node)) == 1 and len(segments(master)) == 1
+                and all(a.get(key) == b.get(key) for key in fields)
+                and all(abs(a.get(key, 0) - k * b.get(key, 0)) < .001 for key in ("lineHeightPx", "letterSpacing"))):
+            layer["text"]["style"] = text_names[styles["text"]]
+            layer["scaledFrom"] = master["id"]
+    effects = node.get("effects") or []
+    original = master.get("effects") or []
+    if (len(effects) == len(original) == 1 and effects[0]["type"] == "DROP_SHADOW"
+            and styles.get("effect") and not layer["effects"]["styled"] and base.get("strokeWeight")):
+        k = root.get("strokeWeight", 0) / base["strokeWeight"]
+        def shadow(effect, factor):
+            result = dict(effect)
+            for key in ("radius", "spread"):
+                if key in result:
+                    result[key] = round(result[key] * factor, 3)
+            result["offset"] = {key: round(value * factor, 3) for key, value in effect["offset"].items()}
+            return result
+        if scaled(k) and shadow(original[0], k) == shadow(effects[0], 1):
+            layer["effects"].update(styled=True, scaledFrom=master["id"])
+
+
 def read_document(data, var_ids, previous_styles, resolve):
     component_meta, set_meta = data.get("components", {}), data.get("componentSets", {})
     style_map = data.get("styles", {})
@@ -523,6 +571,7 @@ def read_document(data, var_ids, previous_styles, resolve):
     components, layers = [], []
     samples = collections.defaultdict(list)
     pages = data["document"]["children"]
+    index = {n["id"]: n for page in pages for n in walk(page)}
     for page in pages:
         page_name = re.sub(r"^[\s\-—–↳]+|[\s\-—–↳]+$", "", page["name"])
         # node, parent type, nearest set name, innermost component name, inside artwork
@@ -578,6 +627,8 @@ def read_document(data, var_ids, previous_styles, resolve):
                     samples[styles["text"]].append((text_values(n.get("style") or {}), layer_bindings(n)))
             if n.get("effects"):
                 layer["effects"] = {"count": len(n["effects"]), "styled": bool(styles.get("effect"))}
+            if kind == "TEXT" or n.get("effects"):
+                inherit_scaled_style(layer, n, index, text_style_name)
             layers.append(layer)
 
             stack.extend((c, kind, set_name, single, art) for c in reversed(n.get("children", [])))

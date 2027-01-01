@@ -51,6 +51,15 @@ const styles = [
   ...(await figma.getLocalEffectStylesAsync()).map((s) => ({ id: s.id, name: s.name, kind: "EFFECT" })),
 ];
 // Figma scales comparison instances and clears textStyleId. Verify the master and metrics.
+// A mixed node can still have a single font across every visible character.
+function visibleFamily(n) {
+  if (n.fontName !== figma.mixed) return n.fontName.family;
+  const runs = n.getStyledTextSegments(["fontName"]);
+  if (!runs.length) return "(mixed)";
+  const font = runs[0].fontName;
+  return runs.every(r => r.fontName.family === font.family && r.fontName.style === font.style)
+    ? font.family : "(mixed)";
+}
 async function scaledStyle(n) {
   if (!n.id.startsWith("I")) return "";
   const ids = n.id.split(";");
@@ -142,7 +151,7 @@ for (const page of figma.root.children) {
       if (scaled) L.scaledFrom = n.id.split(";").pop();
       const styleId = scaled || n.textStyleId;
       L.text = { chars: t.slice(0, 140), style: n.textStyleId === figma.mixed ? "(several styles)" : (textStyleName[styleId] || null),
-        family: n.fontName === figma.mixed ? "(mixed)" : n.fontName.family, size: n.fontSize === figma.mixed ? null : n.fontSize,
+        family: visibleFamily(n), size: n.fontSize === figma.mixed ? null : n.fontSize,
         typedUpper: t.length > 3 && t === t.toUpperCase() && /[A-Za-z]/.test(t),
         forcedCase: n.textCase !== figma.mixed && n.textCase !== "ORIGINAL" ? n.textCase : null };
     }
