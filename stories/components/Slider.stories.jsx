@@ -36,6 +36,7 @@ export default {
         'A native range input: arrow keys move one step, Shift and arrow ten, Home and End jump to the ends.',
         'Pass an aria-label, or put a visible label next to it. The value beside the label updates while dragging.',
         'The input has a 44px hit area around the visible track.',
+        'Keep the Slider track on outline-medium. In Light, #888888 gives 3.54:1 on white and 3.25:1 on Milky Way. In Dark, use #999999.',
       ],
       open: ['No real use of the Disabled state was found. Keep it?'],
     },
