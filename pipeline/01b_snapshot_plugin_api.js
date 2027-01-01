@@ -45,7 +45,7 @@ const variables = vars.map((v) => {
 
 const textStyles = await figma.getLocalTextStylesAsync();
 const styles = [
-  ...textStyles.map((s) => ({ id: s.id, name: s.name, kind: "TEXT", family: s.fontName.family, weight: s.fontName.style, leadingTrim: s.leadingTrim || "NONE", size: s.fontSize,
+  ...textStyles.map((s) => ({ id: s.id, name: s.name, kind: "TEXT", family: s.fontName.family, weight: s.fontName.style, textWrapStyle: s.textWrapStyle || "AUTO", leadingTrim: s.leadingTrim || "NONE", size: s.fontSize,
     lineHeight: [s.lineHeight.value ?? null, s.lineHeight.unit], letterSpacing: [s.letterSpacing.value, s.letterSpacing.unit] })),
   ...(await figma.getLocalPaintStylesAsync()).map((s) => ({ id: s.id, name: s.name, kind: "FILL" })),
   ...(await figma.getLocalEffectStylesAsync()).map((s) => ({ id: s.id, name: s.name, kind: "EFFECT" })),

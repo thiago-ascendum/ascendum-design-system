@@ -8,3 +8,6 @@
 .ds-location-card__city { margin: 0; font-size: var(--text-h6-size); font-weight: 700; line-height: 1.3; text-box: trim-both cap alphabetic; color: var(--on-surface); }
 .ds-location-card__address { margin: 0; font-style: normal; white-space: pre-line; font-size: var(--text-body-size); line-height: 1.25; text-box: trim-both cap alphabetic; color: var(--on-surface-variant); }
 .ds-location-card__phone { margin: 0; font-size: var(--text-body-size); line-height: 1.25; text-box: trim-both cap alphabetic; color: var(--on-surface); }
+
+.ds-location-card__city { text-wrap: balance; }
+.ds-location-card__address { text-wrap: pretty; }

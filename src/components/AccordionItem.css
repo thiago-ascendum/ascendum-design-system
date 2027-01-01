@@ -15,3 +15,6 @@
 .ds-accordion-item__body { padding: 0 var(--accordion-padding-h) var(--accordion-padding-v); }
 .ds-accordion-item__body[hidden] { display: none; }
 .ds-accordion-item__text { margin: 0; color: var(--on-surface-variant); font: 400 var(--text-body-lg-size)/1.5 Barlow, system-ui, sans-serif; }
+
+.ds-accordion-item__heading { text-wrap: balance; }
+.ds-accordion-item__text { text-wrap: pretty; }

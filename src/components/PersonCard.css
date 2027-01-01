@@ -27,3 +27,6 @@
 @supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
   .ds-person-card__link > span { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
 }
+
+.ds-person-card__name, .ds-person-card__role { text-wrap: balance; }
+.ds-person-card__bio { text-wrap: pretty; }

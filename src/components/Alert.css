@@ -19,3 +19,6 @@
 .ds-alert--warning .ds-alert__icon { color: var(--on-surface-warning); }
 .ds-alert--error { background: var(--error-container); border-color: var(--on-surface-error); }
 .ds-alert--error .ds-alert__icon { color: var(--on-surface-error); }
+
+.ds-alert__title { text-wrap: balance; }
+.ds-alert__text { text-wrap: pretty; }

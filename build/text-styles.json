@@ -1,6 +1,7 @@
 [
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -11,10 +12,12 @@
     ],
     "name": "Heading/Display",
     "size": 56,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "NONE",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -25,10 +28,12 @@
     ],
     "name": "Heading/H1",
     "size": 48,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -4,
       "PERCENT"
@@ -39,10 +44,12 @@
     ],
     "name": "Heading/Stat",
     "size": 44,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -53,10 +60,12 @@
     ],
     "name": "Heading/H2",
     "size": 40,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "NONE",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -67,10 +76,12 @@
     ],
     "name": "Heading/H3",
     "size": 32,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -81,10 +92,12 @@
     ],
     "name": "Heading/H4",
     "size": 24,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -1,
       "PERCENT"
@@ -95,10 +108,12 @@
     ],
     "name": "Heading/H5",
     "size": 20,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -109,10 +124,12 @@
     ],
     "name": "Body/Large",
     "size": 18,
+    "textWrapStyle": "PRETTY",
     "weight": "Regular"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -123,10 +140,12 @@
     ],
     "name": "Heading/H6",
     "size": 18,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -137,10 +156,12 @@
     ],
     "name": "UI/Avatar Medium",
     "size": 17,
+    "textWrapStyle": "AUTO",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -151,10 +172,12 @@
     ],
     "name": "UI/Button",
     "size": 17,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "NONE",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -165,10 +188,12 @@
     ],
     "name": "UI/Control",
     "size": 17,
+    "textWrapStyle": "AUTO",
     "weight": "Regular"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -179,10 +204,12 @@
     ],
     "name": "Body/Default",
     "size": 16,
+    "textWrapStyle": "PRETTY",
     "weight": "Regular"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -193,10 +220,12 @@
     ],
     "name": "Body/Default Semi-Bold",
     "size": 16,
+    "textWrapStyle": "PRETTY",
     "weight": "SemiBold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "NONE",
     "letterSpacing": [
       -1,
       "PERCENT"
@@ -207,10 +236,12 @@
     ],
     "name": "Heading/H7",
     "size": 16,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -221,10 +252,12 @@
     ],
     "name": "Body/Small",
     "size": 15,
+    "textWrapStyle": "PRETTY",
     "weight": "Regular"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -1,
       "PERCENT"
@@ -235,10 +268,12 @@
     ],
     "name": "UI/Pill",
     "size": 15,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -249,10 +284,12 @@
     ],
     "name": "UI/Avatar Small",
     "size": 14,
+    "textWrapStyle": "AUTO",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "NONE",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -263,10 +300,12 @@
     ],
     "name": "UI/Footnote",
     "size": 14,
+    "textWrapStyle": "PRETTY",
     "weight": "Regular"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "CAP_HEIGHT",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -277,10 +316,12 @@
     ],
     "name": "UI/Label",
     "size": 14,
+    "textWrapStyle": "BALANCE",
     "weight": "Bold"
   },
   {
     "family": "Barlow",
+    "leadingTrim": "NONE",
     "letterSpacing": [
       -2,
       "PERCENT"
@@ -291,6 +332,7 @@
     ],
     "name": "UI/Caption",
     "size": 13,
+    "textWrapStyle": "PRETTY",
     "weight": "Regular"
   }
 ]

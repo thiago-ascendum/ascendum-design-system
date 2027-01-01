@@ -36,3 +36,5 @@
 /* Keep the original Figma label slot at normal and enlarged text sizes. */
 .ds-button__label { display: block; text-box: trim-both cap alphabetic; min-inline-size: 0; }
 .ds-button__content { min-block-size: 16px; min-block-size: max(16px, round(nearest, 1lh, 1px)); }
+
+.ds-button__label { text-wrap: balance; }

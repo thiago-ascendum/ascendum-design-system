@@ -24,3 +24,6 @@
 .ds-file-uploader__browse:focus-visible { outline: none; }
 .ds-file-uploader__browse:disabled { cursor: not-allowed; }
 .ds-file-uploader__file { display: none; }
+
+.ds-file-uploader__title { text-wrap: balance; }
+.ds-file-uploader__text { text-wrap: pretty; }

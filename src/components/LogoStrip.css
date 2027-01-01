@@ -14,3 +14,5 @@
   font-size: var(--font-size-caption); line-height: 1.3;
 }
 .ds-logo-strip__slot { flex-basis: var(--logo-strip-slot-width); height: 64px; }
+
+.ds-logo-strip__title { text-wrap: balance; }

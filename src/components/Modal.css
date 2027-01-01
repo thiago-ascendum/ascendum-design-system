@@ -14,3 +14,6 @@
 .ds-modal-overlay::before { content: ''; position: absolute; inset: 0; background: var(--inverse-surface); opacity: 0.6; }
 .ds-modal-overlay > .ds-modal { position: relative; }
 .ds-modal__actions { flex-wrap: wrap; }
+
+.ds-modal__title { text-wrap: balance; }
+.ds-modal__text { text-wrap: pretty; }

@@ -13,3 +13,6 @@
 .ds-team-card__text { display: flex; flex-direction: column; min-width: 0; }
 .ds-team-card__name { font-size: var(--text-body-size); font-weight: 600; line-height: 1.3; color: var(--ctx-on-surface); }
 .ds-team-card__role { font-size: var(--font-size-body-sm); line-height: 1.3; color: var(--ctx-on-surface-variant); }
+
+.ds-team-card__title, .ds-team-card__name, .ds-team-card__role { text-wrap: balance; }
+.ds-team-card__text { text-wrap: pretty; }
