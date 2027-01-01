@@ -42,6 +42,8 @@ export default {
 };
 
 export const Default = {};
+export const Hover = { render: args => <div data-person-preview="hover"><PersonCard {...args} /></div> };
+export const Focus = { render: args => <div data-person-preview="focus"><PersonCard {...args} /></div> };
 export const WithoutBio = { args: { bio: false } };
 
 export const InUse = {
