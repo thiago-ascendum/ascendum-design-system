@@ -13,12 +13,12 @@ export function Table({ title = 'Projects', count, children, ...rest }) {
       {children !== undefined && count != null && <TableToolbar title={title} count={count} />}
       {children !== undefined ? children : (
         <>
-          <TableToolbar title={title} count={count != null ?? '4 items'} />
+          <TableToolbar title={title} count={count ?? '4 items'} />
           <TableRow state="header">{['Project', 'Team', 'Status', 'Updated']}</TableRow>
           <TableRow>{['Website redesign', 'Design', 'In review', '2 days ago']}</TableRow>
           <TableRow>{['Mortgage portal', 'Engineering', 'In progress', 'Today']}</TableRow>
           <TableRow>{['Brand guide site', 'Design', 'Done', '12 Nov']}</TableRow>
-          <TableRow>{['Careers page', 'Content', 'Blocked', '3 weeks ago']}</TableRow>
+          <TableRow state="selected">{['Careers page', 'Content', 'Blocked', '3 weeks ago']}</TableRow>
         </>
       )}
     </div>
@@ -38,7 +38,7 @@ export function TableToolbar({ title, count }) {
     // The toolbar names the table, so it is the table's caption (a table may only hold a caption, row groups and rows).
     <div className="ds-table__toolbar" role="caption">
       <h4 className="ds-table__title">{title}</h4>
-      {count ? <span className="ds-table__count">{count}</span> : null}
+      {count != null && count !== '' ? <span className="ds-table__count">{count}</span> : null}
     </div>
   );
 }

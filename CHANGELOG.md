@@ -8,6 +8,7 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 - **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
 - **Layout and navigation** — The sidebar stays dark. Headings use solid text with a gradient accent. Dialog actions wrap and quote attribution is editable.
 - **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
+- **Table selection** Selected rows keep a 3 px bar on the left during hover and keyboard focus. Table and Table Row now show the selection in Light and Dark.
 - **Slider contrast** Keep the Slider track on outline-medium. In Light, #888888 gives 3.54:1 on white and 3.25:1 on Milky Way. In Dark, use #999999.
 - **Full Width** Showcase is now Full Width with Large media (360 px). Use Text Left for MediaLeft off and Text Right for MediaLeft on. Standard media stays at 320 px. The public SectionShowcase export forwards to SectionFullWidth. Replace direct imports of SectionShowcase.jsx with SectionFullWidth.jsx and use mediaSize="large".
 - **Validation** Form Field reserves one line for feedback. A short error keeps the next field in place. Longer messages wrap. With a label, single-line fields start at 98 px and textareas at 131 px.
