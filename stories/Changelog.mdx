@@ -8,6 +8,11 @@ import { Hero, Section, Index, Cards, Chips, Table, List } from './_shared/Doc.j
   What changed in each version, who signed it, and what it breaks in a file that uses the library. The same log lives in the Figma file on page <code>02 · Changelog</code> and in <code>CHANGELOG.md</code>.
 </Hero>
 
+**Figma library**
+
+- Published: None yet.
+- Proposed: 1.1.0 (awaiting approval).
+
 ## 01 January 2027 · Original components and templates
 
 The <a href="report/" target="_top">health report</a> now separates token references in components, Storybook and design guides. Scaled examples are checked against the original text and shadow settings.
@@ -24,7 +29,7 @@ The <a href="report/" target="_top">health report</a> now separates token refere
   ] },
 ]} />
 
-<Index items={['Version 1.1.0', 'Does this break my file?', 'Measured before and after', 'Removed', 'Changed', 'Added', 'Proposed, to confirm', 'Version 1.0.0', 'Requests from review', 'How this log is kept']} />
+<Index items={['Version 1.1.0', 'Does this break my file?', 'Measured before and after', 'Removed', 'Changed', 'Added', 'Open decisions', 'Version 1.0.0', 'Requests from review', 'How this log is kept']} />
 
 <Section n={1} title="Version 1.1.0" lead="26 November 2026. Clean-up after the design review of 5 November. Less of everything, and what stays is checked.">
   <Chips items={[<Badge tone="warning" label="Proposed" />]} />
@@ -196,7 +201,7 @@ The <a href="report/" target="_top">health report</a> now separates token refere
   ]} />
 </Section>
 
-<Section n={7} title="Proposed, to confirm" lead="Fourteen decisions taken with a reason and marked as proposals in the file. Each one is a single change to undo.">
+<Section n={7} title="Open decisions" lead="These 14 decisions still need review. Each can be changed separately.">
   <List items={[
     <>Unused tokens: removed three that nothing bound: <code>component/combobox/max-width</code>, <code>component/dropzone/icon</code> and <code>size/container-half</code>. The layout sizes (<code>size/col-*</code>, <code>size/container</code>, <code>size/full-width</code>) stay as reference for page layouts.</>,
     <>Link colour: <code>primary</code> keeps the colour of the text on purpose. A link is told apart by its underline, never by colour alone.</>,

@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T17:50:31.381Z",
+  "generatedAt": "2027-01-01T18:06:12.423Z",
   "nodes": 34582,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439525963341246860",
-   "title": "4.3 · Section title gradients",
-   "savedAt": "2027-01-01T17:50:31.380Z",
+   "id": "2439543499156127894",
+   "title": "5.1 · Changelog wording",
+   "savedAt": "2027-01-01T18:06:12.422Z",
    "status": "saved"
   },
   "aliasCount": 202,
@@ -3907,11 +3907,11 @@
      26
     ],
     [
-     "File Uploader",
+     "Avatar",
      24
     ],
     [
-     "Avatar",
+     "File Uploader",
      24
     ],
     [
@@ -3923,11 +3923,11 @@
      23
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
@@ -3951,11 +3951,11 @@
      14
     ],
     [
-     "Filter Bar",
+     "Person Card",
      14
     ],
     [
-     "Person Card",
+     "Filter Bar",
      14
     ],
     [
@@ -4003,11 +4003,11 @@
      8
     ],
     [
-     "Code Block",
+     "Section / Header",
      6
     ],
     [
-     "Tooltip",
+     "Section / Quote",
      6
     ],
     [
@@ -4015,11 +4015,11 @@
      6
     ],
     [
-     "Section / Header",
+     "Code Block",
      6
     ],
     [
-     "Section / Quote",
+     "Tooltip",
      6
     ],
     [
@@ -4047,11 +4047,11 @@
      2
     ],
     [
-     "Location Card",
+     "Progress Bar",
      2
     ],
     [
-     "Progress Bar",
+     "Location Card",
      2
     ],
     [
@@ -4191,11 +4191,11 @@
      23
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
@@ -4271,11 +4271,11 @@
      7
     ],
     [
-     "Code Block",
+     "Section / Header",
      6
     ],
     [
-     "Tooltip",
+     "Section / Quote",
      6
     ],
     [
@@ -4283,11 +4283,11 @@
      6
     ],
     [
-     "Section / Header",
+     "Code Block",
      6
     ],
     [
-     "Section / Quote",
+     "Tooltip",
      6
     ],
     [
@@ -4315,11 +4315,11 @@
      2
     ],
     [
-     "Location Card",
+     "Progress Bar",
      2
     ],
     [
-     "Progress Bar",
+     "Location Card",
      2
     ],
     [
@@ -4475,6 +4475,10 @@
      2
     ],
     [
+     "Overview Card",
+     1
+    ],
+    [
      "Avatar",
      1
     ],
@@ -4560,10 +4564,6 @@
     ],
     [
      "Filter Bar",
-     1
-    ],
-    [
-     "Overview Card",
      1
     ]
    ],
@@ -5145,11 +5145,11 @@
      8
     ],
     [
-     "Table",
+     "Progress Bar",
      8
     ],
     [
-     "Progress Bar",
+     "Table",
      8
     ],
     [
@@ -5157,15 +5157,7 @@
      7
     ],
     [
-     "Button",
-     6
-    ],
-    [
      "Overview Card",
-     6
-    ],
-    [
-     "Checkbox",
      6
     ],
     [
@@ -5177,11 +5169,19 @@
      6
     ],
     [
-     "Slider",
-     5
+     "Checkbox",
+     6
+    ],
+    [
+     "Button",
+     6
     ],
     [
      "Jira Annotation",
+     5
+    ],
+    [
+     "Slider",
      5
     ],
     [
@@ -5205,27 +5205,11 @@
      2
     ],
     [
-     "Toggle",
-     2
-    ],
-    [
-     "Radio",
+     "Divider",
      2
     ],
     [
      "Combobox",
-     2
-    ],
-    [
-     "Menu Item",
-     2
-    ],
-    [
-     "Search Bar",
-     2
-    ],
-    [
-     "Divider",
      2
     ],
     [
@@ -5237,11 +5221,23 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Toggle",
+     2
     ],
     [
-     ".Avatar / Portrait slot",
+     "Radio",
+     2
+    ],
+    [
+     "Menu Item",
+     2
+    ],
+    [
+     "Search Bar",
+     2
+    ],
+    [
+     "Team Card",
      1
     ],
     [
@@ -5262,6 +5258,10 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     ".Avatar / Portrait slot",
      1
     ],
     [
@@ -5335,7 +5335,7 @@
      5
     ],
     [
-     "Button",
+     "Toggle",
      2
     ],
     [
@@ -5343,7 +5343,7 @@
      2
     ],
     [
-     "Toggle",
+     "Button",
      2
     ]
    ],
@@ -5357,7 +5357,7 @@
      7
     ],
     [
-     "Button",
+     "Toggle",
      6
     ],
     [
@@ -5365,7 +5365,7 @@
      6
     ],
     [
-     "Toggle",
+     "Button",
      6
     ],
     [
@@ -5426,15 +5426,15 @@
      11
     ],
     [
+     "Search Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
     [
      "Toggle",
-     10
-    ],
-    [
-     "Search Bar",
      10
     ],
     [
@@ -5462,14 +5462,6 @@
      6
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
-     "Section / Full Width",
-     5
-    ],
-    [
      "Alert",
      5
     ],
@@ -5478,7 +5470,19 @@
      5
     ],
     [
-     "Footer",
+     "Team Card",
+     5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
+     "Combobox",
+     4
+    ],
+    [
+     "Select",
      4
     ],
     [
@@ -5490,27 +5494,19 @@
      4
     ],
     [
-     "Combobox",
+     "Footer",
      4
-    ],
-    [
-     "Select",
-     4
-    ],
-    [
-     "Content Card",
-     3
     ],
     [
      "Toast",
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
+     "Content Card",
+     3
     ],
     [
-     "Section / Quote",
+     "Filter Bar",
      2
     ],
     [
@@ -5526,8 +5522,20 @@
      2
     ],
     [
-     "Filter Bar",
+     "Key Stakeholders Card",
      2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
+     1
     ],
     [
      "Stat Card",
@@ -5543,14 +5551,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
      1
     ]
    ],
@@ -5647,11 +5647,11 @@
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -5854,11 +5854,11 @@
      6
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -5888,15 +5888,15 @@
      3
     ],
     [
-     "Page rhythm",
-     2
-    ],
-    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
+     2
+    ],
+    [
+     "Page rhythm",
      2
     ]
    ]
@@ -5947,10 +5947,6 @@
      6
     ],
     [
-     "Slider",
-     5
-    ],
-    [
      "Accordion Item",
      5
     ],
@@ -5960,6 +5956,10 @@
     ],
     [
      "Table Row",
+     5
+    ],
+    [
+     "Slider",
      5
     ],
     [
@@ -5976,14 +5976,6 @@
     ],
     [
      "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Toggle",
-     2
-    ],
-    [
-     "Radio",
      2
     ],
     [
@@ -6004,6 +5996,14 @@
     ],
     [
      "Content Card",
+     2
+    ],
+    [
+     "Radio",
+     2
+    ],
+    [
+     "Toggle",
      2
     ],
     [
@@ -6107,11 +6107,11 @@
      8
     ],
     [
-     "Button",
+     "Checkbox",
      6
     ],
     [
-     "Checkbox",
+     "Button",
      6
     ],
     [
@@ -6119,11 +6119,11 @@
      5
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
@@ -6141,14 +6141,6 @@
     [
      "Select",
      2
-    ],
-    [
-     "Inline Edit",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
     ],
     [
      ".Avatar / Portrait slot",
@@ -6169,6 +6161,14 @@
     [
      "Table Row",
      1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Inline Edit",
+     1
     ]
    ],
    "pages": [
@@ -6181,11 +6181,11 @@
      13
     ],
     [
-     "Input",
+     "Checkbox",
      12
     ],
     [
-     "Checkbox",
+     "Input",
      12
     ],
     [
@@ -7042,10 +7042,6 @@
      7
     ],
     [
-     ".Slider / In use demo",
-     3
-    ],
-    [
      "Overview Card",
      3
     ],
@@ -7055,6 +7051,10 @@
     ],
     [
      "Section / Header",
+     3
+    ],
+    [
+     ".Slider / In use demo",
      3
     ],
     [
@@ -7484,12 +7484,16 @@
      6
     ],
     [
+     "Tooltip",
+     4
+    ],
+    [
      "Overview Card",
      4
     ],
     [
-     "Tooltip",
-     4
+     "Toast",
+     3
     ],
     [
      "Section / Columns",
@@ -7500,8 +7504,8 @@
      3
     ],
     [
-     "Toast",
-     3
+     "Tab",
+     2
     ],
     [
      "Footer",
@@ -7514,26 +7518,6 @@
     [
      "Section / Quote",
      2
-    ],
-    [
-     "Tab",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ],
-    [
-     "Logo Strip",
-     1
     ],
     [
      "Code Block",
@@ -7549,6 +7533,22 @@
     ],
     [
      "Cookie Banner",
+     1
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ],
+    [
+     "Logo Strip",
      1
     ]
    ],
@@ -7582,7 +7582,7 @@
      18
     ],
     [
-     "Section / Header",
+     "Tooltip",
      17
     ]
    ]
@@ -7673,10 +7673,6 @@
      11
     ],
     [
-     "Navigation Bar",
-     10
-    ],
-    [
      "Radio",
      10
     ],
@@ -7686,6 +7682,10 @@
     ],
     [
      "Person Card",
+     10
+    ],
+    [
+     "Navigation Bar",
      10
     ],
     [
@@ -7705,10 +7705,6 @@
      8
     ],
     [
-     "Team Card",
-     6
-    ],
-    [
      ".Slider / In use demo",
      6
     ],
@@ -7717,8 +7713,8 @@
      6
     ],
     [
-     "Section / Full Width",
-     5
+     "Team Card",
+     6
     ],
     [
      "Badge",
@@ -7727,6 +7723,14 @@
     [
      "Side Nav Item",
      5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
+     "Inline Edit",
+     4
     ],
     [
      "Empty State",
@@ -7742,10 +7746,6 @@
     ],
     [
      "Section / Let's Connect",
-     4
-    ],
-    [
-     "Inline Edit",
      4
     ],
     [
@@ -7773,11 +7773,11 @@
      2
     ],
     [
-     "Logo Strip",
+     "Stat Card",
      1
     ],
     [
-     "Stat Card",
+     "Logo Strip",
      1
     ]
    ],
@@ -8305,10 +8305,6 @@
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
      "Divider",
      2
     ],
@@ -8329,8 +8325,8 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Key Stakeholders Card",
+     2
     ],
     [
      "Alert",
@@ -8354,6 +8350,10 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Team Card",
      1
     ]
    ],
@@ -8553,11 +8553,11 @@
      6
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -8587,15 +8587,15 @@
      3
     ],
     [
-     "Page rhythm",
-     2
-    ],
-    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
+     2
+    ],
+    [
+     "Page rhythm",
      2
     ]
    ]
@@ -14935,11 +14935,11 @@
    ],
    "pages": [
     [
-     "Annotation",
+     "Overview",
      15
     ],
     [
-     "Overview",
+     "Annotation",
      15
     ]
    ]
@@ -15600,15 +15600,15 @@
      11
     ],
     [
+     "Search Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
     [
      "Toggle",
-     10
-    ],
-    [
-     "Search Bar",
      10
     ],
     [
@@ -15636,14 +15636,6 @@
      6
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
-     "Section / Full Width",
-     5
-    ],
-    [
      "Alert",
      5
     ],
@@ -15652,7 +15644,19 @@
      5
     ],
     [
-     "Footer",
+     "Team Card",
+     5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
+     "Combobox",
+     4
+    ],
+    [
+     "Select",
      4
     ],
     [
@@ -15664,27 +15668,19 @@
      4
     ],
     [
-     "Combobox",
+     "Footer",
      4
-    ],
-    [
-     "Select",
-     4
-    ],
-    [
-     "Content Card",
-     3
     ],
     [
      "Toast",
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
+     "Content Card",
+     3
     ],
     [
-     "Section / Quote",
+     "Filter Bar",
      2
     ],
     [
@@ -15700,8 +15696,20 @@
      2
     ],
     [
-     "Filter Bar",
+     "Key Stakeholders Card",
      2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
+     1
     ],
     [
      "Stat Card",
@@ -15717,14 +15725,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
      1
     ]
    ],
@@ -20049,24 +20049,12 @@
      3
     ],
     [
-     "Accordion Item",
-     2
-    ],
-    [
      "Section / Quote",
      2
     ],
     [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Filter Bar",
-     1
+     "Accordion Item",
+     2
     ],
     [
      "Key Stakeholders Card",
@@ -20086,6 +20074,18 @@
     ],
     [
      "Cookie Banner",
+     1
+    ],
+    [
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Filter Bar",
      1
     ]
    ],
