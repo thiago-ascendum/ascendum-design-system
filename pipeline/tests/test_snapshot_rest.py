@@ -2,7 +2,7 @@
 
 Usage: python3 pipeline/tests/test_snapshot_rest.py
 Tests c and d need a saved GET /v1/files/:key response, which is not in the repo. Default:
-../rest-fixture/file.json next to the repo, or set FIGMA_FILE_JSON. Without it they are skipped.
+../rest-fixture/file-<version>.json next to the repo, or set FIGMA_FILE_JSON. Without it they are skipped.
 Everything is written to a temporary folder, never to build/.
 """
 import contextlib
@@ -22,7 +22,7 @@ TESTS = os.path.dirname(os.path.abspath(__file__))
 PIPE = os.path.dirname(TESTS)
 REPO = os.path.dirname(PIPE)
 READER = os.path.join(PIPE, "01e_snapshot_rest.py")
-FILE_JSON = os.environ.get("FIGMA_FILE_JSON") or os.path.join(REPO, "..", "rest-fixture", "file.json")
+FILE_JSON = os.environ.get("FIGMA_FILE_JSON")
 SNAPSHOT = os.path.join(REPO, "build", "ds-snapshot.json")
 
 sys.path.insert(0, TESTS)
@@ -328,6 +328,9 @@ def response_from_snapshot(plugin):
             px = spacing * s["size"] / 100 if unit == "PERCENT" else spacing
             uses = [layer_style(float(s["size"]), px, round(s["lineHeight"][0], 2), s["weight"])]
             uses[0]["fontFamily"] = s["family"]
+            for field in ("textWrapStyle", "leadingTrim"):
+                if field in s:
+                    uses[0][field] = s[field]
         styles.append((s["name"], s["id"][2:-1], s["kind"], uses))
     return file_response(styles)
 
@@ -366,6 +369,7 @@ def against_plugin(rest, plugin):
             return c.get(field)
         bad = [a[i]["name"] for i in both if value(a[i]) != value(b[i])]
         expect(not bad, f"components.{field}: {len(both) - len(bad)} of {len(both)} equal {bad[:5]}")
+    expect(a.keys() == b.keys(), "component sets and standalone components have the same ids")
     print(f"        {sum(len(a[i]['properties']) for i in both)} properties compared; only in plugin: "
           f"{[a[i]['name'] for i in a.keys() - b.keys()]}; only in REST: {[b[i]['name'] for i in b.keys() - a.keys()]}")
 
@@ -373,6 +377,7 @@ def against_plugin(rest, plugin):
     b = {(s["kind"], s["name"]): s for s in rest["styles"]}
     both = a.keys() & b.keys()
     bad = [k for k in both if a[k]["id"] != b[k]["id"]]
+    expect(a.keys() == b.keys(), "the public style inventory is identical")
     expect(both and not bad, f"styles: {len(both)} in both, ids differ on {bad}")
     print(f"        only in plugin: {sorted(a.keys() - b.keys())}; only in REST: {sorted(b.keys() - a.keys())}")
     print("        grid styles: neither reader writes them, nothing to compare")
@@ -388,6 +393,8 @@ def against_plugin(rest, plugin):
     b = {layer["id"]: layer for layer in rest["layers"]}
     both = a.keys() & b.keys()
     diff = [i for i in both if a[i] != b[i]]
+    expect(bool(both) and not diff and not b.keys() - a.keys(),
+           "all layers in the requested REST scope match the plugin")
     print(f"        layers (report only): {len(both)} in both, {len(both) - len(diff)} identical, "
           f"{len(a.keys() - b.keys())} only in plugin, {len(b.keys() - a.keys())} only in REST")
     for i in diff[:10]:
@@ -409,17 +416,37 @@ def downstream(tmp, snapshot):
 
 def main():
     plugin = load(SNAPSHOT)
+    version = (plugin["meta"].get("figmaVersion") or {}).get("id")
+    fixture_path = FILE_JSON or os.path.join(REPO, "..", "rest-fixture", f"file-{version}.json")
     with tempfile.TemporaryDirectory() as tmp:
         variables = round_trip(tmp, plugin)
         errors(tmp, variables)
         style_rules(tmp)
         missing_value(tmp, plugin)
         synthetic_noise(tmp, plugin)
-        if not os.path.exists(FILE_JSON):
-            print(f"c) d) g on the real response SKIPPED: no file response at {FILE_JSON} (set FIGMA_FILE_JSON)")
+        # Exercise the actual release gate without touching the working snapshot.
+        broken = load(SNAPSHOT)
+        roles = {v["name"]: v for v in broken["variables"] if v["collection"] == "Semantic"}
+        roles["on-surface"]["values"]["Light"] = roles["surface"]["values"]["Light"]
+        negative = save(os.path.join(tmp, "low-contrast.json"), broken)
+        dest = os.path.join(tmp, "negative")
+        os.makedirs(dest)
+        trial = run(os.path.join(PIPE, "02_build.py"), negative, "governance", dest)
+        issues = load(os.path.join(dest, "report.json"))["findings"]
+        expect(trial.returncode == 1 and "GATE CLOSED" in trial.stdout and
+               any(f["id"] == "contrast" and f["level"] == "block" and f["count"] for f in issues),
+               "low contrast blocks the release")
+        if not os.path.exists(fixture_path):
+            if FILE_JSON:
+                raise FileNotFoundError(FILE_JSON)
+            print(f"c) d) g on the real response SKIPPED: no file response at {fixture_path} (set FIGMA_FILE_JSON)")
         else:
+            saved = plugin["meta"].get("figmaVersion") or {}
+            if saved.get("id") and load(fixture_path).get("version") != saved["id"]:
+                print("FAIL  Capture the REST response for the same saved Figma version as the plugin snapshot.")
+                return 1
             out = os.path.join(tmp, "rest.json")
-            args = [READER, plugin["meta"]["fileKey"], out, "--file-json", FILE_JSON, "--variables-json", variables]
+            args = [READER, plugin["meta"]["fileKey"], out, "--file-json", fixture_path, "--variables-json", variables]
             print("c0) the real response without --previous")
             r = run(*args)
             expect(r.returncode == 0, f"exit 0 (got {r.returncode}) {r.stderr.strip()[:1500]}")

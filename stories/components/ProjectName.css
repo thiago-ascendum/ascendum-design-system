@@ -1,0 +1,20 @@
+.project-name {
+  display: grid;
+  gap: var(--space-3xs);
+  padding: var(--space-fixed-20);
+  background: var(--surface);
+  color: var(--on-surface);
+  font: var(--text-body-size)/normal Barlow, sans-serif;
+  grid-template-columns: minmax(0, 1fr);
+}
+.project-name h1 { margin: 0 0 var(--space-fixed-12); font-size: var(--text-h4-size); }
+.project-name__help { min-height: 1lh; color: var(--on-surface-error); }
+.project-name button { justify-self: start; }
+.project-name__result {
+  display: flex;
+  gap: var(--space-fixed-12);
+  margin-top: var(--space-fixed-12);
+  align-items: center;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}

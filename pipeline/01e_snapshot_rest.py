@@ -274,7 +274,9 @@ def text_values(style):
     else:
         line = [None, None]
     spacing = style.get("letterSpacing")
-    return {"family": style.get("fontFamily"), "weight": style.get("fontStyle"), "size": num(style.get("fontSize")),
+    return {"family": style.get("fontFamily"), "weight": style.get("fontStyle"),
+            "textWrapStyle": style.get("textWrapStyle", "AUTO"), "leadingTrim": style.get("leadingTrim", "NONE"),
+            "size": num(style.get("fontSize")),
             "lineHeight": line,
             "letterSpacing": [None, None] if spacing is None else [num(spacing), "PIXELS"]}
 
@@ -376,7 +378,14 @@ def spacing_at(layers, size):
 def definition(layers, resolve):
     """layers: (values, bindings) of every layer using a style. Returns (values, problems)."""
     out, problems = {}, []
-    for field in ("family", "weight", "size", "lineHeight", "letterSpacing"):
+    for field in ("family", "weight", "textWrapStyle", "leadingTrim", "size", "lineHeight", "letterSpacing"):
+        if field in ("textWrapStyle", "leadingTrim"):
+            options = {v[field] for v, _ in layers}
+            if len(options) == 1:
+                out[field] = options.pop()
+            else:
+                problems.append(f"{field}: " + " | ".join(sorted(options)))
+            continue
         vid = shared_variable(layers, field)
         seen = distinct([v[field] for v, _ in layers])
         if vid:
@@ -406,7 +415,8 @@ def definition(layers, resolve):
 def read_styles(style_map, samples, previous, resolve):
     """samples: style node id -> (values, bindings) of each layer using it. previous: its styles list, or []."""
     order = {"TEXT": 0, "FILL": 1, "EFFECT": 2}       # GRID styles are not read by the plugin reader either
-    local = [(node_id, s) for node_id, s in style_map.items() if not s.get("remote") and s["styleType"] in order]
+    local = [(node_id, s) for node_id, s in style_map.items() if not s.get("remote") and s["styleType"] in order
+             and not s["name"].startswith(".Review/")]
     local.sort(key=lambda x: (order[x[1]["styleType"]], x[1]["name"]))
     by_id = {p["id"]: p for p in previous}
     by_name = {(p["kind"], p["name"]): p for p in previous}
@@ -428,6 +438,10 @@ def read_styles(style_map, samples, previous, resolve):
             if wrong:
                 problems += [f'{item["name"]}: {w}' for w in wrong]
                 continue
+            # Older snapshots predate wrap and trim. Preserve their shape for default values only.
+            for field, default in (("textWrapStyle", "AUTO"), ("leadingTrim", "NONE")):
+                if field not in (old or {}) and values[field] == default:
+                    values.pop(field)
             item.update(as_previous(values, old, [(v["size"], v["letterSpacing"][0]) for v, _ in samples[node_id]]))
             inferred.append(item["name"])
         out.append(item)
@@ -450,7 +464,7 @@ def read_styles(style_map, samples, previous, resolve):
 
 
 # ---------------------------------------------------------------- components and layers
-ART = re.compile(r"^(logo|icon/|ascendum logo|ascedum icon|\.avatar base)", re.I)
+ART = re.compile(r"^(logo(?! strip)|icon/|ascendum logo|ascedum icon|\.avatar base)", re.I)
 NODE_TYPES = {"REGULAR_POLYGON": "POLYGON"}          # REST name -> Plugin API name
 
 
@@ -512,7 +526,8 @@ def read_document(data, var_ids, previous_styles, resolve):
     for page in pages:
         page_name = re.sub(r"^[\s\-—–↳]+|[\s\-—–↳]+$", "", page["name"])
         # node, parent type, nearest set name, innermost component name, inside artwork
-        stack = [(n, "PAGE", None, None, False) for n in reversed(page.get("children", []))]
+        stack = [(n, "PAGE", None, None, False) for n in reversed(page.get("children", []))
+                 if not (page.get("id") == "1407:736" and n["name"].startswith(("Before and now ·", "TEMP ·")))]
         while stack:
             n, parent, set_name, single, art = stack.pop()
             kind = NODE_TYPES.get(n["type"], n["type"])
@@ -555,6 +570,8 @@ def read_document(data, var_ids, previous_styles, resolve):
                         elif p["type"].startswith("GRADIENT") and not styled:
                             gradients += 1
             layer["paints"] = {"bound": bound, "raw": raw, "rawGradients": gradients}
+            if kind == "TEXT" and n.get("maxWidth") is not None:
+                layer["maxWidth"] = n["maxWidth"]
             if segs:
                 layer["text"] = text_of(n, segs, text_style_name)
                 if styles.get("text") in text_style_name:

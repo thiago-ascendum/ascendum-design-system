@@ -52,11 +52,25 @@ const variables = vars.map((v) => {
 
 const textStyles = await figma.getLocalTextStylesAsync();
 const styles = [
-  ...textStyles.map((s) => ({ id: s.id, name: s.name, kind: "TEXT", family: s.fontName.family, weight: s.fontName.style, size: s.fontSize,
+  ...textStyles.map((s) => ({ id: s.id, name: s.name, kind: "TEXT", family: s.fontName.family, weight: s.fontName.style, textWrapStyle: s.textWrapStyle || "AUTO", leadingTrim: s.leadingTrim || "NONE", size: s.fontSize,
     lineHeight: [s.lineHeight.value ?? null, s.lineHeight.unit], letterSpacing: [s.letterSpacing.value, s.letterSpacing.unit] })),
   ...(await figma.getLocalPaintStylesAsync()).map((s) => ({ id: s.id, name: s.name, kind: "FILL" })),
   ...(await figma.getLocalEffectStylesAsync()).map((s) => ({ id: s.id, name: s.name, kind: "EFFECT" })),
 ];
+// Figma scales comparison instances and clears textStyleId. Verify the master and metrics.
+async function scaledStyle(n) {
+  if (!n.id.startsWith("I")) return "";
+  const ids = n.id.split(";");
+  const root = await figma.getNodeByIdAsync(ids[0].slice(1));
+  const m = await figma.getNodeByIdAsync(ids.pop());
+  const k = root && root.scaleFactor;
+  if (!k || k === 1 || !m || !m.textStyleId || m.type !== "TEXT" || typeof n.fontSize !== "number" || typeof m.fontSize !== "number") return "";
+  const same = (a,b) => a.unit === b.unit && Math.abs((a.value || 0) - (b.value || 0) * (a.unit === "PIXELS" ? k : 1)) < .001;
+  return n.fontName.family === m.fontName.family && n.fontName.style === m.fontName.style &&
+    Math.abs(n.fontSize - m.fontSize*k) < .001 && same(n.lineHeight,m.lineHeight) &&
+    same(n.letterSpacing,m.letterSpacing) && n.textCase === m.textCase && n.leadingTrim === m.leadingTrim &&
+    n.textDecoration === m.textDecoration ? m.textStyleId : "";
+}
 const textStyleName = Object.fromEntries(textStyles.map((s) => [s.id, s.name]));
 
 const componentOf = (n) => {
@@ -68,7 +82,7 @@ const componentOf = (n) => {
   return single;
 };
 // Artwork (the logo, the brand illustrations) is used as supplied: it is not themed and not restyled.
-const isArt = (n) => { for (let p = n; p && p.type !== "PAGE"; p = p.parent) if (p.type !== "FRAME" && p.type !== "GROUP" && /^(logo|icon\/|ascendum logo|ascedum icon|\.avatar base)/i.test(p.name)) return true; return false; };
+const isArt = (n) => { for (let p = n; p && p.type !== "PAGE"; p = p.parent) if (p.type !== "FRAME" && p.type !== "GROUP" && /^(logo(?! strip)|icon\/|ascendum logo|ascedum icon|\.avatar base)/i.test(p.name)) return true; return false; };
 const boundIds = (n) => {
   const out = new Set();
   const walk = (o) => {
@@ -98,7 +112,15 @@ const components = [], layers = [];
 for (const page of figma.root.children) {
   if (ONLY_PAGE && page.name !== ONLY_PAGE) continue;
   const pageName = page.name.replace(/^[\s\-—–↳]+|[\s\-—–↳]+$/g, "");
+  // Meeting comparisons and staging frames are private to the working file.
+  const privateFrames = new Set(page.id === "1407:736" ? page.children.filter(
+    child => /^(Before and now ·|TEMP ·)/.test(child.name)).map(child => child.id) : []);
   for (const n of page.findAll(() => true)) {
+    if (privateFrames.size) {
+      let top = n;
+      while (top.parent && top.parent.type !== "PAGE") top = top.parent;
+      if (privateFrames.has(top.id)) continue;
+    }
     if (n.type === "COMPONENT_SET") {
       components.push({ id: n.id, name: n.name, page: pageName, set: true, variants: n.children.filter((c) => c.type === "COMPONENT").map((c) => c.name), properties: propsOf(n), description: n.description || "",
         variantDetails: n.children.filter((c) => c.type === "COMPONENT").map(variantDetail) });
@@ -106,6 +128,7 @@ for (const page of figma.root.children) {
       components.push({ id: n.id, name: n.name, page: pageName, set: false, variants: [], properties: propsOf(n), description: n.description || "" });
     }
     const L = { id: n.id, type: n.type, name: n.name, page: pageName, component: componentOf(n), isStyle: null, vars: boundIds(n), art: isArt(n) };
+    if (n.type === "TEXT" && n.maxWidth != null) L.maxWidth = n.maxWidth;
     const raw = []; let bound = 0, rawGradients = 0;
     if (n.type !== "COMPONENT_SET") {
       for (const [field, styleField] of [["fills", "fillStyleId"], ["strokes", "strokeStyleId"]]) {
@@ -122,13 +145,29 @@ for (const page of figma.root.children) {
     L.paints = { bound, raw, rawGradients };
     if (n.type === "TEXT") {
       const t = n.characters.trim();
-      const styleId = typeof n.textStyleId === "string" ? n.textStyleId : "";
+      const scaled = n.textStyleId === "" ? await scaledStyle(n) : "";
+      if (scaled) L.scaledFrom = n.id.split(";").pop();
+      const styleId = scaled || n.textStyleId;
       L.text = { chars: t.slice(0, 140), style: n.textStyleId === figma.mixed ? "(several styles)" : (textStyleName[styleId] || null),
         family: n.fontName === figma.mixed ? "(mixed)" : n.fontName.family, size: n.fontSize === figma.mixed ? null : n.fontSize,
         typedUpper: t.length > 3 && t === t.toUpperCase() && /[A-Za-z]/.test(t),
         forcedCase: n.textCase !== figma.mixed && n.textCase !== "ORIGINAL" ? n.textCase : null };
     }
-    if (Array.isArray(n.effects) && n.effects.length) L.effects = { count: n.effects.length, styled: typeof n.effectStyleId === "string" && n.effectStyleId !== "" };
+    if (Array.isArray(n.effects) && n.effects.length) {
+      L.effects = { count: n.effects.length, styled: !!n.effectStyleId };
+      // A focus ring in a scaled comparison must still match the master in every field.
+      if (!L.effects.styled && n.id.startsWith("I") && n.effects.length === 1 && n.effects[0].type === "DROP_SHADOW") {
+        const ids = n.id.split(";");
+        const master = await figma.getNodeByIdAsync(ids.pop());
+        const source = await figma.getNodeByIdAsync(ids[0].slice(1));
+        const k = source && source.scaleFactor;
+        const shadow = (e, scale) => JSON.stringify(e, (key, v) =>
+          ["spread","radius","x","y"].includes(key) ? Math.round(v * scale * 1000) : v);
+        if (k && k !== 1 && master && master.effectStyleId && shadow(master.effects, k) === shadow(n.effects, 1)) {
+          L.effects = { count: 1, styled: true, scaledFrom: master.id };
+        }
+      }
+    }
     layers.push(L);
   }
 }
@@ -148,7 +187,8 @@ return JSON.stringify({
   meta: { schema: "ds-snapshot/1", reader: "Figma Plugin API", sourceFile: figma.root.name, sourceSha256: figma.fileKey || "live",
     generatedAt: new Date().toISOString(), nodes: layers.length, pages: figma.root.children.length,
     fileKey: figma.fileKey || null, figmaVersion, aliasCount: aliases.length },
-  collections, variables, aliases, styles, components, layers,
+  collections, variables, aliases, styles: styles.filter(s => !s.name.startsWith(".Review/")),
+  reviewStyles: styles.filter(s => s.name.startsWith(".Review/")), components, layers,
 });
 
 }

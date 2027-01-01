@@ -8,6 +8,8 @@
     "checks": "python3 pipeline/02_build.py build/ds-snapshot.json governance build",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build -o dist",
+    "check:sync": "node --test automation/receiver/worker.test.mjs && python3 -B pipeline/tests/test_snapshot_rest.py && node pipeline/tests/check-handoff.mjs",
+    "prebuild:site": "npm run check:sync",
     "build:site": "storybook build -o dist && node scripts/assemble.mjs && npm run check:contrast",
     "check:contrast": "node pipeline/tests/contrast.mjs"
   },
