@@ -117,6 +117,14 @@ export default {
     }
     if (event.file_key !== env.FIGMA_FILE_KEY) return reply(200, { ok: true, ignored: "another file" });
 
+    const changes = event.modified_variables;
+    if (changes !== undefined && (!Array.isArray(changes) ||
+        changes.some(v => typeof v?.name !== "string" || !v.name.trim() || v.name.length > 180))) {
+      return reply(400, { ok: false, error: "invalid variable list" });
+    }
+    if (new TextEncoder().encode(JSON.stringify(clientPayload(event))).length > 64000) {
+      return reply(413, { ok: false, error: "publication exceeds dispatch limit" });
+    }
     return dispatch(event, env);
   },
 };

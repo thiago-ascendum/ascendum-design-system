@@ -15,12 +15,42 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
-  pull-requests: write
-  actions: write
+  contents: read
 
 jobs:
+  audit:
+    if: github.event.repository.private == true && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the receiver without credentials
+        run: node --test automation/receiver/worker.test.mjs automation/library.test.mjs
+
+      - name: Read the Figma file
+        id: read
+        env:
+          FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
+          FIGMA_FILE_KEY: ${{ vars.FIGMA_FILE_KEY }}
+        run: |
+          set -eu
+          test -n "$FIGMA_FILE_KEY" && test -n "$FIGMA_TOKEN" || exit 1
+          cp build/ds-snapshot.json "$RUNNER_TEMP/previous-snapshot.json"
+          node automation/library.mjs
+
+      - name: Compare against the approved reference
+        run: FIGMA_FILE_JSON="$RUNNER_TEMP/design.json" npm run check:sync
+
   publish-to-pr:
+    if: github.event.repository.private == true && github.ref == 'refs/heads/main' && github.event_name == 'repository_dispatch' && vars.FIGMA_INTAKE == 'enabled'
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
     name: Review design changes
     runs-on: ubuntu-latest
     steps:
@@ -28,62 +58,34 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the receiver without credentials
+        run: node --test automation/receiver/worker.test.mjs automation/library.test.mjs
 
       - name: Read the Figma file
         id: read
         env:
           FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
           FIGMA_FILE_KEY: ${{ vars.FIGMA_FILE_KEY }}
-          # Text typed in Figma: passed as data, never pasted into the script.
-          DESCRIPTION: ${{ github.event.client_payload.description }}
         run: |
-          if [ -z "$FIGMA_FILE_KEY" ]; then
-            echo "::error::The repository variable FIGMA_FILE_KEY is not set."
-            exit 1
-          fi
-          TITLE="$(printf '%s' "Library publish: ${DESCRIPTION:-no description}" | tr '\r\n"' '   ')"
-          # The snapshot on main, copied before it is overwritten. The reader uses it to avoid false style changes.
+          set -eu
+          test -n "$FIGMA_FILE_KEY" && test -n "$FIGMA_TOKEN" || exit 1
           cp build/ds-snapshot.json "$RUNNER_TEMP/previous-snapshot.json"
+          node automation/library.mjs
+
+      - name: Verify the private response before review
+        run: |
+          set -eu
           if [ "$GITHUB_EVENT_NAME" = repository_dispatch ]; then
-            node --test automation/library.test.mjs automation/receiver/worker.test.mjs
-            node automation/library.mjs
-            exit 0
+            cp "$RUNNER_TEMP/figma-snapshot.json" build/ds-snapshot.json
           fi
-          code=0
-          python3 pipeline/01e_snapshot_rest.py "$FIGMA_FILE_KEY" "$RUNNER_TEMP/figma-snapshot.json" --version-title "${TITLE:0:120}" --previous "$RUNNER_TEMP/previous-snapshot.json" || code=$?
-          if [ "$code" -eq 3 ]; then
-            echo "Figma denied variable access. Check scope, seat and plan. Nothing changed." >> "$GITHUB_STEP_SUMMARY"
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-            exit 3
-          fi
-          if [ "$code" -ne 0 ]; then
-            exit "$code"
-          fi
-          echo "ready=true" >> "$GITHUB_OUTPUT"
+          FIGMA_FILE_JSON="$RUNNER_TEMP/design.json" npm run check:sync
 
       - name: Regenerate everything and run the gate
         id: build
         if: steps.read.outputs.ready == 'true'
-        # Same commands, same order as send_to_code.sh. A red check does not stop here: the pull request
-        # is opened so people can see it, and checks.yml keeps it from being merged.
-        run: |
-          cp build/ds-snapshot.json /tmp/git.json
-          cp "$RUNNER_TEMP/figma-snapshot.json" build/ds-snapshot.json
-          GATE=ok
-          # Removed first, so a crash in 02_build.py cannot pass for "nothing changed".
-          rm build/tokens.json
-          python3 pipeline/02_build.py build/ds-snapshot.json governance build > /tmp/gate.txt || GATE=red
-          test -s build/tokens.json
-          python3 pipeline/04_catalogue.py build/ds-snapshot.json build > /dev/null
-          python3 pipeline/05_breaking.py build/before/ds-snapshot.json build/ds-snapshot.json build/breaking.json governance/accepted-breaking.json > /tmp/breaking.txt || GATE=red
-          python3 pipeline/06_changes.py build/before/ds-snapshot.json build/ds-snapshot.json build > /dev/null
-          python3 pipeline/06_code_checks.py build/tokens.css src/components > /dev/null || GATE=red
-          python3 pipeline/07_props_mirror.py build/components.json src/components governance/props-mirror.json > /tmp/mirror.txt || GATE=red
-          python3 pipeline/09_migrate.py build/before/ds-snapshot.json build/ds-snapshot.json governance/accepted-breaking.json build > /dev/null
-          node pipeline/tests/migrate_sim.mjs build/before/ds-snapshot.json build/ds-snapshot.json build/migrate.figma.js > /dev/null || GATE=red
-          python3 pipeline/03_compare.py build/before/report.json build/report.json build/compare.js > /dev/null
-          python3 pipeline/token_diff.py /tmp/git.json build/ds-snapshot.json > /tmp/diff.md
-          echo "gate=$GATE" >> "$GITHUB_OUTPUT"
+        run: bash automation/build-review.sh
 
       - name: Commit and open the pull request
         if: steps.read.outputs.ready == 'true'
@@ -93,20 +95,9 @@ jobs:
           WHO: ${{ github.event.client_payload.triggered_by }}
           DESCRIPTION: ${{ github.event.client_payload.description }}
         run: |
-          # Compare the whole snapshot, not the files built from it: a change can live only in the snapshot
-          # and still turn the gate red. Left out: what changes on every read (generatedAt, figmaVersion) or
-          # with the reader used (reader). Keys and the top-level lists are sorted, so order is not a change.
-          snapshot_hash() {
-            python3 -c '
-          import hashlib, json, sys
-          snap = json.load(sys.stdin)
-          for field in ("generatedAt", "figmaVersion", "reader"):
-              snap["meta"].pop(field, None)
-          canon = lambda x: json.dumps(x, sort_keys=True, separators=(",", ":"))
-          snap = {k: sorted(v, key=canon) if isinstance(v, list) else v for k, v in snap.items()}
-          print(hashlib.sha256(canon(snap).encode()).hexdigest())
-          '
-          }
+          set -eo pipefail
+          gh auth setup-git
+          snapshot_hash() { node automation/design-key.mjs; }
           NEW="$(snapshot_hash < build/ds-snapshot.json)"
           MAIN="$(git show HEAD:build/ds-snapshot.json | snapshot_hash)"
           if [ "$NEW" = "$MAIN" ]; then
@@ -114,8 +105,9 @@ jobs:
             exit 0
           fi
           # A second event of the same publish must not open a second pull request while the first waits for review.
-          OPEN="$(gh pr list --state open --base main --limit 100 --json headRefName --jq '.[].headRefName | select(startswith("figma/auto-"))')"
+          OPEN="$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls?state=open&base=main&per_page=100" --jq '.[].head.ref | select(startswith("figma/auto-"))')"
           for head in $OPEN; do
+            [[ "$head" =~ ^figma/auto-[0-9]+-[0-9]+$ ]] || continue
             git fetch -q origin "$head"
             THEIRS="$(git show FETCH_HEAD:build/ds-snapshot.json | snapshot_hash)"
             if [ "$NEW" = "$THEIRS" ]; then
@@ -144,11 +136,11 @@ jobs:
             echo "From Figma, by figma-publish.yml. Figma version $VERSION."
             [ -n "$WHO" ] && echo "Published by \`$(plain "$WHO")\`."
             [ -n "$DESCRIPTION" ] && echo "Publish note: \`$(plain "$DESCRIPTION")\`"
-            echo; echo "**Token changes**"; cat /tmp/diff.md
+            echo; echo "**Token changes**"; cat "$RUNNER_TEMP/diff.md"
             echo; echo "**Gate in this run: $GATE.** The checks run again on this pull request. Red means it cannot be merged or published."
-            echo; head -1 /tmp/gate.txt; tail -1 /tmp/breaking.txt
-          } > /tmp/body.md
-          gh pr create --base main --head "$BRANCH" --title "Figma update $(date -u +%Y-%m-%d)" --body-file /tmp/body.md
+            echo; head -1 "$RUNNER_TEMP/gate.txt"; tail -1 "$RUNNER_TEMP/breaking.txt"
+          } > "$RUNNER_TEMP/body.md"
+          gh pr create --base main --head "$BRANCH" --title "Figma update $(date -u +%Y-%m-%d)" --body-file "$RUNNER_TEMP/body.md"
           # A push made with the workflow token does not start other workflows, so the checks are started here.
           gh workflow run checks.yml --ref "$BRANCH"
           echo "Opened a pull request from $BRANCH. Gate: $GATE." >> "$GITHUB_STEP_SUMMARY"
