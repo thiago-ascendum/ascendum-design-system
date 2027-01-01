@@ -21,15 +21,14 @@ import which from './img/type-which.png';
 import whichDark from './img/type-which-dark.png';
 import inuse from './img/type-inuse.png';
 import inuseDark from './img/type-inuse-dark.png';
-import rules from './img/type-rules.png';
-import rulesDark from './img/type-rules-dark.png';
+import { useState } from 'react';
+import typeStyles from '../../build/text-styles.json';
 import doavoid from './img/type-doavoid.png';
 import doavoidDark from './img/type-doavoid-dark.png';
 import './foundations.css';
 
 /**
- * The Typography page, in the order of the Typography page of the Figma file (frame 26:2). Two sections run live on the
- * tokens: Sizes (the Accessibility size layer and the roles) and Text at 200%. The others are the Figma sections
+ * The Typography page, in the order of the Typography page of the Figma file (frame 26:2). Sizes, Text at 200% and Rules read live design data. The others are the Figma sections
  * themselves, exported (pipeline/08_figma_docs.py notes how), until they are built from tokens too.
  */
 const ext = (t) => t?.$extensions?.['com.ascendum.ds'] || {};
@@ -76,6 +75,27 @@ function Sizes() {
   );
 }
 
+function Wrapping() {
+  const [width, setWidth] = useState(100);
+  const sample = 'Designing services that work for everyone.';
+  const wrap = name => typeStyles.find(s => s.name === name).textWrapStyle.toLowerCase();
+  return <section className="fx-section" id="wrapping">
+    <h2 className="fx-h4">Rules</h2>
+    <p className="fx-lead">Use Barlow and sentence case. Use weight and size for emphasis, not all caps. Aim for about 60 characters per line, fewer on mobile.</p>
+    <h3 className="fx-h5">Let lines adapt to the available space</h3>
+    <p className="fx-lead" style={{ textWrap: wrap('Body/Default') }}>Balance headings and short labels. In paragraphs, try to avoid a single word on the last line. Check both mobile and desktop before adding a manual break.</p>
+    <label className="fx-group">Sample width · {width}%
+      <input type="range" min="65" max="100" step="5" value={width} onChange={event => setWidth(Number(event.target.value))} />
+    </label>
+    <div className="fx-two">
+      {['wrap', wrap('Heading/H5')].map(mode => <div key={mode} className="fx-panel">
+        <span className="fx-cap">{mode === 'wrap' ? 'Normal wrapping' : 'Balanced heading'}</span>
+        <p className="fx-h5" style={{display: 'block', width: `min(${width}%, ${3.4 * width}px)`, textWrap: mode, overflowWrap: 'anywhere'}}>{sample}</p>
+      </div>)}
+    </div>
+  </section>;
+}
+
 const TypographyPage = () => (
   <div className="fx-page fx-page--sections">
     <Figma src={header} dark={headerDark} alt="Typography: the page header." />
@@ -96,7 +116,7 @@ const TypographyPage = () => (
     <Figma src={weights} dark={weightsDark} alt="Weight range." />
     <Figma src={which} dark={whichDark} alt="Which style for what." />
     <Figma src={inuse} dark={inuseDark} alt="In use." />
-    <Figma src={rules} dark={rulesDark} alt="Rules." />
+    <Wrapping />
     <Figma src={doavoid} dark={doavoidDark} alt="Do and avoid." />
   </div>
 );

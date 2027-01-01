@@ -10,3 +10,6 @@
 @supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
   .ds-form-field__label { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
 }
+
+.ds-form-field__label { text-wrap: balance; }
+.ds-form-field__message { text-wrap: pretty; }

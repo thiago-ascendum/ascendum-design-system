@@ -12,3 +12,5 @@
 .ds-table__count { font: 400 var(--font-size-body-sm)/1.2 Barlow, system-ui, sans-serif; color: var(--on-surface-variant); }
 /* The last row has no bottom stroke. */
 .ds-table > .ds-table-row:last-child { border-bottom-width: 0; }
+
+.ds-table__title { text-wrap: balance; }

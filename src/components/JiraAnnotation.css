@@ -42,3 +42,6 @@
 @supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
   .ds-jira-annotation__meta > span { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
 }
+
+.ds-jira-annotation__summary, .ds-jira-annotation__label { text-wrap: balance; }
+.ds-jira-annotation__text { text-wrap: pretty; }

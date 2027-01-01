@@ -14,3 +14,5 @@
   background: linear-gradient(90deg, var(--gradient-stop-team-1), var(--gradient-stop-team-2), var(--gradient-stop-team-3));
 }
 .ds-section-lets-connect { position: relative; }
+
+.ds-section-lets-connect__title, .ds-section-lets-connect__heading, .ds-section-lets-connect__gradient { text-wrap: balance; }

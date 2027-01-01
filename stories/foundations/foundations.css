@@ -92,3 +92,13 @@
 .fx-space { display: grid; grid-template-columns: 140px 200px minmax(0, 320px) 1fr; gap: 16px; align-items: center; padding: 8px 0; border-bottom: var(--border-width-hairline) solid var(--outline-variant); font: 400 var(--text-label-size)/1.3 Barlow, sans-serif; }
 .fx-space:last-child { border-bottom: 0; }
 .fx-space-bar { height: 16px; background: var(--accent-blue-container); min-width: 1px; max-width: 320px; }
+
+/* Leave typography samples unobstructed while the width changes. */
+#storybook-root:has(#wrapping) .ads-themefloat { position: static; display: flex; justify-content: end; padding: 8px 16px; }
+#wrapping .fx-panel { grid-template-columns: minmax(0, 1fr); }
+#wrapping input { min-width: 0; width: 100%; margin-inline: 0; }
+@media (max-width: 600px) {
+  .fx-page:has(#wrapping) { padding-inline: 24px; }
+  #wrapping .fx-panel { padding: 16px; }
+  #wrapping p.fx-h5 { max-width: 10em; }
+}

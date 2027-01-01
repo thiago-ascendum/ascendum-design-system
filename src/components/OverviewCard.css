@@ -21,3 +21,6 @@
   padding: var(--overview-body-padding) var(--overview-padding-h); border-top: var(--border-width-hairline) solid var(--ctx-outline-variant);
 }
 .ds-overview-card__caption { margin: 0; font-size: var(--font-size-body-sm); line-height: 1.3; color: var(--ctx-on-surface-variant); }
+
+.ds-overview-card__title { text-wrap: balance; }
+.ds-overview-card__intro, .ds-overview-card__caption { text-wrap: pretty; }

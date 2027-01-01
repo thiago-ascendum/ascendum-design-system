@@ -12,3 +12,5 @@
 }
 .ds-section-quote__author { font: 700 var(--text-h6-size)/1.2 Barlow, system-ui, sans-serif; color: var(--ctx-on-surface); }
 .ds-section-quote__role { font: 400 var(--text-body-size)/1.4 Barlow, system-ui, sans-serif; color: var(--ctx-on-surface-variant); }
+
+.ds-section-quote__quote, .ds-section-quote__author, .ds-section-quote__role { text-wrap: balance; }

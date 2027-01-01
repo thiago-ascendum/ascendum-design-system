@@ -28,6 +28,7 @@ out_dir = sys.argv[2]
 
 styles = [
     {"name": s["name"], "family": s.get("family"), "weight": s.get("weight"), "size": s.get("size"),
+     "textWrapStyle": s.get("textWrapStyle", "AUTO"), "leadingTrim": s.get("leadingTrim", "NONE"),
      "lineHeight": tidy(s.get("lineHeight")), "letterSpacing": tidy(s.get("letterSpacing"))}
     for s in snapshot["styles"] if s.get("kind") == "TEXT"
 ]

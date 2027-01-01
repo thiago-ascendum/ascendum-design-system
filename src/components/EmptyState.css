@@ -11,3 +11,6 @@
 .ds-empty-state__title { margin: 0; font: 700 var(--text-h4-size)/1.2 Barlow, system-ui, sans-serif; color: var(--on-surface); }
 .ds-empty-state__text { margin: 0; max-width: var(--empty-max-width); font: 400 var(--text-body-lg-size)/1.5 Barlow, system-ui, sans-serif; color: var(--on-surface-variant); }
 .ds-empty-state__actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-2xs); }
+
+.ds-empty-state__title { text-wrap: balance; }
+.ds-empty-state__text { text-wrap: pretty; }

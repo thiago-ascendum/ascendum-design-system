@@ -14,3 +14,5 @@
 }
 .ds-section-header--h2 .ds-section-header__title { font-size: var(--text-h2-size); }
 .ds-section-header--h3 .ds-section-header__title { font-size: var(--text-h5-size); }
+
+.ds-section-header__title, .ds-section-header__heading, .ds-section-header__gradient { text-wrap: balance; }

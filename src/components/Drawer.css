@@ -10,3 +10,5 @@
 .ds-drawer-overlay--left { left: 0; }
 .ds-drawer-overlay > .ds-drawer { min-height: 100%; border-radius: 0; }
 .ds-drawer-overlay > .ds-drawer { max-height: 100dvh; overflow-y: auto; }
+
+.ds-drawer__title { text-wrap: balance; }

@@ -29,3 +29,6 @@
 @supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
   .ds-content-card__link-label { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
 }
+
+.ds-content-card__title { text-wrap: balance; }
+.ds-content-card__text { text-wrap: pretty; }
