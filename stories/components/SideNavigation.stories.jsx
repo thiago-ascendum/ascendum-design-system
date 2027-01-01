@@ -12,7 +12,7 @@ export default {
       figma: '97:121',
       code: 'src/components/SideNavigation.jsx',
       sample: {},
-      use: ['Use it inside an app, beside the content.', 'Keep it dark in both modes, it is chrome.'],
+      use: ['Use it inside an app, beside the content.', 'Keep the sidebar dark with a visible edge in both themes.'],
       avoid: ['Using it on a marketing page: use Navigation Bar.', 'Adding more than seven items.'],
       tokens: [
         ['inverse-surface', '--inverse-surface', 'Panel fill'],
@@ -29,6 +29,24 @@ export default {
 };
 
 export const Default = {};
+
+export const BothThemes = {
+  name: 'In use: light and dark pages',
+  render: () => (
+    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2xs)', maxWidth: '100%' }}>
+      {['light', 'dark'].map(theme => (
+        <div key={theme} data-theme={theme} style={{
+          boxSizing: 'border-box', flex: '1 1 320px', minWidth: 0,
+          background: 'var(--surface)', color: 'var(--on-surface)', padding: 'var(--space-2xs)',
+        }}>
+          <p className="sb-label">{theme === 'light' ? 'Light page' : 'Dark page'}</p>
+          <SideNavigation aria-label={theme === 'light' ? 'Light page navigation' : 'Dark page navigation'} />
+        </div>
+      ))}
+    </div>
+  ),
+  parameters: { layout: 'padded' },
+};
 
 export const InUse = {
   name: 'In use: beside the content',
