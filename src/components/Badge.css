@@ -10,3 +10,7 @@
 .ds-badge--info { background: var(--info-container); color: var(--on-surface-info); }
 .ds-badge--warning { background: var(--warning-container); color: var(--on-surface-warning); }
 .ds-badge--error { background: var(--error-container); color: var(--on-surface-error); }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-badge__label { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

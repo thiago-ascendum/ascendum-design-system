@@ -2,14 +2,14 @@
    the colours are the Context roles (ctx/*), so a section with data-context="inverted" inverts every button inside. */
 .ds-button {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3xs);
-  padding: var(--button-padding-v) var(--button-padding-h);
+  padding: calc(var(--button-padding-v) - var(--border-width-button)) calc(var(--button-padding-h) - var(--border-width-button));
   font: 700 var(--text-button-size)/0.95 Barlow, system-ui, sans-serif; letter-spacing: 0;
   border: var(--border-width-button) solid transparent; border-radius: var(--button-radius);
   background: transparent; color: var(--ctx-on-surface); cursor: pointer; text-decoration: none; white-space: normal; position: relative; max-width: 100%; box-sizing: border-box;
 }
 .ds-button:focus-visible { outline: var(--border-width-focus) solid var(--ctx-focus); outline-offset: 4px; }
 .ds-button:disabled { opacity: 0.4; cursor: not-allowed; }
-.ds-button__icon { display: inline-flex; }
+.ds-button__icon { display: inline-flex; align-items: center; }
 
 .ds-button--solid { background: var(--ctx-primary); border-color: var(--ctx-primary); color: var(--ctx-on-primary); }
 .ds-button--solid:hover:not(:disabled) { background: var(--ctx-primary-hover); border-color: var(--ctx-primary-hover); }
@@ -32,3 +32,7 @@
   .ds-button[aria-busy="true"]::after { animation: ds-button-spin 800ms linear infinite; }
 }
 @keyframes ds-button-spin { to { transform: rotate(1turn); } }
+
+/* Keep the original Figma label slot at normal and enlarged text sizes. */
+.ds-button__label { display: block; text-box: trim-both cap alphabetic; min-inline-size: 0; }
+.ds-button__content { min-block-size: 16px; min-block-size: max(16px, round(nearest, 1lh, 1px)); }

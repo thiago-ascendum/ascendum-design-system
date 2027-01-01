@@ -6,3 +6,7 @@
 .ds-form-field:not(:has(.ds-form-field__message))::after { content: ''; min-height: calc(var(--font-size-caption) * 1.3); }
 .ds-form-field__message[data-error="false"] { color: var(--on-surface-variant); }
 .ds-form-field__message { overflow-wrap: anywhere; }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-form-field__label { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

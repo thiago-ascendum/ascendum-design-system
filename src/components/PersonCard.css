@@ -23,3 +23,7 @@
   outline: var(--border-width-focus) solid var(--focus); outline-offset: 6px;
 }
 .ds-person-card__arrow { flex: none; }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-person-card__link > span { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

@@ -17,3 +17,7 @@
 .ds-table-row[aria-selected="true"] { position: relative; }
 .ds-table-row[aria-selected="true"]::before { content: ''; position: absolute; inset-block: 4px; inset-inline-start: 4px; width: 3px; background: var(--on-surface); }
 .ds-table-row[aria-selected="true"]:hover { background: var(--surface-hover); }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-table-row--header .ds-table-row__cell { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

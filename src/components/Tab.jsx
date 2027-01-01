@@ -12,7 +12,7 @@ export function Tab({ countLabel, label, state = 'default', count, type = 'butto
   return (
     <button type={type} role="tab" aria-selected={active} tabIndex={active ? 0 : -1} className={`ds-tab${active ? ' ds-tab--active' : ''}`} {...rest}>
       <span className="ds-tab__label">{label}</span>
-      {hasCount ? <span className="ds-tab__count">{countLabel ?? count}</span> : null}
+      {hasCount ? <span className="ds-tab__count"><span>{countLabel ?? count}</span></span> : null}
     </button>
   );
 }

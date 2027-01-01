@@ -18,7 +18,7 @@ export function Badge({ label, statusIcon = false, tone = 'neutral', dot = false
           <path d={symbols[tone]} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       ) : dot ? <span className="ds-badge__dot" aria-hidden="true" /> : null}
-      {label}
+      <span className="ds-badge__label">{label}</span>
     </span>
   );
 }

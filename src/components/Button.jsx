@@ -16,7 +16,7 @@ export function Button({ label, format = 'label', trailingIcon = false, endIcon,
       aria-busy={loading || undefined}>
       <span className="ds-button__content">
         {(leadingIcon || iconOnly) && <span className="ds-button__icon" aria-hidden="true">{icon ?? '›'}</span>}
-        {!iconOnly && label}
+        {!iconOnly && <span className="ds-button__label">{label}</span>}
         {!iconOnly && trailingIcon && <span className="ds-button__icon" aria-hidden="true">{endIcon ?? '›'}</span>}
       </span>
     </button>

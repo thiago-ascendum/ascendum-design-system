@@ -9,7 +9,7 @@ import './Tooltip.css';
 export function Tooltip({ label, arrow = 'above', ...rest }) {
   return (
     <div className={`ds-tooltip ds-tooltip--${arrow}`} role="tooltip" {...rest}>
-      <span className="ds-tooltip__bubble">{label}</span>
+      <span className="ds-tooltip__bubble"><span>{label}</span></span>
       <span className="ds-tooltip__arrow" aria-hidden="true" />
     </div>
   );

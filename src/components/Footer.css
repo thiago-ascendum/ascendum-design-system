@@ -18,3 +18,7 @@
 }
 .ds-footer__logo { font: 700 32px/1 Barlow, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--inverse-on-surface); }
 .ds-footer__legal-text { font: 400 var(--text-footnote-size)/1.2 Barlow, system-ui, sans-serif; color: var(--inverse-on-surface-variant); }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-footer__title { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}
