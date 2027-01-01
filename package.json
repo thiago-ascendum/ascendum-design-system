@@ -8,7 +8,8 @@
     "checks": "python3 pipeline/02_build.py build/ds-snapshot.json governance build",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build -o dist",
-    "build:site": "storybook build -o dist && node scripts/assemble.mjs"
+    "build:site": "storybook build -o dist && node scripts/assemble.mjs && npm run check:contrast",
+    "check:contrast": "node pipeline/tests/contrast.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -19,6 +20,7 @@
     "@storybook/addon-docs": "^10.6.9",
     "@storybook/react-vite": "^10.6.9",
     "@vitejs/plugin-react": "^6.3.0",
+    "playwright-core": "1.56.1",
     "prop-types": "latest",
     "remark-gfm": "^4.0.1",
     "storybook": "^10.6.9",

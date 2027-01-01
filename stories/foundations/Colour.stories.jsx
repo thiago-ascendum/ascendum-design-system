@@ -1,6 +1,7 @@
 import { Button } from '../../src/components/Button.jsx';
 import { Badge } from '../../src/components/Badge.jsx';
 import { all, value, usedBy, modesOf, cssVar, contrast, fmt, grade } from '../_shared/tokens.js';
+import { contrastPairs } from '../../governance/governance.json';
 import gradients from './img/gradients.png';
 import './foundations.css';
 
@@ -242,7 +243,7 @@ const ColourPage = () => (
       <img className="fx-gradients" src={gradients} alt="The five gradient paint styles: Team, Develop Beyond, Digital, Careers and Process Solutions." />
     </Section>
 
-    <Section title="Contrast" lead={`Every text role on the surfaces it is meant for, measured from the variable values in each mode. AA asks for 4.5:1 on normal text. Light: ${countPass('Light')} of ${countAll} pairs pass. Dark: ${countPass('Dark')} of ${countAll}. A dash means the pair is not meant to be used.`}>
+    <Section title="Contrast" lead={`AA requires 4.5:1 for normal text and 3:1 for large text (24px or 18.67px bold) and essential controls. Check both themes before handoff. The build tests ${contrastPairs.length} pairs per theme and blocks publication on failure. Text examples below. Light: ${countPass('Light')} of ${countAll} pairs pass. Dark: ${countPass('Dark')} of ${countAll}. A dash means the pair is not meant to be used.`}>
       {['Light', 'Dark'].map((m) => <ContrastTable key={m} mode={m} />)}
     </Section>
   </div>
