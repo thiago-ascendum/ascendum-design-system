@@ -1,5 +1,5 @@
 {
-  "$description": "Read by pipeline/07_props_mirror.py. Code props mirror Figma properties name for name; these are the only exceptions.",
+  "$description": "Read by pipeline/07_props_mirror.py. Code props mirror Figma properties name for name; position (Slider) and content (Avatar) remain for existing consumers. Input still requires its Content axis.",
   "browserStates": [
     "hover",
     "focus",
@@ -16,6 +16,8 @@
     "type",
     "value",
     "href",
-    "language"
+    "language",
+    "position",
+    "content"
   ]
 }

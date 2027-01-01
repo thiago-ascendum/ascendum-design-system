@@ -112,6 +112,7 @@ describe("Figma webhook receiver", () => {
         timestamp: "2000-01-01T00:00:00Z",
         description: "New spacing",
         triggered_by: "A designer",
+        modified_names: ["B", "C"],
         counts: {
           components: { created: 1, modified: 0, deleted: 0 },
           styles: { created: 0, modified: 0, deleted: 1 },

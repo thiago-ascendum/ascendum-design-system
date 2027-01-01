@@ -51,13 +51,22 @@ const styles = [
   ...(await figma.getLocalEffectStylesAsync()).map((s) => ({ id: s.id, name: s.name, kind: "EFFECT" })),
 ];
 // Figma scales comparison instances and clears textStyleId. Verify the master and metrics.
+// A mixed node can still have a single font across every visible character.
+function visibleFamily(n) {
+  if (n.fontName !== figma.mixed) return n.fontName.family;
+  const runs = n.getStyledTextSegments(["fontName"]);
+  if (!runs.length) return "(mixed)";
+  const font = runs[0].fontName;
+  return runs.every(r => r.fontName.family === font.family && r.fontName.style === font.style)
+    ? font.family : "(mixed)";
+}
 async function scaledStyle(n) {
   if (!n.id.startsWith("I")) return "";
   const ids = n.id.split(";");
   const root = await figma.getNodeByIdAsync(ids[0].slice(1));
   const m = await figma.getNodeByIdAsync(ids.pop());
-  const k = root?.scaleFactor;
-  if (!k || k === 1 || !m?.textStyleId || m.type !== "TEXT" || typeof n.fontSize !== "number" || typeof m.fontSize !== "number") return "";
+  const k = root && root.scaleFactor;
+  if (!k || k === 1 || !m || !m.textStyleId || m.type !== "TEXT" || typeof n.fontSize !== "number" || typeof m.fontSize !== "number") return "";
   const same = (a,b) => a.unit === b.unit && Math.abs((a.value || 0) - (b.value || 0) * (a.unit === "PIXELS" ? k : 1)) < .001;
   return n.fontName.family === m.fontName.family && n.fontName.style === m.fontName.style &&
     Math.abs(n.fontSize - m.fontSize*k) < .001 && same(n.lineHeight,m.lineHeight) &&
@@ -105,7 +114,15 @@ const components = [], layers = [];
 for (const page of figma.root.children) {
   if (ONLY_PAGE && page.name !== ONLY_PAGE) continue;
   const pageName = page.name.replace(/^[\s\-—–↳]+|[\s\-—–↳]+$/g, "");
+  // Meeting comparisons and staging frames are private to the working file.
+  const privateFrames = new Set(page.id === "1407:736" ? page.children.filter(
+    child => /^(Before and now ·|TEMP ·)/.test(child.name)).map(child => child.id) : []);
   for (const n of page.findAll(() => true)) {
+    if (privateFrames.size) {
+      let top = n;
+      while (top.parent && top.parent.type !== "PAGE") top = top.parent;
+      if (privateFrames.has(top.id)) continue;
+    }
     if (n.type === "COMPONENT_SET") {
       components.push({ id: n.id, name: n.name, page: pageName, set: true, variants: n.children.filter((c) => c.type === "COMPONENT").map((c) => c.name), properties: propsOf(n), description: n.description || "",
         variantDetails: n.children.filter((c) => c.type === "COMPONENT").map(variantDetail) });
@@ -134,7 +151,7 @@ for (const page of figma.root.children) {
       if (scaled) L.scaledFrom = n.id.split(";").pop();
       const styleId = scaled || n.textStyleId;
       L.text = { chars: t.slice(0, 140), style: n.textStyleId === figma.mixed ? "(several styles)" : (textStyleName[styleId] || null),
-        family: n.fontName === figma.mixed ? "(mixed)" : n.fontName.family, size: n.fontSize === figma.mixed ? null : n.fontSize,
+        family: visibleFamily(n), size: n.fontSize === figma.mixed ? null : n.fontSize,
         typedUpper: t.length > 3 && t === t.toUpperCase() && /[A-Za-z]/.test(t),
         forcedCase: n.textCase !== figma.mixed && n.textCase !== "ORIGINAL" ? n.textCase : null };
     }
@@ -144,10 +161,11 @@ for (const page of figma.root.children) {
       if (!L.effects.styled && n.id.startsWith("I") && n.effects.length === 1 && n.effects[0].type === "DROP_SHADOW") {
         const ids = n.id.split(";");
         const master = await figma.getNodeByIdAsync(ids.pop());
-        const k = (await figma.getNodeByIdAsync(ids[0].slice(1)))?.scaleFactor;
+        const source = await figma.getNodeByIdAsync(ids[0].slice(1));
+        const k = source && source.scaleFactor;
         const shadow = (e, scale) => JSON.stringify(e, (key, v) =>
           ["spread","radius","x","y"].includes(key) ? Math.round(v * scale * 1000) : v);
-        if (k && k !== 1 && master?.effectStyleId && shadow(master.effects, k) === shadow(n.effects, 1)) {
+        if (k && k !== 1 && master && master.effectStyleId && shadow(master.effects, k) === shadow(n.effects, 1)) {
           L.effects = { count: 1, styled: true, scaledFrom: master.id };
         }
       }

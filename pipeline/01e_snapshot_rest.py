@@ -274,7 +274,9 @@ def text_values(style):
     else:
         line = [None, None]
     spacing = style.get("letterSpacing")
-    return {"family": style.get("fontFamily"), "weight": style.get("fontStyle"), "size": num(style.get("fontSize")),
+    return {"family": style.get("fontFamily"), "weight": style.get("fontStyle"),
+            "textWrapStyle": style.get("textWrapStyle", "AUTO"), "leadingTrim": style.get("leadingTrim", "NONE"),
+            "size": num(style.get("fontSize")),
             "lineHeight": line,
             "letterSpacing": [None, None] if spacing is None else [num(spacing), "PIXELS"]}
 
@@ -376,7 +378,14 @@ def spacing_at(layers, size):
 def definition(layers, resolve):
     """layers: (values, bindings) of every layer using a style. Returns (values, problems)."""
     out, problems = {}, []
-    for field in ("family", "weight", "size", "lineHeight", "letterSpacing"):
+    for field in ("family", "weight", "textWrapStyle", "leadingTrim", "size", "lineHeight", "letterSpacing"):
+        if field in ("textWrapStyle", "leadingTrim"):
+            options = {v[field] for v, _ in layers}
+            if len(options) == 1:
+                out[field] = options.pop()
+            else:
+                problems.append(f"{field}: " + " | ".join(sorted(options)))
+            continue
         vid = shared_variable(layers, field)
         seen = distinct([v[field] for v, _ in layers])
         if vid:
@@ -406,7 +415,8 @@ def definition(layers, resolve):
 def read_styles(style_map, samples, previous, resolve):
     """samples: style node id -> (values, bindings) of each layer using it. previous: its styles list, or []."""
     order = {"TEXT": 0, "FILL": 1, "EFFECT": 2}       # GRID styles are not read by the plugin reader either
-    local = [(node_id, s) for node_id, s in style_map.items() if not s.get("remote") and s["styleType"] in order]
+    local = [(node_id, s) for node_id, s in style_map.items() if not s.get("remote") and s["styleType"] in order
+             and not s["name"].startswith(".Review/")]
     local.sort(key=lambda x: (order[x[1]["styleType"]], x[1]["name"]))
     by_id = {p["id"]: p for p in previous}
     by_name = {(p["kind"], p["name"]): p for p in previous}
@@ -428,6 +438,10 @@ def read_styles(style_map, samples, previous, resolve):
             if wrong:
                 problems += [f'{item["name"]}: {w}' for w in wrong]
                 continue
+            # Older snapshots predate wrap and trim. Preserve their shape for default values only.
+            for field, default in (("textWrapStyle", "AUTO"), ("leadingTrim", "NONE")):
+                if field not in (old or {}) and values[field] == default:
+                    values.pop(field)
             item.update(as_previous(values, old, [(v["size"], v["letterSpacing"][0]) for v, _ in samples[node_id]]))
             inferred.append(item["name"])
         out.append(item)
@@ -450,7 +464,7 @@ def read_styles(style_map, samples, previous, resolve):
 
 
 # ---------------------------------------------------------------- components and layers
-ART = re.compile(r"^(logo|icon/|ascendum logo|ascedum icon|\.avatar base)", re.I)
+ART = re.compile(r"^(logo(?! strip)|icon/|ascendum logo|ascedum icon|\.avatar base)", re.I)
 NODE_TYPES = {"REGULAR_POLYGON": "POLYGON"}          # REST name -> Plugin API name
 
 
@@ -502,6 +516,54 @@ def props_of(n):
     return out
 
 
+def inherit_scaled_style(layer, node, index, text_names):
+    """Infer only when instance geometry and independent style metrics agree."""
+    parts = node["id"].split(";")
+    if len(parts) < 2 or not parts[0].startswith("I"):
+        return
+    root, master = index.get(parts[0][1:]), index.get(parts[-1])
+    if not root or not master or master["type"] != node["type"]:
+        return
+    base = index.get(root.get("componentId"))
+    if not base:
+        return
+    # REST omits scaleFactor. Dimensions alone are ambiguous after a resize.
+    def scaled(scale):
+        if not scale or scale <= 0 or abs(scale - 1) < 1e-5:
+            return False
+        def agrees(a, b, keys):
+            return any(b.get(k) and a.get(k) and abs(a[k] / b[k] - scale) < .0001 for k in keys)
+        return (agrees(root.get("absoluteBoundingBox", {}), base.get("absoluteBoundingBox", {}), ("width", "height"))
+                and agrees(root, base, ("strokeWeight", "paddingLeft", "paddingTop", "itemSpacing", "cornerRadius")))
+
+    styles = master.get("styles") or {}
+    if node["type"] == "TEXT" and not layer["text"]["style"] and styles.get("text") in text_names:
+        a, b = node.get("style") or {}, master.get("style") or {}
+        if not b.get("fontSize") or not layer["text"]["size"]:
+            return
+        k = layer["text"]["size"] / b["fontSize"]
+        fields = ("fontFamily", "fontStyle", "fontWeight", "textCase", "leadingTrim", "textDecoration", "lineHeightUnit")
+        if (scaled(k) and len(segments(node)) == 1 and len(segments(master)) == 1
+                and all(a.get(key) == b.get(key) for key in fields)
+                and all(abs(a.get(key, 0) - k * b.get(key, 0)) < .001 for key in ("lineHeightPx", "letterSpacing"))):
+            layer["text"]["style"] = text_names[styles["text"]]
+            layer["scaledFrom"] = master["id"]
+    effects = node.get("effects") or []
+    original = master.get("effects") or []
+    if (len(effects) == len(original) == 1 and effects[0]["type"] == "DROP_SHADOW"
+            and styles.get("effect") and not layer["effects"]["styled"] and base.get("strokeWeight")):
+        k = root.get("strokeWeight", 0) / base["strokeWeight"]
+        def shadow(effect, factor):
+            result = dict(effect)
+            for key in ("radius", "spread"):
+                if key in result:
+                    result[key] = round(result[key] * factor, 3)
+            result["offset"] = {key: round(value * factor, 3) for key, value in effect["offset"].items()}
+            return result
+        if scaled(k) and shadow(original[0], k) == shadow(effects[0], 1):
+            layer["effects"].update(styled=True, scaledFrom=master["id"])
+
+
 def read_document(data, var_ids, previous_styles, resolve):
     component_meta, set_meta = data.get("components", {}), data.get("componentSets", {})
     style_map = data.get("styles", {})
@@ -509,10 +571,12 @@ def read_document(data, var_ids, previous_styles, resolve):
     components, layers = [], []
     samples = collections.defaultdict(list)
     pages = data["document"]["children"]
+    index = {n["id"]: n for page in pages for n in walk(page)}
     for page in pages:
         page_name = re.sub(r"^[\s\-—–↳]+|[\s\-—–↳]+$", "", page["name"])
         # node, parent type, nearest set name, innermost component name, inside artwork
-        stack = [(n, "PAGE", None, None, False) for n in reversed(page.get("children", []))]
+        stack = [(n, "PAGE", None, None, False) for n in reversed(page.get("children", []))
+                 if not (page.get("id") == "1407:736" and n["name"].startswith(("Before and now ·", "TEMP ·")))]
         while stack:
             n, parent, set_name, single, art = stack.pop()
             kind = NODE_TYPES.get(n["type"], n["type"])
@@ -555,12 +619,16 @@ def read_document(data, var_ids, previous_styles, resolve):
                         elif p["type"].startswith("GRADIENT") and not styled:
                             gradients += 1
             layer["paints"] = {"bound": bound, "raw": raw, "rawGradients": gradients}
+            if kind == "TEXT" and n.get("maxWidth") is not None:
+                layer["maxWidth"] = n["maxWidth"]
             if segs:
                 layer["text"] = text_of(n, segs, text_style_name)
                 if styles.get("text") in text_style_name:
                     samples[styles["text"]].append((text_values(n.get("style") or {}), layer_bindings(n)))
             if n.get("effects"):
                 layer["effects"] = {"count": len(n["effects"]), "styled": bool(styles.get("effect"))}
+            if kind == "TEXT" or n.get("effects"):
+                inherit_scaled_style(layer, n, index, text_style_name)
             layers.append(layer)
 
             stack.extend((c, kind, set_name, single, art) for c in reversed(n.get("children", [])))

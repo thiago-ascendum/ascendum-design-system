@@ -61,6 +61,7 @@ function clientPayload(event) {
     description: text(event.description, 1000),
     triggered_by: text(event.triggered_by?.handle, 100),
     counts,
+    modified_names: (event.modified_variables ?? []).map(v => text(v.name, 180)),
     webhook_id: String(event.webhook_id ?? "").slice(0, 40),
   };
 }

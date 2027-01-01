@@ -23,7 +23,7 @@ textarea.ds-input { min-height: var(--input-textarea-min); resize: vertical; }
 .ds-input:hover:not(:disabled):not(:focus) { background: var(--surface-hover); }
 
 textarea.ds-input { field-sizing: content; }
-.ds-input:hover:not(:disabled)::placeholder { color: var(--on-surface); }
+.ds-input:hover:not(:disabled):not(:focus):not([readonly]):not([aria-invalid="true"])::placeholder { color: var(--on-surface-placeholder-hover); }
 .ds-input[readonly] { border-style: dashed; background: var(--surface-container-high); }
 .ds-input-wrap { position: relative; width: 100%; }
 .ds-input-wrap small { display: block; text-align: end; margin-top: 6px; color: var(--on-surface-variant); }

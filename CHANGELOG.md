@@ -9,6 +9,8 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 
 ## 01 January 2027 · Working changes, Figma library unpublished
 
+- **Release workflow** — Cloud sync is pending activation. Once connected, publishing the library will start code checks. Storybook updates after review.
+- **Component cleanup** — Slider now has five states. Avatar uses Show photo. Button and Input are grouped by state. Input and Select distinguish hints from values. All 185 spacing settings are linked. Existing Avatar content and Slider position props still work.
 - **Atoms** — Updated the ten original components in place. Inputs grow with longer answers. Buttons support loading and icon-only actions. Checkboxes can wrap.
 - **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
 - **Layout and navigation** — The sidebar stays dark. Section titles use a diagonal gradient on the second line, adjusted for light and dark backgrounds. Dialog actions wrap and quote attribution is editable.

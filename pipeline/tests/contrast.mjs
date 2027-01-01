@@ -74,6 +74,33 @@ try {
     await check(await story('table-row--selected', '.ds-table-row'), 'Selection', 'backgroundColor', '::before');
     await check(await story('form-field--error', '.ds-form-field__message'), 'Error message');
     await check(await story('alert--error', '.ds-alert__text'), 'Alert');
+    for (const width of [360, 1366]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('http://test.local/iframe.html?viewMode=story&id=patterns-project-name--preview&globals=theme:' + theme,
+        { waitUntil: 'domcontentloaded' });
+      await page.waitForFunction(t => document.documentElement.dataset.theme === t, theme);
+      const form = page.getByRole('form', { name: 'Project details' });
+      const field = form.getByRole('textbox', { name: 'Project name' });
+      const submit = form.getByRole('button', { name: 'Preview project' });
+      await field.waitFor();
+      await page.evaluate(() => document.fonts.ready);
+      const top = (await submit.boundingBox()).y;
+      await submit.click();
+      await form.getByText('Enter a project name.').waitFor();
+      assert.equal(await field.getAttribute('aria-invalid'), 'true');
+      assert(await field.evaluate(el => el === document.activeElement));
+      assert.equal((await submit.boundingBox()).y, top);
+      await check(form.locator('.project-name__help'), 'Validation at ' + width);
+      await field.fill('Project Atlas');
+      await field.press('Enter');
+      await form.getByText('Preview ready').waitFor();
+      assert.equal(await form.locator('strong').textContent(), 'Project Atlas');
+      assert.equal(await field.getAttribute('aria-invalid'), null);
+      await field.fill('A'.repeat(100));
+      await field.press('Enter');
+      await form.getByText('A'.repeat(100)).waitFor();
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    }
     await page.close();
   }
 } finally {

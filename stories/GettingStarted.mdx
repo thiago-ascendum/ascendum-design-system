@@ -6,7 +6,7 @@ import { Hero, Section, Cards, Steps, Table } from './_shared/Doc.jsx';
 {/* Mirrors page 01 · Getting Started in Figma, part by part. Change both together. */}
 
 <Hero title="Getting Started">
-  One Figma library and one set of tokens in code. Read this page once, about five minutes. Every other page is reference you come back to. Version 1.1.0, proposed.
+  This file is the proposed team library. Use it for review until the team approves the switch. Existing projects should keep their current library. Version 1.1.0, proposed.
 </Hero>
 
 <Section n={1} title="Four steps" lead="The same for everyone.">
@@ -17,6 +17,7 @@ import { Hero, Section, Cards, Steps, Table } from './_shared/Doc.jsx';
     ['Change it the right way', 'Missing or wrong? Change it in Figma and send it to code. The checks decide what is published; the changelog records what it breaks.'],
   ]} />
   <Table head={['Then go to', '']} rows={[
+    ['Try a form', <a href="?path=/story/patterns-project-name--preview" target="_top">Preview a project with the field empty. The error should keep the button in place. Enter Project Atlas and press Enter to see the name and status.</a>],
     ['Typography and accessibility', <a href="?path=/docs/foundations-guidelines--docs" target="_top">Foundations / Guidelines</a>],
     ['Designing screens', <a href="https://www.figma.com/design/5lhRMZkLHZijqgdigjk3J1/Ascendum-Design-System">Figma file</a>],
     ['Building in code', <>Components, in the sidebar</>],

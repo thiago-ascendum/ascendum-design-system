@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 128,
+  "variablesCreated": 136,
   "variablesRenamed": 51,
-  "variablesUpdated": 267
+  "variablesUpdated": 275
  },
  "variables": {
   "create": [
@@ -145,6 +145,12 @@
     "collection": "Component",
     "id": "VariableID:1427:16685",
     "name": "component/content-card/media-height",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1427:22230",
+    "name": "component/file-uploader/progress-remainder",
     "type": "FLOAT"
    },
    {
@@ -355,6 +361,42 @@
     "collection": "Dimension",
     "id": "VariableID:1122:37468",
     "name": "font-size/h7",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Dimension",
+    "id": "VariableID:1427:22226",
+    "name": "space/fixed-12",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Dimension",
+    "id": "VariableID:1427:22227",
+    "name": "space/fixed-16",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Dimension",
+    "id": "VariableID:1427:22228",
+    "name": "space/fixed-20",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Dimension",
+    "id": "VariableID:1427:22229",
+    "name": "space/fixed-32",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Dimension",
+    "id": "VariableID:1427:22224",
+    "name": "space/fixed-4",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Dimension",
+    "id": "VariableID:1427:22225",
+    "name": "space/fixed-6",
     "type": "FLOAT"
    },
    {
@@ -751,6 +793,12 @@
     "collection": "Semantic",
     "id": "VariableID:1110:24756",
     "name": "on-success-container",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:22231",
+    "name": "on-surface-placeholder-hover",
     "type": "COLOR"
    },
    {
@@ -1882,6 +1930,24 @@
     }
    },
    {
+    "codeSyntax": "var(--file-uploader-progress-remainder)",
+    "collection": "Component",
+    "description": "The 240 px upload example shows 96 px of progress (40%). Use actual progress at runtime.",
+    "id": "VariableID:1427:22230",
+    "name": "component/file-uploader/progress-remainder",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 144
+     },
+     "Mobile": {
+      "value": 144
+     }
+    }
+   },
+   {
     "codeSyntax": "var(--full-width-media-large)",
     "collection": "Component",
     "description": "Full Width media height in the large size.",
@@ -2309,7 +2375,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--ctx-heading-stop-1)",
     "collection": "Context",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 1.",
     "id": "VariableID:1427:17476",
@@ -2333,7 +2399,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--ctx-heading-stop-2)",
     "collection": "Context",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
     "id": "VariableID:1427:17480",
@@ -2357,7 +2423,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--ctx-heading-stop-3)",
     "collection": "Context",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
     "id": "VariableID:1427:17484",
@@ -2381,7 +2447,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--ctx-heading-stop-4)",
     "collection": "Context",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
     "id": "VariableID:1427:17488",
@@ -3313,6 +3379,114 @@
     "name": "space/control-gap"
    },
    {
+    "codeSyntax": "var(--space-fixed-12)",
+    "collection": "Dimension",
+    "description": "Fixed component spacing across desktop and mobile. Use responsive steps for page layout.",
+    "id": "VariableID:1427:22226",
+    "name": "space/fixed-12",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 12
+     },
+     "Mobile": {
+      "value": 12
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--space-fixed-16)",
+    "collection": "Dimension",
+    "description": "Fixed component spacing across desktop and mobile. Use responsive steps for page layout.",
+    "id": "VariableID:1427:22227",
+    "name": "space/fixed-16",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 16
+     },
+     "Mobile": {
+      "value": 16
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--space-fixed-20)",
+    "collection": "Dimension",
+    "description": "Fixed component spacing across desktop and mobile. Use responsive steps for page layout.",
+    "id": "VariableID:1427:22228",
+    "name": "space/fixed-20",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 20
+     },
+     "Mobile": {
+      "value": 20
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--space-fixed-32)",
+    "collection": "Dimension",
+    "description": "Fixed component spacing across desktop and mobile. Use responsive steps for page layout.",
+    "id": "VariableID:1427:22229",
+    "name": "space/fixed-32",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 32
+     },
+     "Mobile": {
+      "value": 32
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--space-fixed-4)",
+    "collection": "Dimension",
+    "description": "Fixed component spacing across desktop and mobile. Use responsive steps for page layout.",
+    "id": "VariableID:1427:22224",
+    "name": "space/fixed-4",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 4
+     },
+     "Mobile": {
+      "value": 4
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--space-fixed-6)",
+    "collection": "Dimension",
+    "description": "Fixed component spacing across desktop and mobile. Use responsive steps for page layout.",
+    "id": "VariableID:1427:22225",
+    "name": "space/fixed-6",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 6
+     },
+     "Mobile": {
+      "value": 6
+     }
+    }
+   },
+   {
     "collection": "Dimension",
     "description": "Largest section padding. Non-linear jump from md, intentional.",
     "id": "VariableID:7:9",
@@ -3599,7 +3773,7 @@
     "name": "gradient-stop/careers-end"
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--gradient-stop-heading-stop-2)",
     "collection": "Primitives",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
     "id": "VariableID:1427:17477",
@@ -3614,7 +3788,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--gradient-stop-heading-stop-3)",
     "collection": "Primitives",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
     "id": "VariableID:1427:17481",
@@ -3629,7 +3803,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--gradient-stop-heading-stop-4)",
     "collection": "Primitives",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
     "id": "VariableID:1427:17485",
@@ -4315,7 +4489,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--heading-stop-1)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 1.",
     "id": "VariableID:1427:17474",
@@ -4339,7 +4513,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--heading-stop-2)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
     "id": "VariableID:1427:17478",
@@ -4363,7 +4537,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--heading-stop-3)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
     "id": "VariableID:1427:17482",
@@ -4387,7 +4561,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--heading-stop-4)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
     "id": "VariableID:1427:17486",
@@ -4411,7 +4585,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--illustration-light-artwork)",
     "collection": "Semantic",
     "description": "Use light artwork on dark surfaces and dark artwork on light surfaces. Drives the Light variant in Ascendum Brand Illustrations.",
     "id": "VariableID:1427:19856",
@@ -4460,7 +4634,7 @@
     "name": "info-container"
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--inverse-heading-stop-1)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 1.",
     "id": "VariableID:1427:17475",
@@ -4484,7 +4658,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--inverse-heading-stop-2)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
     "id": "VariableID:1427:17479",
@@ -4508,7 +4682,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--inverse-heading-stop-3)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
     "id": "VariableID:1427:17483",
@@ -4532,7 +4706,7 @@
     }
    },
    {
-    "codeSyntax": null,
+    "codeSyntax": "var(--inverse-heading-stop-4)",
     "collection": "Semantic",
     "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
     "id": "VariableID:1427:17487",
@@ -4911,6 +5085,30 @@
       "alias": [
        "Primitives",
        "neutral/750"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--on-surface-placeholder-hover)",
+    "collection": "Semantic",
+    "description": "",
+    "id": "VariableID:1427:22231",
+    "name": "on-surface-placeholder-hover",
+    "scopes": [
+     "TEXT_FILL"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "neutral/500"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "neutral/800"
       ]
      }
     }
