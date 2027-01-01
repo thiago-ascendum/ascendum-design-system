@@ -6,7 +6,13 @@
   color: var(--on-surface); background: var(--surface-container);
   border: var(--border-width-field) solid var(--outline); border-radius: var(--field-radius);
 }
-input.ds-input { text-overflow: ellipsis; }
+/* Figma trims the text box. Centre the native line inside the same minimum
+   height and allow larger type to increase it. Textareas keep their padding. */
+input.ds-input {
+  min-height: var(--input-height);
+  padding-block: 0;
+  text-overflow: ellipsis;
+}
 .ds-input::placeholder { color: var(--on-surface-placeholder); opacity: 1; }
 input.ds-input::placeholder { text-overflow: ellipsis; }
 .ds-input:focus-visible { outline: var(--border-width-focus) solid var(--focus); outline-offset: 4px; }

@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { FormField } from '../../src/components/FormField.jsx';
 import { Button } from '../../src/components/Button.jsx';
 
@@ -16,11 +17,12 @@ export default {
       when: [
         ['Short answers', 'A single line of text: a name, an email, a team. It uses the Input component.'],
         ['Longer answers', 'Set the type to textarea for a summary or a request.'],
-        ['Errors', 'Errors stay visible even when optional help is off. Explain how to fix the problem.'],
+        ['Errors', 'Reserve one line for help or an error. With a label, allow 98px for text and 131px for a textarea. Let longer feedback wrap.'],
       ],
       use: ['Keep the label visible unless a nearby heading already names the field. Keep its accessible name.', 'Say how to fix the problem in the error message.', 'Use it for every text entry in a form.'],
       avoid: ['Using the placeholder as the label.', 'Adding help text the label already covers.', 'Error messages that only say "Invalid".'],
       tokens: [
+        ['component/input/height', '--input-height', 'Single-line input inside the field'],
         ['component/form-field/gap', '--form-field-gap', 'Space between the label, the field and the message'],
         ['font-size/label', '--text-label-size', 'Label size'],
         ['on-surface', '--on-surface', 'Label colour'],
@@ -48,6 +50,26 @@ export const Error = { args: { state: 'error', defaultValue: 'Jane' } };
 export const Disabled = { args: { state: 'disabled' } };
 export const Textarea = { args: { type: 'textarea', label: 'Project summary', placeholder: 'What does the project deliver?' } };
 export const TextareaError = { args: { type: 'textarea', label: 'Project summary', state: 'error', message: 'Add at least one sentence.' } };
+
+function ValidationExample() {
+  const [name, setName] = useState('');
+  const [touched, setTouched] = useState(false);
+  const invalid = touched && !name.trim();
+  return (
+    <div className="sb-col">
+      <FormField label="Full name" value={name} onChange={event => setName(event.target.value)}
+        onBlur={() => setTouched(true)} state={invalid ? 'error' : 'default'}
+        message={invalid ? 'Enter your full name.' : undefined} />
+      <FormField label="Company" />
+    </div>
+  );
+}
+
+export const Validation = {
+  name: 'Validation on blur',
+  render: () => <ValidationExample />,
+  parameters: { docs: { description: { story: 'Leave Full name empty and tab to Company. Return and type a name to clear the error.' } } },
+};
 
 export const InUse = {
   name: 'In use: a request form',
