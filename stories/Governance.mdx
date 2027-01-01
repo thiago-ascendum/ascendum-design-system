@@ -21,7 +21,7 @@ import { Hero, Section, Index, Cards, Steps, Table, List } from './_shared/Doc.j
 <Section n={2} title="How a change gets in">
   <Steps items={[
     ['Propose one thing', 'A change that touches a token and three components is four changes.'],
-    ['Run the checks', 'The blocking ones must pass: every alias resolves, nothing deprecated is still shipped, no colour from outside the palette, every text pair passes contrast.'],
+    ['Run the checks', 'The blocking ones must pass: every alias resolves, nothing deprecated is still shipped, no colour from outside the palette, all configured text and control pairs pass in Light and Dark. Designers check both before handoff. The release build also tests rendered components before publishing Storybook.'],
     ['Look at it', 'Capture the page before and after. Structural checks pass on components that look wrong.'],
     ['A person approves', 'By name and date.'],
     ['Publish', 'With a changelog entry written from what actually changed.'],

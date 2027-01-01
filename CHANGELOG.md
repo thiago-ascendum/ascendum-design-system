@@ -8,6 +8,7 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 - **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
 - **Layout and navigation** — The sidebar stays dark. Headings use solid text with a gradient accent. Dialog actions wrap and quote attribution is editable.
 - **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
+- **Contrast** Check both themes before handoff. Normal text needs 4.5:1, large text and essential controls 3:1. Failed checks block Storybook publication.
 - **Text wrapping** — Headings and short labels balance across lines. Paragraphs try to avoid a lone last word. Let the text adapt to its width instead of inserting manual breaks.
 - **Text alignment** — Buttons, labels and pills now use cap-height trim. Avatar initials already used it. Body text and headings are unchanged. All 550 component masters kept their dimensions.
 - **Cleanup** — Linked review artwork to private styles. Checked scaled examples against their originals. Corrected the typography guide and verified the empty state width against its token.

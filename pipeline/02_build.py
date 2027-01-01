@@ -76,16 +76,20 @@ def impact(vid):
 
 
 # ---------------------------------------------------------------- colour maths
-def resolve(vid, mode, depth=0):
+def resolve(vid, mode, depth=0, *, strict=False):
     v = V.get(vid)
     if not v or depth > 12:
         return None
     vals = v["values"]
-    m = vals.get(mode) or next(iter(vals.values()), None)
+    if strict:
+        key = "Value" if v["collection"] == "Primitives" else mode
+        m = vals.get(key)
+    else:
+        m = vals.get(mode) or next(iter(vals.values()), None)
     if not m:
         return None
     if m.get("alias"):
-        return resolve(m["alias"], mode, depth + 1) if m.get("resolves") else None
+        return resolve(m["alias"], mode, depth + 1, strict=strict) if m.get("resolves") else None
     return m.get("value")
 
 
@@ -96,7 +100,7 @@ def rgb(h):
 
 
 def lum(c):
-    f = lambda x: x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4
+    f = lambda x: x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4
     return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2])
 
 
@@ -204,22 +208,23 @@ add("code-name-collision", "block", "Every token has its own name in code", len(
     collisions[:12], gary=[3], fix="Give each token a unique code name before the export runs.")
 
 low = []
-# A pair that names a token the file no longer has is a failure, never a silent skip:
-# otherwise a rename quietly removes the pair from the gate.
+controls = {"outline", "outline-medium", "inverse-outline", "focus"}
 for fg, bg, minimum in GOV["contrastPairs"]:
-    for n in (fg, bg):
-        if n not in name_to_id:
-            low.append((0, f"{fg} on {bg}: '{n}' is not a token in the file (rename or remove the pair in governance.json)"))
-for mode in ("Light", "Dark"):
-    for fg, bg, minimum in GOV["contrastPairs"]:
-        if fg in name_to_id and bg in name_to_id:
-            a, b = resolve(name_to_id[fg], mode), resolve(name_to_id[bg], mode)
-            if isinstance(a, str) and isinstance(b, str):
-                r = contrast(a, b)
-                if r < minimum:
-                    low.append((r, f"{fg} on {bg} [{mode}] = {r:.2f}:1 (needs {minimum}:1) · {a} on {b}"))
+    floor = 3 if fg in controls else 4.5
+    if minimum < floor:
+        low.append((0, f"{fg} on {bg}: minimum must be at least {floor}:1"))
+    for mode in ("Light", "Dark"):
+        pair = f"{fg} on {bg} [{mode}]"
+        a, b = (resolve(name_to_id.get(n), mode, strict=True) for n in (fg, bg))
+        if not all(isinstance(c, str) and re.fullmatch(r"#[0-9A-Fa-f]{6}(?:[0-9A-Fa-f]{2})?", c)
+                   for c in (a, b)) or rgb(b)[1] != 1:
+            low.append((0, f"{pair}: missing or invalid colour, or background is not opaque"))
+            continue
+        r = contrast(a, b)
+        if r < minimum:
+            low.append((r, f"{pair} = {r:.4f}:1 (needs {minimum}:1) · {a} on {b}"))
 low.sort()
-add("contrast", "block", "Text tokens meet WCAG AA contrast on their surfaces", len(low),
+add("contrast", "block", "Text and control tokens meet WCAG AA contrast on their surfaces", len(low),
     "Checked from the tokens themselves, in light and dark, so a failing pair is caught before any screen is drawn.",
     [x for _, x in low], gary=[18], fix="Adjust the token value, or restrict where the pair may be used in the contract.")
 
