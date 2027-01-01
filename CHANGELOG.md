@@ -14,7 +14,7 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 - **Layout and navigation** — The sidebar stays dark. Section titles use a diagonal gradient on the second line, adjusted for light and dark backgrounds. Dialog actions wrap and quote attribution is editable.
 - **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
 - **Guidelines** Typography and accessibility guidelines now live in Foundations. Storybook reads the same rules from the Figma snapshot.
-- **Brand illustrations** Open the library from Iconography. Request new illustrations in a comment for Dušan. Removed 192 unused copies and kept the 11 used in this file.
+- **Brand illustrations** Removed 192 unused copies. Each of the 11 local components links to its original in Dušan’s library. Updates are manual.
 - **Footer contrast** The legal bar now contrasts with the links in all four theme and context combinations. The logo and legal text switch with it. Desktop height stays at 96 px.
 - **Side navigation** Side Navigation keeps a dark background in both themes. A thin edge separates the panel from dark pages. The examples now show both page colours.
 - **Column boundaries** A solid 1 px outline marks the edges of Section / Columns in light and dark examples. The component and its spacing are unchanged.

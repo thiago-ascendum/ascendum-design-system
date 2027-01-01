@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T18:37:49.671Z",
+  "generatedAt": "2027-01-01T18:50:05.807Z",
   "nodes": 33521,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439549031594339506",
-   "title": "5.3 · Shared guidelines",
-   "savedAt": "2027-01-01T18:37:49.670Z",
+   "id": "2439535360745969392",
+   "title": "Iconography · Link the 11 original illustration sets",
+   "savedAt": "2027-01-01T18:50:05.807Z",
    "status": "saved"
   },
   "aliasCount": 202,
@@ -3924,11 +3924,11 @@
      23
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
@@ -3940,11 +3940,11 @@
      18
     ],
     [
-     ".Slider / In use demo",
+     "Accordion Item",
      15
     ],
     [
-     "Accordion Item",
+     ".Slider / In use demo",
      15
     ],
     [
@@ -3964,11 +3964,11 @@
      13
     ],
     [
-     "Toast",
+     "Side Nav Item",
      13
     ],
     [
-     "Side Nav Item",
+     "Toast",
      13
     ],
     [
@@ -3988,11 +3988,11 @@
      11
     ],
     [
-     "Side Navigation",
+     "Menu Item",
      10
     ],
     [
-     "Menu Item",
+     "Side Navigation",
      10
     ],
     [
@@ -4004,18 +4004,6 @@
      8
     ],
     [
-     "Section / Let's Connect",
-     6
-    ],
-    [
-     "Code Block",
-     6
-    ],
-    [
-     "Tooltip",
-     6
-    ],
-    [
      "Section / Header",
      6
     ],
@@ -4024,11 +4012,23 @@
      6
     ],
     [
+     "Section / Let's Connect",
+     6
+    ],
+    [
      "Inline Edit",
      6
     ],
     [
      "Drawer",
+     6
+    ],
+    [
+     "Code Block",
+     6
+    ],
+    [
+     "Tooltip",
      6
     ],
     [
@@ -4192,11 +4192,11 @@
      23
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
@@ -4208,11 +4208,11 @@
      18
     ],
     [
-     ".Slider / In use demo",
+     "Accordion Item",
      15
     ],
     [
-     "Accordion Item",
+     ".Slider / In use demo",
      15
     ],
     [
@@ -4228,11 +4228,11 @@
      13
     ],
     [
-     "Toast",
+     "Side Nav Item",
      13
     ],
     [
-     "Side Nav Item",
+     "Toast",
      13
     ],
     [
@@ -4252,11 +4252,11 @@
      11
     ],
     [
-     "Side Navigation",
+     "Menu Item",
      10
     ],
     [
-     "Menu Item",
+     "Side Navigation",
      10
     ],
     [
@@ -4272,18 +4272,6 @@
      7
     ],
     [
-     "Section / Let's Connect",
-     6
-    ],
-    [
-     "Code Block",
-     6
-    ],
-    [
-     "Tooltip",
-     6
-    ],
-    [
      "Section / Header",
      6
     ],
@@ -4292,11 +4280,23 @@
      6
     ],
     [
+     "Section / Let's Connect",
+     6
+    ],
+    [
      "Inline Edit",
      6
     ],
     [
      "Drawer",
+     6
+    ],
+    [
+     "Code Block",
+     6
+    ],
+    [
+     "Tooltip",
      6
     ],
     [
@@ -4476,10 +4476,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -4565,6 +4561,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -5158,14 +5158,6 @@
      7
     ],
     [
-     "Button",
-     6
-    ],
-    [
-     "Checkbox",
-     6
-    ],
-    [
      "Accordion Item",
      6
     ],
@@ -5178,11 +5170,19 @@
      6
     ],
     [
-     "Slider",
-     5
+     "Checkbox",
+     6
+    ],
+    [
+     "Button",
+     6
     ],
     [
      "Jira Annotation",
+     5
+    ],
+    [
+     "Slider",
      5
     ],
     [
@@ -5200,10 +5200,6 @@
     [
      "Person Card",
      3
-    ],
-    [
-     "Toggle",
-     2
     ],
     [
      "Divider",
@@ -5226,6 +5222,10 @@
      2
     ],
     [
+     "Toggle",
+     2
+    ],
+    [
      "Radio",
      2
     ],
@@ -5236,10 +5236,6 @@
     [
      "Search Bar",
      2
-    ],
-    [
-     "Side Nav Item",
-     1
     ],
     [
      "Alert",
@@ -5267,6 +5263,10 @@
     ],
     [
      ".Avatar / Portrait slot",
+     1
+    ],
+    [
+     "Side Nav Item",
      1
     ]
    ],
@@ -5336,7 +5336,7 @@
      5
     ],
     [
-     "Radio",
+     "Button",
      2
     ],
     [
@@ -5344,7 +5344,7 @@
      2
     ],
     [
-     "Button",
+     "Radio",
      2
     ]
    ],
@@ -5358,7 +5358,7 @@
      7
     ],
     [
-     "Radio button",
+     "Button",
      6
     ],
     [
@@ -5366,7 +5366,7 @@
      6
     ],
     [
-     "Button",
+     "Radio button",
      6
     ],
     [
@@ -5427,15 +5427,15 @@
      11
     ],
     [
+     "Search Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
     [
      "Toggle",
-     10
-    ],
-    [
-     "Search Bar",
      10
     ],
     [
@@ -5463,6 +5463,14 @@
      6
     ],
     [
+     "Team Card",
+     5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
      "Alert",
      5
     ],
@@ -5471,12 +5479,12 @@
      5
     ],
     [
-     "Team Card",
-     5
+     "Combobox",
+     4
     ],
     [
-     "Section / Full Width",
-     5
+     "Select",
+     4
     ],
     [
      "Footer",
@@ -5491,32 +5499,12 @@
      4
     ],
     [
-     "Combobox",
-     4
-    ],
-    [
-     "Select",
-     4
-    ],
-    [
-     "Toast",
-     3
-    ],
-    [
      "Content Card",
      3
     ],
     [
-     ".Avatar / Portrait slot",
-     2
-    ],
-    [
-     "Accordion Item",
-     2
-    ],
-    [
-     "Drawer",
-     2
+     "Toast",
+     3
     ],
     [
      "Filter Bar",
@@ -5531,12 +5519,16 @@
      2
     ],
     [
-     "Code Block",
-     1
+     ".Avatar / Portrait slot",
+     2
     ],
     [
-     "Cookie Banner",
-     1
+     "Accordion Item",
+     2
+    ],
+    [
+     "Drawer",
+     2
     ],
     [
      "Stat Card",
@@ -5552,6 +5544,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -5616,15 +5616,15 @@
      25
     ],
     [
+     "Overview Card",
+     6
+    ],
+    [
      "Section / Full Width",
      6
     ],
     [
      "Logo Strip",
-     6
-    ],
-    [
-     "Overview Card",
      6
     ],
     [
@@ -5640,6 +5640,14 @@
      3
     ],
     [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
      "Divider",
      2
     ],
@@ -5648,12 +5656,8 @@
      2
     ],
     [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
+     "Team Card",
+     1
     ],
     [
      "Code Block",
@@ -5677,10 +5681,6 @@
     ],
     [
      "Side Navigation",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -5948,6 +5948,10 @@
      6
     ],
     [
+     "Slider",
+     5
+    ],
+    [
      "Accordion Item",
      5
     ],
@@ -5957,10 +5961,6 @@
     ],
     [
      "Table Row",
-     5
-    ],
-    [
-     "Slider",
      5
     ],
     [
@@ -5974,6 +5974,22 @@
     [
      "Person Card",
      3
+    ],
+    [
+     "Toggle",
+     2
+    ],
+    [
+     "Radio",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Button",
+     2
     ],
     [
      "Divider",
@@ -5996,20 +6012,8 @@
      2
     ],
     [
-     "Radio",
-     2
-    ],
-    [
-     "Toggle",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Button",
-     2
+     "Team Card",
+     1
     ],
     [
      "Alert",
@@ -6033,10 +6037,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -6108,11 +6108,11 @@
      8
     ],
     [
-     "Button",
+     "Checkbox",
      6
     ],
     [
-     "Checkbox",
+     "Button",
      6
     ],
     [
@@ -6144,14 +6144,6 @@
      2
     ],
     [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Inline Edit",
-     1
-    ],
-    [
      ".Avatar / Portrait slot",
      1
     ],
@@ -6170,6 +6162,14 @@
     [
      "Table Row",
      1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Inline Edit",
+     1
     ]
    ],
    "pages": [
@@ -6182,11 +6182,11 @@
      13
     ],
     [
-     "Input",
+     "Checkbox",
      12
     ],
     [
-     "Checkbox",
+     "Input",
      12
     ],
     [
@@ -6316,10 +6316,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -6405,6 +6401,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -7043,6 +7043,10 @@
      7
     ],
     [
+     ".Slider / In use demo",
+     3
+    ],
+    [
      "Overview Card",
      3
     ],
@@ -7052,10 +7056,6 @@
     ],
     [
      "Section / Header",
-     3
-    ],
-    [
-     ".Slider / In use demo",
      3
     ],
     [
@@ -7231,10 +7231,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -7320,6 +7316,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -7485,12 +7485,16 @@
      6
     ],
     [
+     "Tooltip",
+     4
+    ],
+    [
      "Overview Card",
      4
     ],
     [
-     "Tooltip",
-     4
+     "Toast",
+     3
     ],
     [
      "Section / Columns",
@@ -7501,8 +7505,8 @@
      3
     ],
     [
-     "Toast",
-     3
+     "Tab",
+     2
     ],
     [
      "Footer",
@@ -7515,26 +7519,6 @@
     [
      "Section / Quote",
      2
-    ],
-    [
-     "Tab",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ],
-    [
-     "Logo Strip",
-     1
     ],
     [
      "Code Block",
@@ -7550,6 +7534,22 @@
     ],
     [
      "Cookie Banner",
+     1
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ],
+    [
+     "Logo Strip",
      1
     ]
    ],
@@ -7583,7 +7583,7 @@
      18
     ],
     [
-     "Section / Header",
+     "Tooltip",
      17
     ]
    ]
@@ -7899,6 +7899,14 @@
      6
     ],
     [
+     "Team Card",
+     5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
      "Alert",
      5
     ],
@@ -7907,12 +7915,8 @@
      5
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
-     "Section / Full Width",
-     5
+     "Footer",
+     4
     ],
     [
      "Menu Item",
@@ -7927,12 +7931,16 @@
      4
     ],
     [
-     "Footer",
-     4
-    ],
-    [
      "Content Card",
      3
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
     ],
     [
      ".Avatar / Portrait slot",
@@ -7944,14 +7952,6 @@
     ],
     [
      "Drawer",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
      2
     ],
     [
@@ -8466,7 +8466,7 @@
      3
     ],
     [
-     "Progress Bar",
+     "Navigation Bar",
      2
     ],
     [
@@ -8474,12 +8474,16 @@
      2
     ],
     [
-     "Navigation Bar",
+     "Cookie Banner",
      2
     ],
     [
-     "Cookie Banner",
+     "Progress Bar",
      2
+    ],
+    [
+     "Section / Let's Connect",
+     1
     ],
     [
      "Inline Edit",
@@ -8487,10 +8491,6 @@
     ],
     [
      "Content Card",
-     1
-    ],
-    [
-     "Section / Let's Connect",
      1
     ]
    ],
@@ -8672,7 +8672,7 @@
      6
     ],
     [
-     "Tone of Voice",
+     "Annotation",
      4
     ]
    ]
@@ -9721,11 +9721,11 @@
    ],
    "pages": [
     [
-     "Colour",
+     "Figma to Code",
      13
     ],
     [
-     "Figma to Code",
+     "Colour",
      13
     ],
     [
@@ -14936,11 +14936,11 @@
    ],
    "pages": [
     [
-     "Annotation",
+     "Overview",
      15
     ],
     [
-     "Overview",
+     "Annotation",
      15
     ]
    ]
@@ -15601,15 +15601,15 @@
      11
     ],
     [
+     "Search Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
     [
      "Toggle",
-     10
-    ],
-    [
-     "Search Bar",
      10
     ],
     [
@@ -15637,6 +15637,14 @@
      6
     ],
     [
+     "Team Card",
+     5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
      "Alert",
      5
     ],
@@ -15645,12 +15653,12 @@
      5
     ],
     [
-     "Team Card",
-     5
+     "Combobox",
+     4
     ],
     [
-     "Section / Full Width",
-     5
+     "Select",
+     4
     ],
     [
      "Footer",
@@ -15665,32 +15673,12 @@
      4
     ],
     [
-     "Combobox",
-     4
-    ],
-    [
-     "Select",
-     4
-    ],
-    [
-     "Toast",
-     3
-    ],
-    [
      "Content Card",
      3
     ],
     [
-     ".Avatar / Portrait slot",
-     2
-    ],
-    [
-     "Accordion Item",
-     2
-    ],
-    [
-     "Drawer",
-     2
+     "Toast",
+     3
     ],
     [
      "Filter Bar",
@@ -15705,12 +15693,16 @@
      2
     ],
     [
-     "Code Block",
-     1
+     ".Avatar / Portrait slot",
+     2
     ],
     [
-     "Cookie Banner",
-     1
+     "Accordion Item",
+     2
+    ],
+    [
+     "Drawer",
+     2
     ],
     [
      "Stat Card",
@@ -15726,6 +15718,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
