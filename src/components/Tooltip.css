@@ -11,3 +11,7 @@
   display: block; width: 14px; height: 14px; transform: rotate(45deg);
   background: var(--inverse-surface);
 }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-tooltip__bubble > span { display: block; text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

@@ -12,3 +12,7 @@
 .ds-side-nav-item--active, .ds-side-nav-item--active:hover { background: var(--surface-container); color: var(--on-surface); font-weight: 700; }
 .ds-side-nav-item--active:focus-visible { outline-color: var(--on-surface); }
 .ds-side-nav-item__label { overflow-wrap: anywhere; min-width: 0; }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-side-nav-item--active .ds-side-nav-item__label { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

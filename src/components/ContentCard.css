@@ -25,3 +25,7 @@
 .ds-content-card__link:focus-visible { outline: none; }
 .ds-content-card__arrow { flex: none; }
 .ds-content-card__media { height: var(--content-card-media-height); aspect-ratio: auto; }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-content-card__link-label { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

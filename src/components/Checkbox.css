@@ -35,3 +35,7 @@
 .ds-checkbox__label small { display: block; margin-top: 6px; color: var(--on-surface-variant); }
 .ds-checkbox__label .ds-checkbox__error { color: var(--on-surface-error); }
 .ds-checkbox[data-layout="wrap"] { width: min(264px, 100%); }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-checkbox__label small { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}

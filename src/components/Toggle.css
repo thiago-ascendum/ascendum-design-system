@@ -23,3 +23,7 @@
 .ds-toggle__label { overflow-wrap: anywhere; min-width: 0; }
 .ds-toggle__label small { display: block; margin-top: 6px; color: var(--on-surface-variant); }
 .ds-toggle__label .ds-toggle__error { color: var(--on-surface-error); }
+
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
+  .ds-toggle__label small { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }
+}
