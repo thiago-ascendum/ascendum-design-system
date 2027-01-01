@@ -140,6 +140,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--heading-stop-2` | heading-stop-2 | #A044D1 | #CA86FF | Section titles, bold 20 px or larger |
 | `--heading-stop-3` | heading-stop-3 | #147C9F | #89CFF0 | Section titles, bold 20 px or larger |
 | `--heading-stop-4` | heading-stop-4 | #827670 | #BBB5B1 | Section titles, bold 20 px or larger |
+| `--illustration-light-artwork` | illustration/light-artwork | False | True | Use light artwork on dark surfaces and dark artwork on light surfaces |
 | `--info` | info | #2369AA |  | Solid information fill: the same strong colour in Light and Dark, with on-info (white) on  |
 | `--info-container` | info-container | #F3F8FD | #212F3C | Background of an information message. |
 | `--inverse-heading-stop-1` | inverse-heading-stop-1 | #DE4B54 |  | Section titles, bold 20 px or larger |

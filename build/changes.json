@@ -676,7 +676,7 @@
   ]
  },
  "summary": {
-  "added": 127,
+  "added": 128,
   "components": [
    47,
    54
@@ -691,14 +691,14 @@
   "valueChanges": 51,
   "variables": [
    254,
-   349
+   350
   ],
   "variants": [
    243,
    326
   ]
  },
- "to": "2027-01-01T18:50:05.807Z",
+ "to": "2027-01-01T19:04:13.162Z",
  "variables": {
   "added": [
    [
@@ -1220,6 +1220,11 @@
     "Semantic",
     "heading-stop-4",
     "Dark: gradient-stop/team-4; Light: gradient-stop/heading-stop-4"
+   ],
+   [
+    "Semantic",
+    "illustration/light-artwork",
+    "Dark: True; Light: False"
    ],
    [
     "Semantic",
