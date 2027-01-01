@@ -5,8 +5,6 @@ name: Figma to review
 # REST API, regenerates everything, opens the pull request with the token diff and starts the checks on it.
 # Red checks: nothing is published. See automation/README.md.
 on:
-  schedule:
-    - cron: '23 * * * *'
   repository_dispatch:
     types: [figma_library_publish]
   workflow_dispatch:
@@ -24,7 +22,6 @@ permissions:
 jobs:
   publish-to-pr:
     name: Review design changes
-    if: github.event_name != 'schedule' || vars.FIGMA_NAMED_SYNC == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,7 +33,6 @@ jobs:
         id: read
         env:
           FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
-          FIGMA_AUTHOR_IDS: ${{ vars.FIGMA_AUTHOR_IDS }}
           FIGMA_FILE_KEY: ${{ vars.FIGMA_FILE_KEY }}
           # Text typed in Figma: passed as data, never pasted into the script.
           DESCRIPTION: ${{ github.event.client_payload.description }}
@@ -48,8 +44,9 @@ jobs:
           TITLE="$(printf '%s' "Library publish: ${DESCRIPTION:-no description}" | tr '\r\n"' '   ')"
           # The snapshot on main, copied before it is overwritten. The reader uses it to avoid false style changes.
           cp build/ds-snapshot.json "$RUNNER_TEMP/previous-snapshot.json"
-          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
-            node automation/named-version.mjs
+          if [ "$GITHUB_EVENT_NAME" = repository_dispatch ]; then
+            node --test automation/library.test.mjs automation/receiver/worker.test.mjs
+            node automation/library.mjs
             exit 0
           fi
           code=0

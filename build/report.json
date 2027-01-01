@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T19:42:46.538Z",
-  "nodes": 33987,
+  "generatedAt": "2027-01-01T20:07:36.209Z",
+  "nodes": 35196,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439572439164616318",
-   "title": "Storybook · Team library candidate",
-   "savedAt": "2027-01-01T19:42:46.537Z",
+   "id": "2439579155444211178",
+   "title": "Library publish checks · linked samples",
+   "savedAt": "2027-01-01T20:07:36.209Z",
    "status": "saved"
   },
   "aliasCount": 204,
@@ -29,10 +29,10 @@
    "variants": 290,
    "icons": 19,
    "textStyles": 21,
-   "textLayers": 13053,
-   "paints": 23889,
+   "textLayers": 13829,
+   "paints": 25343,
    "fonts": {
-    "Barlow": 12643,
+    "Barlow": 13419,
     "(mixed)": 2,
     "Inter": 408
    }
@@ -203,7 +203,7 @@
    "level": "warn",
    "title": "Every colour is bound to a token or a style",
    "count": 0,
-   "summary": "0 of 23889 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
+   "summary": "0 of 25343 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
    "evidence": [
     "split: ",
     "where: ",
@@ -271,7 +271,7 @@
    "level": "warn",
    "title": "Every text layer uses a text style",
    "count": 0,
-   "summary": "0 of 13053 text layers have no text style, in 0 different sizes.",
+   "summary": "0 of 13829 text layers have no text style, in 0 different sizes.",
    "evidence": [
     "where: ",
     "sizes (px): "
@@ -384,11 +384,11 @@
    "id": "uppercase-labels",
    "level": "decision",
    "title": "Uppercase labels: rule or exception?",
-   "count": 0,
-   "summary": "0 text layers are typed in capitals. The file documents this as intentional for UI/Tag and UI/Eyebrow; the audit calls it against the typography rule. Both cannot be right.",
+   "count": 1,
+   "summary": "1 text layers are typed in capitals. The file documents this as intentional for UI/Tag and UI/Eyebrow; the audit calls it against the typography rule. Both cannot be right.",
    "evidence": [
-    "where: ",
-    "styles: "
+    "where: Figma to Code (1)",
+    "styles: .Review/Release checks/SemiBold 16 (1)"
    ],
    "gary": [
     26,
@@ -1047,14 +1047,14 @@
     "Desktop": 0,
     "Mobile": 0
    },
-   "direct": 1075,
+   "direct": 1077,
    "aliases": [],
-   "layers": 1075,
+   "layers": 1077,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1075
+     1077
     ]
    ],
    "pages": [
@@ -1068,7 +1068,7 @@
     ],
     [
      "Figma to Code",
-     71
+     73
     ],
     [
      "Spacing, Grid & Layout",
@@ -1101,14 +1101,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 1707,
+   "direct": 1709,
    "aliases": [],
-   "layers": 1707,
+   "layers": 1709,
    "productLayers": 101,
    "components": [
     [
      "(documentation, not a component)",
-     1606
+     1608
     ],
     [
      "Button",
@@ -1231,14 +1231,14 @@
     "Desktop": 16,
     "Mobile": 12
    },
-   "direct": 1466,
+   "direct": 1468,
    "aliases": [],
-   "layers": 1466,
+   "layers": 1468,
    "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
-     1426
+     1428
     ],
     [
      "Section / Columns",
@@ -1333,14 +1333,14 @@
     "Desktop": 32,
     "Mobile": 24
    },
-   "direct": 981,
+   "direct": 983,
    "aliases": [],
-   "layers": 981,
+   "layers": 983,
    "productLayers": 24,
    "components": [
     [
      "(documentation, not a component)",
-     957
+     959
     ],
     [
      "Section / Full Width",
@@ -1431,14 +1431,14 @@
     "Desktop": 48,
     "Mobile": 32
    },
-   "direct": 343,
+   "direct": 345,
    "aliases": [],
-   "layers": 343,
+   "layers": 345,
    "productLayers": 18,
    "components": [
     [
      "(documentation, not a component)",
-     325
+     327
     ],
     [
      "Section / Full Width",
@@ -1513,14 +1513,14 @@
     "Desktop": 96,
     "Mobile": 48
    },
-   "direct": 284,
+   "direct": 286,
    "aliases": [],
-   "layers": 284,
+   "layers": 286,
    "productLayers": 21,
    "components": [
     [
      "(documentation, not a component)",
-     263
+     265
     ],
     [
      "Section / Full Width",
@@ -1599,17 +1599,21 @@
     "Desktop": 288,
     "Mobile": 96
    },
-   "direct": 2,
+   "direct": 4,
    "aliases": [],
-   "layers": 2,
+   "layers": 4,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     2
+    ],
     [
      "Spacing, Grid & Layout",
      2
@@ -1625,14 +1629,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 93,
+   "direct": 95,
    "aliases": [],
-   "layers": 93,
+   "layers": 95,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     86
+     88
     ],
     [
      "Section / Full Width",
@@ -1687,7 +1691,7 @@
     "Desktop": 1174,
     "Mobile": 264
    },
-   "direct": 11,
+   "direct": 13,
    "aliases": [
     "size/col-1",
     "size/col-2",
@@ -1696,12 +1700,12 @@
     "size/col-5",
     "size/col-6"
    ],
-   "layers": 233,
+   "layers": 247,
    "productLayers": 18,
    "components": [
     [
      "(documentation, not a component)",
-     215
+     229
     ],
     [
      "Section / Columns",
@@ -1742,12 +1746,12 @@
      24
     ],
     [
-     "Page rhythm",
-     10
+     "Figma to Code",
+     14
     ],
     [
-     "🗂️ 10 · Templates & Presentation Layouts",
-     9
+     "Page rhythm",
+     10
     ]
    ]
   },
@@ -1760,14 +1764,14 @@
     "Desktop": 1366,
     "Mobile": 360
    },
-   "direct": 24,
+   "direct": 26,
    "aliases": [],
-   "layers": 24,
+   "layers": 26,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     22
+     24
     ],
     [
      "Navigation Bar",
@@ -1792,6 +1796,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Spacing, Grid & Layout",
      2
     ]
@@ -1806,17 +1814,21 @@
     "Desktop": 64,
     "Mobile": 48
    },
-   "direct": 1,
+   "direct": 3,
    "aliases": [],
-   "layers": 1,
+   "layers": 3,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     3
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     2
+    ],
     [
      "Iconography",
      1
@@ -1832,14 +1844,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 26,
+   "direct": 28,
    "aliases": [],
-   "layers": 26,
+   "layers": 28,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     22
+     24
     ],
     [
      "Breadcrumb Item",
@@ -1850,6 +1862,10 @@
     [
      "Breadcrumb Item",
      24
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Iconography",
@@ -1870,17 +1886,21 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 1,
+   "direct": 3,
    "aliases": [],
-   "layers": 1,
+   "layers": 3,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     3
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     2
+    ],
     [
      "Iconography",
      1
@@ -1896,17 +1916,21 @@
     "Desktop": 982,
     "Mobile": "size/container"
    },
-   "direct": 1,
+   "direct": 3,
    "aliases": [],
-   "layers": 1,
+   "layers": 3,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     3
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     2
+    ],
     [
      "Spacing, Grid & Layout",
      1
@@ -1922,14 +1946,14 @@
     "Desktop": 571,
     "Mobile": "size/container"
    },
-   "direct": 95,
+   "direct": 97,
    "aliases": [],
-   "layers": 95,
+   "layers": 97,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     85
+     87
     ],
     [
      "Section / Full Width",
@@ -1970,7 +1994,7 @@
      4
     ],
     [
-     "Spacing, Grid & Layout",
+     "Figma to Code",
      2
     ]
    ]
@@ -1984,14 +2008,14 @@
     "Desktop": 370,
     "Mobile": "size/container"
    },
-   "direct": 91,
+   "direct": 93,
    "aliases": [],
-   "layers": 91,
+   "layers": 93,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     88
+     90
     ],
     [
      "Section / Columns",
@@ -2018,6 +2042,10 @@
     [
      "Page rhythm",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -2030,14 +2058,14 @@
     "Desktop": 269.5,
     "Mobile": "size/container"
    },
-   "direct": 24,
+   "direct": 26,
    "aliases": [],
-   "layers": 24,
+   "layers": 26,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     20
+     22
     ],
     [
      "Section / Columns",
@@ -2052,6 +2080,10 @@
     [
      "Spacing, Grid & Layout",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -2064,20 +2096,24 @@
     "Desktop": 209.2,
     "Mobile": "size/container"
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     5
+     7
     ]
    ],
    "pages": [
     [
      "Spacing, Grid & Layout",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -2090,20 +2126,24 @@
     "Desktop": 169,
     "Mobile": "size/container"
    },
-   "direct": 6,
+   "direct": 8,
    "aliases": [],
-   "layers": 6,
+   "layers": 8,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     6
+     8
     ]
    ],
    "pages": [
     [
      "Spacing, Grid & Layout",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -2116,14 +2156,14 @@
     "Desktop": 0,
     "Mobile": 0
    },
-   "direct": 361,
+   "direct": 363,
    "aliases": [],
-   "layers": 361,
+   "layers": 363,
    "productLayers": 60,
    "components": [
     [
      "(documentation, not a component)",
-     301
+     303
     ],
     [
      "Button",
@@ -2214,14 +2254,14 @@
     "Desktop": 4,
     "Mobile": 4
    },
-   "direct": 946,
+   "direct": 948,
    "aliases": [],
-   "layers": 946,
+   "layers": 948,
    "productLayers": 132,
    "components": [
     [
      "(documentation, not a component)",
-     814
+     816
     ],
     [
      "Input",
@@ -2344,14 +2384,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 654,
+   "direct": 656,
    "aliases": [],
-   "layers": 654,
+   "layers": 656,
    "productLayers": 55,
    "components": [
     [
      "(documentation, not a component)",
-     599
+     601
     ],
     [
      "Content Card",
@@ -2566,14 +2606,14 @@
     "Desktop": 999,
     "Mobile": 999
    },
-   "direct": 1170,
+   "direct": 1172,
    "aliases": [],
-   "layers": 1170,
+   "layers": 1172,
    "productLayers": 104,
    "components": [
     [
      "(documentation, not a component)",
-     1066
+     1068
     ],
     [
      "Progress Bar",
@@ -2684,14 +2724,14 @@
     "Desktop": 1,
     "Mobile": 1
    },
-   "direct": 1017,
+   "direct": 1019,
    "aliases": [],
-   "layers": 1017,
+   "layers": 1019,
    "productLayers": 48,
    "components": [
     [
      "(documentation, not a component)",
-     969
+     971
     ],
     [
      "Table",
@@ -2802,14 +2842,14 @@
     "Desktop": 2,
     "Mobile": 2
    },
-   "direct": 340,
+   "direct": 342,
    "aliases": [],
-   "layers": 340,
+   "layers": 342,
    "productLayers": 54,
    "components": [
     [
      "(documentation, not a component)",
-     286
+     288
     ],
     [
      "Button",
@@ -2904,14 +2944,14 @@
     "Desktop": "type-size/56",
     "Mobile": "type-size/42"
    },
-   "direct": 86,
+   "direct": 88,
    "aliases": [],
-   "layers": 86,
+   "layers": 88,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     83
+     85
     ],
     [
      "Section / Header",
@@ -2948,11 +2988,11 @@
      5
     ],
     [
-     "📖 01 · Getting Started",
-     1
+     "Figma to Code",
+     3
     ],
     [
-     "📝 02 · Changelog",
+     "📖 01 · Getting Started",
      1
     ]
    ]
@@ -2966,14 +3006,14 @@
     "Desktop": "type-size/40",
     "Mobile": "type-size/32"
    },
-   "direct": 180,
+   "direct": 182,
    "aliases": [],
-   "layers": 180,
+   "layers": 182,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     170
+     172
     ],
     [
      "Section / Full Width",
@@ -3036,14 +3076,14 @@
     "Desktop": "type-size/20",
     "Mobile": "type-size/20"
    },
-   "direct": 628,
+   "direct": 630,
    "aliases": [],
-   "layers": 628,
+   "layers": 630,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     603
+     605
     ],
     [
      "Section / Columns",
@@ -3118,14 +3158,14 @@
     "Desktop": "type-size/18",
     "Mobile": "type-size/18"
    },
-   "direct": 287,
+   "direct": 289,
    "aliases": [],
-   "layers": 287,
+   "layers": 289,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     262
+     264
     ],
     [
      "Search Bar",
@@ -3200,14 +3240,14 @@
     "Desktop": "type-size/17",
     "Mobile": "type-size/16"
    },
-   "direct": 849,
+   "direct": 851,
    "aliases": [],
-   "layers": 849,
+   "layers": 851,
    "productLayers": 136,
    "components": [
     [
      "(documentation, not a component)",
-     713
+     715
     ],
     [
      "Button",
@@ -3330,14 +3370,14 @@
     "Desktop": "type-size/16",
     "Mobile": "type-size/16"
    },
-   "direct": 2097,
+   "direct": 2099,
    "aliases": [],
-   "layers": 2097,
+   "layers": 2099,
    "productLayers": 187,
    "components": [
     [
      "(documentation, not a component)",
-     1910
+     1912
     ],
     [
      "Input",
@@ -3476,14 +3516,14 @@
     "Desktop": "type-size/14",
     "Mobile": "type-size/14"
    },
-   "direct": 2389,
+   "direct": 2391,
    "aliases": [],
-   "layers": 2389,
+   "layers": 2391,
    "productLayers": 171,
    "components": [
     [
      "(documentation, not a component)",
-     2218
+     2220
     ],
     [
      "Checkbox",
@@ -3598,14 +3638,14 @@
     "Desktop": "type-size/14",
     "Mobile": "type-size/14"
    },
-   "direct": 503,
+   "direct": 505,
    "aliases": [],
-   "layers": 503,
+   "layers": 505,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     496
+     498
     ],
     [
      "File Uploader",
@@ -3660,14 +3700,14 @@
     "Desktop": "type-size/15",
     "Mobile": "type-size/15"
    },
-   "direct": 1460,
+   "direct": 1462,
    "aliases": [],
-   "layers": 1460,
+   "layers": 1462,
    "productLayers": 62,
    "components": [
     [
      "(documentation, not a component)",
-     1398
+     1400
     ],
     [
      "Overview Card",
@@ -3745,7 +3785,7 @@
     ],
     [
      "Figma to Code",
-     59
+     61
     ],
     [
      "Group Cards",
@@ -3766,14 +3806,14 @@
     "Desktop": "type-size/13",
     "Mobile": "type-size/13"
    },
-   "direct": 3104,
+   "direct": 3106,
    "aliases": [],
-   "layers": 3104,
+   "layers": 3106,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     3039
+     3041
     ],
     [
      "Input",
@@ -3839,7 +3879,7 @@
    "values": {
     "Value": "#212121"
    },
-   "direct": 4,
+   "direct": 1007,
    "aliases": [
     "ctx/focus",
     "ctx/inverse-on-surface",
@@ -3865,12 +3905,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10671,
+   "layers": 11720,
    "productLayers": 931,
    "components": [
     [
      "(documentation, not a component)",
-     9740
+     10789
     ],
     [
      "Button",
@@ -4071,6 +4111,10 @@
    ],
    "pages": [
     [
+     "Figma to Code",
+     1151
+    ],
+    [
      "🗂️ 10 · Templates & Presentation Layouts",
      964
     ],
@@ -4097,10 +4141,6 @@
     [
      "Form Field",
      289
-    ],
-    [
-     "Input",
-     248
     ]
    ]
   },
@@ -4112,7 +4152,7 @@
    "values": {
     "Value": "#F5F5F5"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/focus",
     "ctx/inverse-on-surface",
@@ -4137,12 +4177,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10399,
+   "layers": 10444,
    "productLayers": 899,
    "components": [
     [
      "(documentation, not a component)",
-     9500
+     9545
     ],
     [
      "Button",
@@ -4380,7 +4420,7 @@
    "values": {
     "Value": "#FFFFFF"
    },
-   "direct": 1,
+   "direct": 8,
    "aliases": [
     "ctx/surface-container",
     "on-error",
@@ -4389,12 +4429,12 @@
     "on-warning",
     "surface-container"
    ],
-   "layers": 1434,
+   "layers": 1453,
    "productLayers": 155,
    "components": [
     [
      "(documentation, not a component)",
-     1279
+     1298
     ],
     [
      "Input",
@@ -4620,17 +4660,21 @@
    "values": {
     "Value": "#777777"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -4645,17 +4689,21 @@
    "values": {
     "Value": "#BBB5B1"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -4670,17 +4718,21 @@
    "values": {
     "Value": "#89CFF0"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -4695,17 +4747,21 @@
    "values": {
     "Value": "#CA86FF"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -4720,17 +4776,21 @@
    "values": {
     "Value": "#DE4B54"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -4745,18 +4805,18 @@
    "values": {
     "Value": "#DE4B54"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-1",
     "heading-stop-1",
     "inverse-heading-stop-1"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -4775,6 +4835,10 @@
     [
      "Section / Header",
      15
+    ],
+    [
+     "Figma to Code",
+     7
     ],
     [
      "Section / Let's Connect",
@@ -4794,18 +4858,18 @@
    "values": {
     "Value": "#CA86FF"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-2",
     "heading-stop-2",
     "inverse-heading-stop-2"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -4824,6 +4888,10 @@
     [
      "Section / Header",
      15
+    ],
+    [
+     "Figma to Code",
+     7
     ],
     [
      "Section / Let's Connect",
@@ -4843,18 +4911,18 @@
    "values": {
     "Value": "#89CFF0"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-3",
     "heading-stop-3",
     "inverse-heading-stop-3"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -4873,6 +4941,10 @@
     [
      "Section / Header",
      15
+    ],
+    [
+     "Figma to Code",
+     7
     ],
     [
      "Section / Let's Connect",
@@ -4892,18 +4964,18 @@
    "values": {
     "Value": "#BBB5B1"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-4",
     "heading-stop-4",
     "inverse-heading-stop-4"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -4924,6 +4996,10 @@
      15
     ],
     [
+     "Figma to Code",
+     7
+    ],
+    [
      "Section / Let's Connect",
      5
     ],
@@ -4941,12 +5017,22 @@
    "values": {
     "Value": "#8B8B8B"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [],
-   "layers": 0,
+   "layers": 1,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     1
+    ]
+   ]
   },
   "gradient-stop/careers-end · Primitives": {
    "name": "gradient-stop/careers-end",
@@ -4956,12 +5042,22 @@
    "values": {
     "Value": "#4BA8CC"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [],
-   "layers": 0,
+   "layers": 1,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     1
+    ]
+   ]
   },
   "gradient-stop/process-solutions-end · Primitives": {
    "name": "gradient-stop/process-solutions-end",
@@ -4971,12 +5067,22 @@
    "values": {
     "Value": "#A050E0"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [],
-   "layers": 0,
+   "layers": 1,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     1
+    ]
+   ]
   },
   "neutral/50 · Primitives": {
    "name": "neutral/50",
@@ -4986,16 +5092,16 @@
    "values": {
     "Value": "#FAFAFA"
    },
-   "direct": 1,
+   "direct": 183,
    "aliases": [
     "surface-container-low"
    ],
-   "layers": 1117,
+   "layers": 1301,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     1078
+     1262
     ],
     [
      "Content Card",
@@ -5040,6 +5146,10 @@
    ],
    "pages": [
     [
+     "Figma to Code",
+     213
+    ],
+    [
      "🗂️ 10 · Templates & Presentation Layouts",
      142
     ],
@@ -5060,10 +5170,6 @@
      33
     ],
     [
-     "Figma to Code",
-     29
-    ],
-    [
      "📝 02 · Changelog",
      28
     ],
@@ -5081,16 +5187,16 @@
    "values": {
     "Value": "#F5F5F5"
    },
-   "direct": 1,
+   "direct": 3,
    "aliases": [
     "surface-container-high"
    ],
-   "layers": 15,
+   "layers": 19,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     14
     ],
     [
      "Input",
@@ -5105,6 +5211,10 @@
     [
      "Colour",
      7
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Input",
@@ -5128,7 +5238,7 @@
    "values": {
     "Value": "#ECECEC"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/outline-variant",
     "ctx/primary-hover",
@@ -5139,12 +5249,12 @@
     "surface-container-highest",
     "surface-hover"
    ],
-   "layers": 1651,
+   "layers": 1668,
    "productLayers": 139,
    "components": [
     [
      "(documentation, not a component)",
-     1512
+     1529
     ],
     [
      "Overview Card",
@@ -5159,11 +5269,11 @@
      8
     ],
     [
-     "Progress Bar",
+     "Table",
      8
     ],
     [
-     "Table",
+     "Progress Bar",
      8
     ],
     [
@@ -5172,6 +5282,10 @@
     ],
     [
      "Checkbox",
+     6
+    ],
+    [
+     "Team Card",
      6
     ],
     [
@@ -5184,10 +5298,6 @@
     ],
     [
      "Table Row",
-     6
-    ],
-    [
-     "Team Card",
      6
     ],
     [
@@ -5207,35 +5317,23 @@
      4
     ],
     [
+     "Key Stakeholders Card",
+     3
+    ],
+    [
      ".Slider / In use demo",
      3
     ],
     [
-     "Key Stakeholders Card",
-     3
+     "Radio",
+     2
     ],
     [
      "Toggle",
      2
     ],
     [
-     "Divider",
-     2
-    ],
-    [
      "Combobox",
-     2
-    ],
-    [
-     "Drawer",
-     2
-    ],
-    [
-     "Content Card",
-     2
-    ],
-    [
-     "Radio",
      2
     ],
     [
@@ -5247,7 +5345,19 @@
      2
     ],
     [
-     "Slider",
+     "Divider",
+     2
+    ],
+    [
+     "Drawer",
+     2
+    ],
+    [
+     "Content Card",
+     2
+    ],
+    [
+     ".Avatar / Portrait slot",
      1
     ],
     [
@@ -5271,11 +5381,11 @@
      1
     ],
     [
-     "Side Nav Item",
+     "Slider",
      1
     ],
     [
-     ".Avatar / Portrait slot",
+     "Side Nav Item",
      1
     ]
    ],
@@ -5322,27 +5432,23 @@
    "values": {
     "Value": "#D6D6D6"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/primary-pressed",
     "inverse-primary-pressed",
     "primary-pressed",
     "surface-pressed"
    ],
-   "layers": 36,
+   "layers": 45,
    "productLayers": 13,
    "components": [
     [
      "(documentation, not a component)",
-     23
+     32
     ],
     [
      "Checkbox",
      6
-    ],
-    [
-     "Radio",
-     2
     ],
     [
      "Toggle",
@@ -5350,6 +5456,10 @@
     ],
     [
      "Button",
+     2
+    ],
+    [
+     "Radio",
      2
     ],
     [
@@ -5363,8 +5473,8 @@
      12
     ],
     [
-     "Radio button",
-     6
+     "Figma to Code",
+     9
     ],
     [
      "Toggle",
@@ -5375,11 +5485,15 @@
      6
     ],
     [
-     "Colour",
-     3
+     "Radio button",
+     6
     ],
     [
      "Slider",
+     3
+    ],
+    [
+     "Colour",
      3
     ]
    ]
@@ -5392,7 +5506,7 @@
    "values": {
     "Value": "#C0C0C0"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant",
@@ -5401,12 +5515,12 @@
     "on-surface-placeholder-hover",
     "on-surface-variant"
    ],
-   "layers": 5361,
+   "layers": 5374,
    "productLayers": 333,
    "components": [
     [
      "(documentation, not a component)",
-     5028
+     5041
     ],
     [
      "Input",
@@ -5421,11 +5535,11 @@
      30
     ],
     [
-     "Avatar",
+     "Form Field",
      24
     ],
     [
-     "Form Field",
+     "Avatar",
      24
     ],
     [
@@ -5445,15 +5559,15 @@
      11
     ],
     [
+     "Search Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
     [
      "Toggle",
-     10
-    ],
-    [
-     "Search Bar",
      10
     ],
     [
@@ -5481,15 +5595,15 @@
      5
     ],
     [
+     "Select",
+     5
+    ],
+    [
      "Alert",
      5
     ],
     [
      "Table",
-     5
-    ],
-    [
-     "Select",
      5
     ],
     [
@@ -5501,6 +5615,10 @@
      4
     ],
     [
+     "Combobox",
+     4
+    ],
+    [
      "Menu Item",
      4
     ],
@@ -5509,19 +5627,19 @@
      4
     ],
     [
-     "Combobox",
-     4
+     "Toast",
+     3
     ],
     [
      "Content Card",
      3
     ],
     [
-     "Toast",
-     3
+     "Section / Quote",
+     2
     ],
     [
-     "Section / Quote",
+     "Filter Bar",
      2
     ],
     [
@@ -5537,8 +5655,12 @@
      2
     ],
     [
-     "Filter Bar",
-     2
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
+     1
     ],
     [
      "Stat Card",
@@ -5554,14 +5676,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
      1
     ]
    ],
@@ -5608,18 +5722,18 @@
    "values": {
     "Value": "#999999"
    },
-   "direct": 8,
+   "direct": 9,
    "aliases": [
     "ctx/outline-variant",
     "inverse-outline-variant",
     "outline-medium"
    ],
-   "layers": 402,
+   "layers": 409,
    "productLayers": 50,
    "components": [
     [
      "(documentation, not a component)",
-     352
+     359
     ],
     [
      "Section / Full Width",
@@ -5737,16 +5851,16 @@
    "values": {
     "Value": "#888888"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "outline-medium"
    ],
-   "layers": 320,
+   "layers": 323,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     281
+     284
     ],
     [
      "Section / Full Width",
@@ -5848,17 +5962,17 @@
    "values": {
     "Value": "#777777"
    },
-   "direct": 1,
+   "direct": 20,
    "aliases": [
     "ctx/outline-variant",
     "inverse-outline-variant"
    ],
-   "layers": 76,
+   "layers": 99,
    "productLayers": 11,
    "components": [
     [
      "(documentation, not a component)",
-     65
+     88
     ],
     [
      "Overview Card",
@@ -5883,16 +5997,16 @@
      30
     ],
     [
+     "Figma to Code",
+     27
+    ],
+    [
      "Group Cards",
      21
     ],
     [
      "Section / Quote",
      11
-    ],
-    [
-     "Figma to Code",
-     4
     ],
     [
      "🗂️ 10 · Templates & Presentation Layouts",
@@ -5920,7 +6034,7 @@
    "values": {
     "Value": "#555555"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/outline-variant",
     "ctx/primary-pressed",
@@ -5931,12 +6045,12 @@
     "surface-container-highest",
     "surface-pressed"
    ],
-   "layers": 1400,
+   "layers": 1417,
    "productLayers": 88,
    "components": [
     [
      "(documentation, not a component)",
-     1312
+     1329
     ],
     [
      "Progress Bar",
@@ -5975,20 +6089,16 @@
      5
     ],
     [
-     "Select",
+     ".Slider / In use demo",
      3
     ],
     [
-     ".Slider / In use demo",
+     "Select",
      3
     ],
     [
      "Person Card",
      3
-    ],
-    [
-     "Radio",
-     2
     ],
     [
      "Toggle",
@@ -6019,6 +6129,14 @@
      2
     ],
     [
+     "Radio",
+     2
+    ],
+    [
+     "Slider",
+     1
+    ],
+    [
      "Alert",
      1
     ],
@@ -6044,10 +6162,6 @@
     ],
     [
      "Team Card",
-     1
-    ],
-    [
-     "Slider",
      1
     ]
    ],
@@ -6094,7 +6208,7 @@
    "values": {
     "Value": "#444444"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/primary-hover",
     "inverse-primary-hover",
@@ -6103,12 +6217,12 @@
     "surface-container-high",
     "surface-hover"
    ],
-   "layers": 306,
+   "layers": 319,
    "productLayers": 72,
    "components": [
     [
      "(documentation, not a component)",
-     234
+     247
     ],
     [
      "Avatar",
@@ -6139,11 +6253,11 @@
      3
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
@@ -6161,14 +6275,6 @@
     [
      "Select",
      2
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Slider",
-     1
     ],
     [
      ".Avatar / Portrait slot",
@@ -6195,6 +6301,14 @@
      1
     ],
     [
+     "Slider",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
      "Inline Edit",
      1
     ]
@@ -6217,6 +6331,10 @@
      18
     ],
     [
+     "Figma to Code",
+     13
+    ],
+    [
      "Person Card",
      13
     ],
@@ -6226,10 +6344,6 @@
     ],
     [
      "Input",
-     12
-    ],
-    [
-     "🗂️ 10 · Templates & Presentation Layouts",
      12
     ]
    ]
@@ -6242,17 +6356,17 @@
    "values": {
     "Value": "#2A2A2A"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/surface-container",
     "surface-container"
    ],
-   "layers": 1402,
+   "layers": 1407,
    "productLayers": 155,
    "components": [
     [
      "(documentation, not a component)",
-     1247
+     1252
     ],
     [
      "Input",
@@ -6343,6 +6457,10 @@
      2
     ],
     [
+     "Overview Card",
+     1
+    ],
+    [
      "Avatar",
      1
     ],
@@ -6429,10 +6547,6 @@
     [
      "Filter Bar",
      1
-    ],
-    [
-     "Overview Card",
-     1
     ]
    ],
    "pages": [
@@ -6478,17 +6592,17 @@
    "values": {
     "Value": "#1C7A4A"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-surface-success",
     "success"
    ],
-   "layers": 248,
+   "layers": 253,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     236
+     241
     ],
     [
      "Badge",
@@ -6550,16 +6664,16 @@
    "values": {
     "Value": "#EEF7F1"
    },
-   "direct": 6,
+   "direct": 7,
    "aliases": [
     "success-container"
    ],
-   "layers": 75,
+   "layers": 78,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     72
+     75
     ],
     [
      "Badge",
@@ -6592,15 +6706,15 @@
      5
     ],
     [
+     "Figma to Code",
+     5
+    ],
+    [
      "Design Review — Proposals",
      5
     ],
     [
      "Design Review — Presentation",
-     5
-    ],
-    [
-     "Alert",
      5
     ]
    ]
@@ -6613,17 +6727,17 @@
    "values": {
     "Value": "#2369AA"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "info",
     "on-surface-info"
    ],
-   "layers": 287,
+   "layers": 292,
    "productLayers": 14,
    "components": [
     [
      "(documentation, not a component)",
-     273
+     278
     ],
     [
      "Jira Annotation",
@@ -6668,8 +6782,8 @@
      9
     ],
     [
-     "Tone of Voice",
-     3
+     "Figma to Code",
+     5
     ]
    ]
   },
@@ -6681,16 +6795,16 @@
    "values": {
     "Value": "#F3F8FD"
    },
-   "direct": 6,
+   "direct": 7,
    "aliases": [
     "info-container"
    ],
-   "layers": 130,
+   "layers": 133,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     125
+     128
     ],
     [
      "Badge",
@@ -6735,7 +6849,7 @@
      4
     ],
     [
-     "Tone of Voice",
+     "Figma to Code",
      3
     ]
    ]
@@ -6748,17 +6862,17 @@
    "values": {
     "Value": "#8A5A00"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-surface-warning",
     "warning"
    ],
-   "layers": 190,
+   "layers": 195,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     182
+     187
     ],
     [
      "Badge",
@@ -6816,16 +6930,16 @@
    "values": {
     "Value": "#FFF2D8"
    },
-   "direct": 6,
+   "direct": 7,
    "aliases": [
     "warning-container"
    ],
-   "layers": 93,
+   "layers": 96,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     90
+     93
     ],
     [
      "Badge",
@@ -6866,7 +6980,7 @@
      6
     ],
     [
-     "Alert",
+     "Figma to Code",
      3
     ]
    ]
@@ -6879,17 +6993,17 @@
    "values": {
     "Value": "#B02A32"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "error",
     "on-surface-error"
    ],
-   "layers": 622,
+   "layers": 627,
    "productLayers": 83,
    "components": [
     [
      "(documentation, not a component)",
-     539
+     544
     ],
     [
      "Checkbox",
@@ -6966,12 +7080,12 @@
      38
     ],
     [
-     "File Uploader",
-     27
+     "Figma to Code",
+     29
     ],
     [
-     "Figma to Code",
-     24
+     "File Uploader",
+     27
     ],
     [
      "Form Field",
@@ -6987,16 +7101,16 @@
    "values": {
     "Value": "#FDF1F2"
    },
-   "direct": 6,
+   "direct": 7,
    "aliases": [
     "error-container"
    ],
-   "layers": 71,
+   "layers": 74,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     68
+     71
     ],
     [
      "Badge",
@@ -7014,7 +7128,7 @@
     ],
     [
      "Figma to Code",
-     13
+     16
     ],
     [
      "Tone of Voice",
@@ -7051,27 +7165,23 @@
     "Light": "brand/milkyway",
     "Dark": "brand/midnight"
    },
-   "direct": 455,
+   "direct": 457,
    "aliases": [
     "ctx/inverse-surface",
     "ctx/logo",
     "ctx/logo-glyph",
     "ctx/surface"
    ],
-   "layers": 761,
+   "layers": 771,
    "productLayers": 29,
    "components": [
     [
      "(documentation, not a component)",
-     732
+     742
     ],
     [
      "Section / Full Width",
      7
-    ],
-    [
-     ".Slider / In use demo",
-     3
     ],
     [
      "Overview Card",
@@ -7083,6 +7193,10 @@
     ],
     [
      "Section / Header",
+     3
+    ],
+    [
+     ".Slider / In use demo",
      3
     ],
     [
@@ -7158,16 +7272,16 @@
     "Light": "brand/white",
     "Dark": "neutral/900"
    },
-   "direct": 1396,
+   "direct": 1398,
    "aliases": [
     "ctx/surface-container"
    ],
-   "layers": 1401,
+   "layers": 1405,
    "productLayers": 155,
    "components": [
     [
      "(documentation, not a component)",
-     1246
+     1250
     ],
     [
      "Input",
@@ -7394,14 +7508,14 @@
     "Light": "neutral/50",
     "Dark": "neutral/925"
    },
-   "direct": 1116,
+   "direct": 1118,
    "aliases": [],
-   "layers": 1116,
+   "layers": 1118,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     1077
+     1079
     ],
     [
      "Content Card",
@@ -7467,7 +7581,7 @@
     ],
     [
      "Figma to Code",
-     29
+     31
     ],
     [
      "📝 02 · Changelog",
@@ -7488,7 +7602,7 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 170,
+   "direct": 172,
    "aliases": [
     "ctx/inverse-surface",
     "ctx/logo",
@@ -7496,12 +7610,12 @@
     "ctx/surface",
     "ctx/surface-container"
    ],
-   "layers": 481,
+   "layers": 493,
    "productLayers": 46,
    "components": [
     [
      "(documentation, not a component)",
-     435
+     447
     ],
     [
      "Section / Full Width",
@@ -7520,6 +7634,10 @@
      4
     ],
     [
+     "Toast",
+     3
+    ],
+    [
      "Section / Columns",
      3
     ],
@@ -7528,11 +7646,11 @@
      3
     ],
     [
-     "Toast",
-     3
+     "Footer",
+     2
     ],
     [
-     "Footer",
+     "Tab",
      2
     ],
     [
@@ -7542,26 +7660,6 @@
     [
      "Section / Quote",
      2
-    ],
-    [
-     "Tab",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ],
-    [
-     "Logo Strip",
-     1
     ],
     [
      "Code Block",
@@ -7577,6 +7675,22 @@
     ],
     [
      "Cookie Banner",
+     1
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ],
+    [
+     "Logo Strip",
      1
     ]
    ],
@@ -7606,12 +7720,12 @@
      20
     ],
     [
-     "Colour",
+     "Figma to Code",
      18
     ],
     [
-     "Section / Header",
-     17
+     "Colour",
+     18
     ]
    ]
   },
@@ -7624,17 +7738,17 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 6363,
+   "direct": 6365,
    "aliases": [
     "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
-   "layers": 7602,
+   "layers": 7608,
    "productLayers": 505,
    "components": [
     [
      "(documentation, not a component)",
-     7097
+     7103
     ],
     [
      "Button",
@@ -7701,10 +7815,6 @@
      11
     ],
     [
-     "Navigation Bar",
-     10
-    ],
-    [
      "Radio",
      10
     ],
@@ -7714,6 +7824,10 @@
     ],
     [
      "Person Card",
+     10
+    ],
+    [
+     "Navigation Bar",
      10
     ],
     [
@@ -7733,10 +7847,6 @@
      8
     ],
     [
-     "Team Card",
-     6
-    ],
-    [
      ".Slider / In use demo",
      6
     ],
@@ -7745,8 +7855,8 @@
      6
     ],
     [
-     "Section / Full Width",
-     5
+     "Team Card",
+     6
     ],
     [
      "Badge",
@@ -7755,6 +7865,14 @@
     [
      "Side Nav Item",
      5
+    ],
+    [
+     "Section / Full Width",
+     5
+    ],
+    [
+     "Inline Edit",
+     4
     ],
     [
      "Empty State",
@@ -7770,10 +7888,6 @@
     ],
     [
      "Section / Let's Connect",
-     4
-    ],
-    [
-     "Inline Edit",
      4
     ],
     [
@@ -7801,11 +7915,11 @@
      2
     ],
     [
-     "Logo Strip",
+     "Stat Card",
      1
     ],
     [
-     "Stat Card",
+     "Logo Strip",
      1
     ]
    ],
@@ -7853,17 +7967,17 @@
     "Light": "neutral/750",
     "Dark": "neutral/500"
    },
-   "direct": 4692,
+   "direct": 4694,
    "aliases": [
     "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant"
    ],
-   "layers": 5083,
+   "layers": 5089,
    "productLayers": 296,
    "components": [
     [
      "(documentation, not a component)",
-     4787
+     4793
     ],
     [
      "Overview Card",
@@ -7930,6 +8044,10 @@
      6
     ],
     [
+     "Section / Full Width",
+     5
+    ],
+    [
      "Alert",
      5
     ],
@@ -7938,8 +8056,8 @@
      5
     ],
     [
-     "Section / Full Width",
-     5
+     "Key Stakeholders Card",
+     4
     ],
     [
      "Footer",
@@ -7954,16 +8072,16 @@
      4
     ],
     [
-     "Key Stakeholders Card",
-     4
-    ],
-    [
      "Table Row",
      4
     ],
     [
      "Content Card",
      3
+    ],
+    [
+     "Section / Quote",
+     2
     ],
     [
      ".Avatar / Portrait slot",
@@ -7975,10 +8093,6 @@
     ],
     [
      "Drawer",
-     2
-    ],
-    [
-     "Section / Quote",
      2
     ],
     [
@@ -8046,14 +8160,14 @@
     "Light": "neutral/750",
     "Dark": "neutral/500"
    },
-   "direct": 170,
+   "direct": 172,
    "aliases": [],
-   "layers": 170,
+   "layers": 172,
    "productLayers": 29,
    "components": [
     [
      "(documentation, not a component)",
-     141
+     143
     ],
     [
      "Input",
@@ -8124,17 +8238,17 @@
     "Light": "brand/milkyway",
     "Dark": "brand/midnight"
    },
-   "direct": 371,
+   "direct": 373,
    "aliases": [
     "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
-   "layers": 1610,
+   "layers": 1616,
    "productLayers": 204,
    "components": [
     [
      "(documentation, not a component)",
-     1406
+     1412
     ],
     [
      "Button",
@@ -8285,16 +8399,16 @@
     "Light": "neutral/200",
     "Dark": "neutral/800"
    },
-   "direct": 1254,
+   "direct": 1256,
    "aliases": [
     "ctx/outline-variant"
    ],
-   "layers": 1309,
+   "layers": 1313,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     1244
+     1248
     ],
     [
      "Progress Bar",
@@ -8429,16 +8543,16 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 665,
+   "direct": 667,
    "aliases": [
     "ctx/outline"
    ],
-   "layers": 782,
+   "layers": 786,
    "productLayers": 128,
    "components": [
     [
      "(documentation, not a component)",
-     654
+     658
     ],
     [
      "Checkbox",
@@ -8565,16 +8679,16 @@
     "Light": "neutral/700",
     "Dark": "neutral/600"
    },
-   "direct": 20,
+   "direct": 22,
    "aliases": [
     "ctx/outline-variant"
    ],
-   "layers": 75,
+   "layers": 79,
    "productLayers": 11,
    "components": [
     [
      "(documentation, not a component)",
-     64
+     68
     ],
     [
      "Overview Card",
@@ -8608,7 +8722,7 @@
     ],
     [
      "Figma to Code",
-     4
+     8
     ],
     [
      "🗂️ 10 · Templates & Presentation Layouts",
@@ -8637,16 +8751,16 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [
     "ctx/primary"
    ],
-   "layers": 129,
+   "layers": 133,
    "productLayers": 16,
    "components": [
     [
      "(documentation, not a component)",
-     113
+     117
     ],
     [
      "Button",
@@ -8683,6 +8797,10 @@
      12
     ],
     [
+     "Figma to Code",
+     6
+    ],
+    [
      "Empty State",
      6
     ],
@@ -8697,10 +8815,6 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      6
-    ],
-    [
-     "Tone of Voice",
-     4
     ]
    ]
   },
@@ -8713,16 +8827,16 @@
     "Light": "brand/milkyway",
     "Dark": "brand/midnight"
    },
-   "direct": 9,
+   "direct": 11,
    "aliases": [
     "ctx/on-primary"
    ],
-   "layers": 346,
+   "layers": 350,
    "productLayers": 64,
    "components": [
     [
      "(documentation, not a component)",
-     282
+     286
     ],
     [
      "Button",
@@ -8789,14 +8903,14 @@
     "Light": "success/40",
     "Dark": "success/80"
    },
-   "direct": 239,
+   "direct": 241,
    "aliases": [],
-   "layers": 239,
+   "layers": 241,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     227
+     229
     ],
     [
      "Badge",
@@ -8859,14 +8973,14 @@
     "Light": "success/95",
     "Dark": "success/20"
    },
-   "direct": 69,
+   "direct": 71,
    "aliases": [],
-   "layers": 69,
+   "layers": 71,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     66
+     68
     ],
     [
      "Badge",
@@ -8921,14 +9035,14 @@
     "Light": "info/40",
     "Dark": "info/80"
    },
-   "direct": 278,
+   "direct": 280,
    "aliases": [],
-   "layers": 278,
+   "layers": 280,
    "productLayers": 14,
    "components": [
     [
      "(documentation, not a component)",
-     264
+     266
     ],
     [
      "Jira Annotation",
@@ -8987,14 +9101,14 @@
     "Light": "info/95",
     "Dark": "info/20"
    },
-   "direct": 124,
+   "direct": 126,
    "aliases": [],
-   "layers": 124,
+   "layers": 126,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     119
+     121
     ],
     [
      "Badge",
@@ -9053,14 +9167,14 @@
     "Light": "warning/40",
     "Dark": "warning/80"
    },
-   "direct": 181,
+   "direct": 183,
    "aliases": [],
-   "layers": 181,
+   "layers": 183,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     173
+     175
     ],
     [
      "Badge",
@@ -9119,14 +9233,14 @@
     "Light": "warning/95",
     "Dark": "warning/20"
    },
-   "direct": 87,
+   "direct": 89,
    "aliases": [],
-   "layers": 87,
+   "layers": 89,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     84
+     86
     ],
     [
      "Badge",
@@ -9181,14 +9295,14 @@
     "Light": "error/40",
     "Dark": "error/80"
    },
-   "direct": 605,
+   "direct": 607,
    "aliases": [],
-   "layers": 605,
+   "layers": 607,
    "productLayers": 83,
    "components": [
     [
      "(documentation, not a component)",
-     522
+     524
     ],
     [
      "Checkbox",
@@ -9270,7 +9384,7 @@
     ],
     [
      "Figma to Code",
-     24
+     26
     ],
     [
      "Form Field",
@@ -9287,14 +9401,14 @@
     "Light": "error/95",
     "Dark": "error/20"
    },
-   "direct": 65,
+   "direct": 67,
    "aliases": [],
-   "layers": 65,
+   "layers": 67,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     62
+     64
     ],
     [
      "Badge",
@@ -9308,7 +9422,7 @@
    "pages": [
     [
      "Figma to Code",
-     13
+     15
     ],
     [
      "Tone of Voice",
@@ -9349,14 +9463,14 @@
     "Light": "#00000000",
     "Dark": "#00000000"
    },
-   "direct": 213,
+   "direct": 215,
    "aliases": [],
-   "layers": 213,
+   "layers": 215,
    "productLayers": 33,
    "components": [
     [
      "(documentation, not a component)",
-     180
+     182
     ],
     [
      "Button",
@@ -9438,16 +9552,16 @@
    "values": {
     "Value": "#262626"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "surface-container-low"
    ],
-   "layers": 1117,
+   "layers": 1120,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     1078
+     1081
     ],
     [
      "Content Card",
@@ -9513,7 +9627,7 @@
     ],
     [
      "Figma to Code",
-     29
+     32
     ],
     [
      "📝 02 · Changelog",
@@ -9533,16 +9647,16 @@
    "values": {
     "Value": "#203329"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "success-container"
    ],
-   "layers": 70,
+   "layers": 73,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     67
+     70
     ],
     [
      "Badge",
@@ -9571,6 +9685,10 @@
      6
     ],
     [
+     "Figma to Code",
+     5
+    ],
+    [
      "📝 02 · Changelog",
      5
     ],
@@ -9580,10 +9698,6 @@
     ],
     [
      "Design Review — Presentation",
-     5
-    ],
-    [
-     "Alert",
      5
     ]
    ]
@@ -9596,16 +9710,16 @@
    "values": {
     "Value": "#212F3C"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "info-container"
    ],
-   "layers": 125,
+   "layers": 128,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     120
+     123
     ],
     [
      "Badge",
@@ -9650,7 +9764,7 @@
      4
     ],
     [
-     "Tone of Voice",
+     "Figma to Code",
      3
     ]
    ]
@@ -9663,16 +9777,16 @@
    "values": {
     "Value": "#362C1A"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "warning-container"
    ],
-   "layers": 88,
+   "layers": 91,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     85
+     88
     ],
     [
      "Badge",
@@ -9713,7 +9827,7 @@
      6
     ],
     [
-     "Alert",
+     "Figma to Code",
      3
     ]
    ]
@@ -9726,16 +9840,16 @@
    "values": {
     "Value": "#3E2324"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "error-container"
    ],
-   "layers": 66,
+   "layers": 69,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     63
+     66
     ],
     [
      "Badge",
@@ -9748,11 +9862,11 @@
    ],
    "pages": [
     [
-     "Colour",
-     13
+     "Figma to Code",
+     16
     ],
     [
-     "Figma to Code",
+     "Colour",
      13
     ],
     [
@@ -9790,17 +9904,17 @@
     "Light": "brand/milkyway",
     "Dark": "brand/midnight"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/focus",
     "ctx/outline"
    ],
-   "layers": 135,
+   "layers": 141,
    "productLayers": 23,
    "components": [
     [
      "(documentation, not a component)",
-     112
+     118
     ],
     [
      "Button",
@@ -9845,6 +9959,10 @@
      10
     ],
     [
+     "Figma to Code",
+     6
+    ],
+    [
      "Colour",
      6
     ],
@@ -9854,10 +9972,6 @@
     ],
     [
      "Section / Let's Connect",
-     5
-    ],
-    [
-     "Filter Bar",
      5
     ]
    ]
@@ -9871,16 +9985,16 @@
     "Light": "brand/milkyway",
     "Dark": "brand/midnight"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [
     "ctx/primary"
    ],
-   "layers": 98,
+   "layers": 102,
    "productLayers": 16,
    "components": [
     [
      "(documentation, not a component)",
-     82
+     86
     ],
     [
      "Button",
@@ -9913,6 +10027,10 @@
      14
     ],
     [
+     "Figma to Code",
+     6
+    ],
+    [
      "🗂️ 10 · Templates & Presentation Layouts",
      6
     ],
@@ -9931,10 +10049,6 @@
     [
      "📖 01 · Getting Started",
      4
-    ],
-    [
-     "Tone of Voice",
-     4
     ]
    ]
   },
@@ -9947,16 +10061,16 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [
     "ctx/on-primary"
    ],
-   "layers": 345,
+   "layers": 349,
    "productLayers": 64,
    "components": [
     [
      "(documentation, not a component)",
-     281
+     285
     ],
     [
      "Button",
@@ -10023,14 +10137,14 @@
     "Desktop": 1.5,
     "Mobile": 1.5
    },
-   "direct": 593,
+   "direct": 595,
    "aliases": [],
-   "layers": 593,
+   "layers": 595,
    "productLayers": 119,
    "components": [
     [
      "(documentation, not a component)",
-     474
+     476
     ],
     [
      "Checkbox",
@@ -10121,14 +10235,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 234,
+   "direct": 236,
    "aliases": [],
-   "layers": 234,
+   "layers": 236,
    "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
-     194
+     196
     ],
     [
      "Checkbox",
@@ -10169,7 +10283,7 @@
      7
     ],
     [
-     "⚛️ 05 · Components: Atoms",
+     "Figma to Code",
      2
     ]
    ]
@@ -10183,14 +10297,14 @@
     "Desktop": 10,
     "Mobile": 10
    },
-   "direct": 339,
+   "direct": 341,
    "aliases": [],
-   "layers": 339,
+   "layers": 341,
    "productLayers": 71,
    "components": [
     [
      "(documentation, not a component)",
-     268
+     270
     ],
     [
      "Checkbox",
@@ -10261,14 +10375,14 @@
     "Light": "brand/midnight",
     "Dark": "brand/midnight"
    },
-   "direct": 269,
+   "direct": 271,
    "aliases": [],
-   "layers": 269,
+   "layers": 271,
    "productLayers": 32,
    "components": [
     [
      "(documentation, not a component)",
-     237
+     239
     ],
     [
      "Avatar",
@@ -10310,7 +10424,7 @@
     ],
     [
      "Figma to Code",
-     14
+     16
     ],
     [
      "📝 02 · Changelog",
@@ -10335,14 +10449,14 @@
     "Desktop": 16,
     "Mobile": 12
    },
-   "direct": 270,
+   "direct": 272,
    "aliases": [],
-   "layers": 270,
+   "layers": 272,
    "productLayers": 33,
    "components": [
     [
      "(documentation, not a component)",
-     237
+     239
     ],
     [
      "Button",
@@ -10429,14 +10543,14 @@
     "Desktop": 28,
     "Mobile": 22
    },
-   "direct": 273,
+   "direct": 275,
    "aliases": [],
-   "layers": 273,
+   "layers": 275,
    "productLayers": 34,
    "components": [
     [
      "(documentation, not a component)",
-     239
+     241
     ],
     [
      "Button",
@@ -10523,14 +10637,14 @@
     "Desktop": 18,
     "Mobile": 18
    },
-   "direct": 192,
+   "direct": 194,
    "aliases": [],
-   "layers": 192,
+   "layers": 194,
    "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
-     152
+     154
     ],
     [
      "Input",
@@ -10567,11 +10681,11 @@
      8
     ],
     [
-     "Radius & Elevation",
-     2
+     "Figma to Code",
+     3
     ],
     [
-     "Tone of Voice",
+     "Radius & Elevation",
      2
     ]
    ]
@@ -10585,14 +10699,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 192,
+   "direct": 194,
    "aliases": [],
-   "layers": 192,
+   "layers": 194,
    "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
-     152
+     154
     ],
     [
      "Input",
@@ -10629,11 +10743,11 @@
      8
     ],
     [
-     "Radius & Elevation",
-     2
+     "Figma to Code",
+     3
     ],
     [
-     "Tone of Voice",
+     "Radius & Elevation",
      2
     ]
    ]
@@ -10647,14 +10761,14 @@
     "Desktop": 80,
     "Mobile": 80
    },
-   "direct": 53,
+   "direct": 55,
    "aliases": [],
-   "layers": 53,
+   "layers": 55,
    "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
-     33
+     35
     ],
     [
      "Input",
@@ -10679,6 +10793,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Form with validation",
      2
     ]
@@ -10693,14 +10811,14 @@
     "Desktop": 3,
     "Mobile": 3
    },
-   "direct": 197,
+   "direct": 199,
    "aliases": [],
-   "layers": 197,
+   "layers": 199,
    "productLayers": 30,
    "components": [
     [
      "(documentation, not a component)",
-     167
+     169
     ],
     [
      "Checkbox",
@@ -10733,6 +10851,10 @@
      7
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "⚛️ 05 · Components: Atoms",
      1
     ]
@@ -10747,14 +10869,14 @@
     "Desktop": 9,
     "Mobile": 9
    },
-   "direct": 17,
+   "direct": 19,
    "aliases": [],
-   "layers": 17,
+   "layers": 19,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Radio",
@@ -10765,6 +10887,10 @@
     [
      "Radio button",
      17
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -10777,14 +10903,14 @@
     "Desktop": 44,
     "Mobile": 44
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Toggle",
@@ -10795,6 +10921,10 @@
     [
      "Toggle",
      36
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "📖 01 · Getting Started",
@@ -10819,14 +10949,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Toggle",
@@ -10837,6 +10967,10 @@
     [
      "Toggle",
      36
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "📖 01 · Getting Started",
@@ -10861,14 +10995,14 @@
     "Desktop": 17,
     "Mobile": 17
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Toggle",
@@ -10879,6 +11013,10 @@
     [
      "Toggle",
      36
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "📖 01 · Getting Started",
@@ -10903,14 +11041,14 @@
     "Desktop": 6,
     "Mobile": 6
    },
-   "direct": 705,
+   "direct": 707,
    "aliases": [],
-   "layers": 705,
+   "layers": 707,
    "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
-     685
+     687
     ],
     [
      "Badge",
@@ -10973,14 +11111,14 @@
     "Desktop": 14,
     "Mobile": 14
    },
-   "direct": 705,
+   "direct": 707,
    "aliases": [],
-   "layers": 705,
+   "layers": 707,
    "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
-     685
+     687
     ],
     [
      "Badge",
@@ -11043,14 +11181,14 @@
     "Desktop": 6,
     "Mobile": 6
    },
-   "direct": 705,
+   "direct": 707,
    "aliases": [],
-   "layers": 705,
+   "layers": 707,
    "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
-     685
+     687
     ],
     [
      "Badge",
@@ -11113,14 +11251,14 @@
     "Desktop": 6,
     "Mobile": 6
    },
-   "direct": 95,
+   "direct": 97,
    "aliases": [],
-   "layers": 95,
+   "layers": 97,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     88
+     90
     ],
     [
      "Badge",
@@ -11147,6 +11285,10 @@
     [
      "Annotation",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -11159,14 +11301,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 130,
+   "direct": 132,
    "aliases": [],
-   "layers": 130,
+   "layers": 132,
    "productLayers": 22,
    "components": [
     [
      "(documentation, not a component)",
-     108
+     110
     ],
     [
      "Overview Card",
@@ -11211,15 +11353,15 @@
      4
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      1
     ],
     [
      "⚛️ 05 · Components: Atoms",
-     1
-    ],
-    [
-     "Skeleton",
      1
     ]
    ]
@@ -11233,14 +11375,14 @@
     "Desktop": 48,
     "Mobile": 48
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     8
+     10
     ],
     [
      "Avatar",
@@ -11257,6 +11399,10 @@
      12
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Skeleton",
      1
     ]
@@ -11271,14 +11417,14 @@
     "Desktop": 72,
     "Mobile": 72
    },
-   "direct": 38,
+   "direct": 40,
    "aliases": [],
-   "layers": 38,
+   "layers": 40,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     30
+     32
     ],
     [
      "Avatar",
@@ -11307,6 +11453,10 @@
      12
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Skeleton",
      1
     ]
@@ -11321,14 +11471,14 @@
     "Desktop": 22,
     "Mobile": 22
    },
-   "direct": 50,
+   "direct": 52,
    "aliases": [],
-   "layers": 50,
+   "layers": 52,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     42
+     44
     ],
     [
      "Slider",
@@ -11353,6 +11503,10 @@
      8
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "⚛️ 05 · Components: Atoms",
      1
     ]
@@ -11367,14 +11521,14 @@
     "Desktop": 3,
     "Mobile": 3
    },
-   "direct": 100,
+   "direct": 102,
    "aliases": [],
-   "layers": 100,
+   "layers": 102,
    "productLayers": 16,
    "components": [
     [
      "(documentation, not a component)",
-     84
+     86
     ],
     [
      "Slider",
@@ -11397,6 +11551,10 @@
     [
      "Design Review — Proposals",
      16
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "⚛️ 05 · Components: Atoms",
@@ -11413,14 +11571,14 @@
     "Desktop": 2,
     "Mobile": 2
    },
-   "direct": 100,
+   "direct": 102,
    "aliases": [],
-   "layers": 100,
+   "layers": 102,
    "productLayers": 16,
    "components": [
     [
      "(documentation, not a component)",
-     84
+     86
     ],
     [
      "Slider",
@@ -11445,6 +11603,10 @@
      16
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "⚛️ 05 · Components: Atoms",
      2
     ]
@@ -11459,14 +11621,14 @@
     "Desktop": 18,
     "Mobile": 18
    },
-   "direct": 47,
+   "direct": 49,
    "aliases": [],
-   "layers": 47,
+   "layers": 49,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     40
+     42
     ],
     [
      "Slider",
@@ -11491,6 +11653,10 @@
      8
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "⚛️ 05 · Components: Atoms",
      1
     ]
@@ -11505,14 +11671,14 @@
     "Desktop": 3,
     "Mobile": 3
    },
-   "direct": 50,
+   "direct": 52,
    "aliases": [],
-   "layers": 50,
+   "layers": 52,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     42
+     44
     ],
     [
      "Slider",
@@ -11537,6 +11703,10 @@
      8
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "⚛️ 05 · Components: Atoms",
      1
     ]
@@ -11551,14 +11721,14 @@
     "Desktop": 14,
     "Mobile": 14
    },
-   "direct": 19,
+   "direct": 21,
    "aliases": [],
-   "layers": 19,
+   "layers": 21,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     18
+     20
     ],
     [
      "Skeleton",
@@ -11569,6 +11739,10 @@
     [
      "Skeleton",
      18
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "⚛️ 05 · Components: Atoms",
@@ -11585,14 +11759,14 @@
     "Desktop": 18,
     "Mobile": 18
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     9
     ],
     [
      "Skeleton",
@@ -11603,6 +11777,10 @@
     [
      "Skeleton",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -11615,14 +11793,14 @@
     "Desktop": 40,
     "Mobile": 40
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     9
     ],
     [
      "Skeleton",
@@ -11633,6 +11811,10 @@
     [
      "Skeleton",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -11645,14 +11827,14 @@
     "Light": "neutral/200",
     "Dark": "neutral/800"
    },
-   "direct": 50,
+   "direct": 52,
    "aliases": [],
-   "layers": 50,
+   "layers": 52,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     43
+     45
     ],
     [
      "Skeleton",
@@ -11663,6 +11845,10 @@
     [
      "Skeleton",
      47
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Colour",
@@ -11683,14 +11869,14 @@
     "Desktop": 3.5,
     "Mobile": 3.5
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Toggle",
@@ -11701,6 +11887,10 @@
     [
      "Toggle",
      36
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "📖 01 · Getting Started",
@@ -11725,14 +11915,14 @@
     "Desktop": 2,
     "Mobile": 2
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Toggle",
@@ -11743,6 +11933,10 @@
     [
      "Toggle",
      36
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "📖 01 · Getting Started",
@@ -11767,14 +11961,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 109,
+   "direct": 111,
    "aliases": [],
-   "layers": 109,
+   "layers": 111,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     97
+     99
     ],
     [
      "Form Field",
@@ -11803,6 +11997,10 @@
      8
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Tone of Voice",
      2
     ],
@@ -11821,14 +12019,14 @@
     "Desktop": 52,
     "Mobile": 52
    },
-   "direct": 35,
+   "direct": 37,
    "aliases": [],
-   "layers": 35,
+   "layers": 37,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Search Bar",
@@ -11851,6 +12049,10 @@
     [
      "Filter Bar",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Drawer",
@@ -11879,14 +12081,14 @@
     "Desktop": 44,
     "Mobile": 44
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Search Bar",
@@ -11897,6 +12099,10 @@
     [
      "Search Bar",
      15
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -11909,14 +12115,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 35,
+   "direct": 37,
    "aliases": [],
-   "layers": 35,
+   "layers": 37,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Search Bar",
@@ -11939,6 +12145,10 @@
     [
      "Filter Bar",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Drawer",
@@ -11967,14 +12177,14 @@
     "Desktop": 14,
     "Mobile": 14
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Search Bar",
@@ -11985,6 +12195,10 @@
     [
      "Search Bar",
      15
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -11997,14 +12211,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 35,
+   "direct": 37,
    "aliases": [],
-   "layers": 35,
+   "layers": 37,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Search Bar",
@@ -12027,6 +12241,10 @@
     [
      "Filter Bar",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Drawer",
@@ -12055,14 +12273,14 @@
     "Desktop": 10,
     "Mobile": 10
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Search Bar",
@@ -12073,6 +12291,10 @@
     [
      "Search Bar",
      15
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -12085,14 +12307,14 @@
     "Light": "neutral/650",
     "Dark": "neutral/600"
    },
-   "direct": 319,
+   "direct": 321,
    "aliases": [],
-   "layers": 319,
+   "layers": 321,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     280
+     282
     ],
     [
      "Section / Full Width",
@@ -12195,17 +12417,21 @@
     "Desktop": 28,
     "Mobile": 28
    },
-   "direct": 2,
+   "direct": 4,
    "aliases": [],
-   "layers": 2,
+   "layers": 4,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     2
+    ],
     [
      "Tab",
      2
@@ -12221,14 +12447,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 55,
+   "direct": 57,
    "aliases": [],
-   "layers": 55,
+   "layers": 57,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     45
+     47
     ],
     [
      "Tab",
@@ -12251,6 +12477,10 @@
     [
      "Zero state",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -12267,14 +12497,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 55,
+   "direct": 57,
    "aliases": [],
-   "layers": 55,
+   "layers": 57,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     45
+     47
     ],
     [
      "Tab",
@@ -12299,6 +12529,10 @@
      6
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "🧪 06 · Components: Molecules",
      1
     ]
@@ -12313,14 +12547,14 @@
     "Desktop": 13.5,
     "Mobile": 13.5
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Select",
@@ -12335,6 +12569,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -12351,14 +12589,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Select",
@@ -12373,6 +12611,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -12389,14 +12631,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Select",
@@ -12411,6 +12653,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -12427,14 +12673,14 @@
     "Desktop": 220,
     "Mobile": 220
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     29
+     31
     ],
     [
      "Select",
@@ -12451,6 +12697,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "🧪 06 · Components: Molecules",
      1
     ]
@@ -12465,14 +12715,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 84,
+   "direct": 86,
    "aliases": [],
-   "layers": 84,
+   "layers": 86,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     76
+     78
     ],
     [
      "Alert",
@@ -12509,11 +12759,11 @@
      2
     ],
     [
-     "Radius & Elevation",
+     "Figma to Code",
      2
     ],
     [
-     "Tone of Voice",
+     "Radius & Elevation",
      2
     ]
    ]
@@ -12527,14 +12777,14 @@
     "Light": "neutral/100",
     "Dark": "neutral/850"
    },
-   "direct": 14,
+   "direct": 16,
    "aliases": [],
-   "layers": 14,
+   "layers": 16,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     9
+     11
     ],
     [
      "Input",
@@ -12559,6 +12809,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Table",
      1
     ]
@@ -12573,14 +12827,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 41,
+   "direct": 43,
    "aliases": [],
-   "layers": 41,
+   "layers": 43,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     34
+     36
     ],
     [
      "Menu Item",
@@ -12603,6 +12857,10 @@
     [
      "Radius & Elevation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -12619,14 +12877,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 41,
+   "direct": 43,
    "aliases": [],
-   "layers": 41,
+   "layers": 43,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     34
+     36
     ],
     [
      "Menu Item",
@@ -12649,6 +12907,10 @@
     [
      "Radius & Elevation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -12665,14 +12927,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 41,
+   "direct": 43,
    "aliases": [],
-   "layers": 41,
+   "layers": 43,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     34
+     36
     ],
     [
      "Menu Item",
@@ -12697,6 +12959,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "🧪 06 · Components: Molecules",
      1
     ]
@@ -12711,14 +12977,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 66,
+   "direct": 68,
    "aliases": [],
-   "layers": 66,
+   "layers": 68,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     61
+     63
     ],
     [
      "Alert",
@@ -12737,6 +13003,10 @@
     [
      "Design Review — Proposals",
      19
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Tone of Voice",
@@ -12757,14 +13027,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 66,
+   "direct": 68,
    "aliases": [],
-   "layers": 66,
+   "layers": 68,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     61
+     63
     ],
     [
      "Alert",
@@ -12783,6 +13053,10 @@
     [
      "Design Review — Proposals",
      19
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Tone of Voice",
@@ -12803,14 +13077,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 66,
+   "direct": 68,
    "aliases": [],
-   "layers": 66,
+   "layers": 68,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     61
+     63
     ],
     [
      "Alert",
@@ -12829,6 +13103,10 @@
     [
      "Design Review — Proposals",
      19
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Tone of Voice",
@@ -12849,14 +13127,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 66,
+   "direct": 68,
    "aliases": [],
-   "layers": 66,
+   "layers": 68,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     61
+     63
     ],
     [
      "Alert",
@@ -12877,6 +13155,10 @@
      19
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Tone of Voice",
      2
     ],
@@ -12895,14 +13177,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Toast",
@@ -12913,6 +13195,10 @@
     [
      "Toast",
      11
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -12933,14 +13219,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Toast",
@@ -12951,6 +13237,10 @@
     [
      "Toast",
      11
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -12971,14 +13261,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Toast",
@@ -12989,6 +13279,10 @@
     [
      "Toast",
      11
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -13009,14 +13303,14 @@
     "Desktop": 440,
     "Mobile": 440
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Toast",
@@ -13027,6 +13321,10 @@
     [
      "Toast",
      11
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -13047,14 +13345,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 25,
+   "direct": 27,
    "aliases": [],
-   "layers": 25,
+   "layers": 27,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     21
+     23
     ],
     [
      "Breadcrumb Item",
@@ -13065,6 +13363,10 @@
     [
      "Breadcrumb Item",
      24
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13081,14 +13383,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 9,
+   "direct": 11,
    "aliases": [],
-   "layers": 9,
+   "layers": 11,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     9
     ],
     [
      "Tooltip",
@@ -13099,6 +13401,10 @@
     [
      "Tooltip",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13115,14 +13421,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 9,
+   "direct": 11,
    "aliases": [],
-   "layers": 9,
+   "layers": 11,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     9
     ],
     [
      "Tooltip",
@@ -13133,6 +13439,10 @@
     [
      "Tooltip",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13149,14 +13459,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 1028,
+   "direct": 1030,
    "aliases": [],
-   "layers": 1028,
+   "layers": 1030,
    "productLayers": 26,
    "components": [
     [
      "(documentation, not a component)",
-     1002
+     1004
     ],
     [
      "File Uploader",
@@ -13214,7 +13524,7 @@
     ],
     [
      "Figma to Code",
-     45
+     47
     ],
     [
      "File Uploader",
@@ -13247,14 +13557,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 91,
+   "direct": 93,
    "aliases": [],
-   "layers": 91,
+   "layers": 93,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     90
+     92
     ],
     [
      "Stat Card",
@@ -13287,11 +13597,11 @@
      3
     ],
     [
-     "Radius & Elevation",
-     1
+     "Figma to Code",
+     2
     ],
     [
-     "🧪 06 · Components: Molecules",
+     "Radius & Elevation",
      1
     ]
    ]
@@ -13305,14 +13615,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 91,
+   "direct": 93,
    "aliases": [],
-   "layers": 91,
+   "layers": 93,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     90
+     92
     ],
     [
      "Stat Card",
@@ -13345,11 +13655,11 @@
      3
     ],
     [
-     "Radius & Elevation",
-     1
+     "Figma to Code",
+     2
     ],
     [
-     "🧪 06 · Components: Molecules",
+     "Radius & Elevation",
      1
     ]
    ]
@@ -13363,14 +13673,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 44,
+   "direct": 46,
    "aliases": [],
-   "layers": 44,
+   "layers": 46,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     34
+     36
     ],
     [
      "Progress Bar",
@@ -13391,6 +13701,10 @@
      6
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "🧪 06 · Components: Molecules",
      2
     ]
@@ -13405,14 +13719,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 24,
+   "direct": 26,
    "aliases": [],
-   "layers": 24,
+   "layers": 26,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ],
     [
      "Progress Bar",
@@ -13423,6 +13737,10 @@
     [
      "Progress Bar",
      24
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -13435,14 +13753,14 @@
     "Desktop": "type-size/44",
     "Mobile": "type-size/36"
    },
-   "direct": 118,
+   "direct": 120,
    "aliases": [],
-   "layers": 118,
+   "layers": 120,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     117
+     119
     ],
     [
      "Stat Card",
@@ -13475,11 +13793,11 @@
      3
     ],
     [
-     "Radius & Elevation",
-     1
+     "Figma to Code",
+     2
     ],
     [
-     "🧪 06 · Components: Molecules",
+     "Radius & Elevation",
      1
     ]
    ]
@@ -13493,14 +13811,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 21,
+   "direct": 23,
    "aliases": [],
-   "layers": 21,
+   "layers": 23,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     15
+     17
     ],
     [
      "Combobox",
@@ -13511,6 +13829,10 @@
     [
      "Combobox",
      20
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13527,14 +13849,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 43,
+   "direct": 45,
    "aliases": [],
-   "layers": 43,
+   "layers": 45,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     31
+     33
     ],
     [
      "Combobox",
@@ -13545,6 +13867,10 @@
     [
      "Combobox",
      42
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13561,14 +13887,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 43,
+   "direct": 45,
    "aliases": [],
-   "layers": 43,
+   "layers": 45,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     31
+     33
     ],
     [
      "Combobox",
@@ -13579,6 +13905,10 @@
     [
      "Combobox",
      42
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13595,14 +13925,14 @@
     "Desktop": 52,
     "Mobile": 52
    },
-   "direct": 21,
+   "direct": 23,
    "aliases": [],
-   "layers": 21,
+   "layers": 23,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     15
+     17
     ],
     [
      "Combobox",
@@ -13613,6 +13943,10 @@
     [
      "Combobox",
      20
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13629,14 +13963,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 22,
+   "direct": 24,
    "aliases": [],
-   "layers": 22,
+   "layers": 24,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ],
     [
      "Combobox",
@@ -13647,6 +13981,10 @@
     [
      "Combobox",
      22
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -13659,14 +13997,14 @@
     "Desktop": 40,
     "Mobile": 40
    },
-   "direct": 26,
+   "direct": 28,
    "aliases": [],
-   "layers": 26,
+   "layers": 28,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     19
+     21
     ],
     [
      "File Uploader",
@@ -13677,6 +14015,10 @@
     [
      "File Uploader",
      25
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13693,14 +14035,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 6,
+   "direct": 8,
    "aliases": [],
-   "layers": 6,
+   "layers": 8,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     5
+     7
     ],
     [
      "Code Block",
@@ -13711,6 +14053,10 @@
     [
      "Code Block",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13727,14 +14073,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 6,
+   "direct": 8,
    "aliases": [],
-   "layers": 6,
+   "layers": 8,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     5
+     7
     ],
     [
      "Code Block",
@@ -13745,6 +14091,10 @@
     [
      "Code Block",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13761,14 +14111,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 6,
+   "direct": 8,
    "aliases": [],
-   "layers": 6,
+   "layers": 8,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     5
+     7
     ],
     [
      "Code Block",
@@ -13779,6 +14129,10 @@
     [
      "Code Block",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13795,14 +14149,14 @@
     "Desktop": 8,
     "Mobile": 4
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     13
     ],
     [
      "Inline Edit",
@@ -13813,6 +14167,10 @@
     [
      "Inline Edit",
      14
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13829,14 +14187,14 @@
     "Desktop": 12,
     "Mobile": 8
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     13
     ],
     [
      "Inline Edit",
@@ -13847,6 +14205,10 @@
     [
      "Inline Edit",
      14
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -13863,14 +14225,14 @@
     "Desktop": "type-size/24",
     "Mobile": "type-size/22"
    },
-   "direct": 338,
+   "direct": 340,
    "aliases": [],
-   "layers": 338,
+   "layers": 340,
    "productLayers": 19,
    "components": [
     [
      "(documentation, not a component)",
-     319
+     321
     ],
     [
      "Accordion Item",
@@ -13919,12 +14281,12 @@
      40
     ],
     [
-     "📝 02 · Changelog",
-     33
+     "Figma to Code",
+     34
     ],
     [
-     "Figma to Code",
-     32
+     "📝 02 · Changelog",
+     33
     ],
     [
      "Accordion Item",
@@ -13953,14 +14315,14 @@
     "Desktop": 44,
     "Mobile": 44
    },
-   "direct": 12,
+   "direct": 14,
    "aliases": [],
-   "layers": 12,
+   "layers": 14,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     13
     ],
     [
      "Empty State",
@@ -13975,6 +14337,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Tone of Voice",
@@ -13995,14 +14361,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 12,
+   "direct": 14,
    "aliases": [],
-   "layers": 12,
+   "layers": 14,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     13
     ],
     [
      "Empty State",
@@ -14017,6 +14383,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Tone of Voice",
@@ -14037,14 +14407,14 @@
     "Desktop": 76,
     "Mobile": 76
    },
-   "direct": 12,
+   "direct": 14,
    "aliases": [],
-   "layers": 12,
+   "layers": 14,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     13
     ],
     [
      "Empty State",
@@ -14059,6 +14429,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Tone of Voice",
@@ -14079,12 +14453,22 @@
     "Desktop": 360,
     "Mobile": 360
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [],
-   "layers": 0,
+   "layers": 2,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
   },
   "component/accordion/padding-v · Component": {
    "name": "component/accordion/padding-v",
@@ -14095,14 +14479,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 29,
+   "direct": 31,
    "aliases": [],
-   "layers": 29,
+   "layers": 31,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     22
+     24
     ],
     [
      "Accordion Item",
@@ -14113,6 +14497,10 @@
     [
      "Accordion Item",
      29
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14125,14 +14513,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 29,
+   "direct": 31,
    "aliases": [],
-   "layers": 29,
+   "layers": 31,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     22
+     24
     ],
     [
      "Accordion Item",
@@ -14143,6 +14531,10 @@
     [
      "Accordion Item",
      29
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14155,14 +14547,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 21,
+   "direct": 23,
    "aliases": [],
-   "layers": 21,
+   "layers": 23,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ],
     [
      "Accordion Item",
@@ -14173,6 +14565,10 @@
     [
      "Accordion Item",
      21
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14185,14 +14581,14 @@
     "Desktop": 480,
     "Mobile": 480
    },
-   "direct": 14,
+   "direct": 16,
    "aliases": [],
-   "layers": 14,
+   "layers": 16,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     13
     ],
     [
      "Modal",
@@ -14221,6 +14617,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      1
     ]
@@ -14235,14 +14635,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 18,
+   "direct": 20,
    "aliases": [],
-   "layers": 18,
+   "layers": 20,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     15
+     17
     ],
     [
      "Modal",
@@ -14257,6 +14657,10 @@
     [
      "Radius & Elevation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14269,14 +14673,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 12,
+   "direct": 14,
    "aliases": [],
-   "layers": 12,
+   "layers": 14,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Modal",
@@ -14287,6 +14691,10 @@
     [
      "Modal",
      10
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -14303,14 +14711,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 17,
+   "direct": 19,
    "aliases": [],
-   "layers": 17,
+   "layers": 19,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     14
+     16
     ],
     [
      "Modal",
@@ -14331,6 +14739,10 @@
      5
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ]
@@ -14345,14 +14757,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 6,
+   "direct": 8,
    "aliases": [],
-   "layers": 6,
+   "layers": 8,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     5
+     7
     ],
     [
      "Modal",
@@ -14363,6 +14775,10 @@
     [
      "Modal",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -14379,14 +14795,14 @@
     "Desktop": 420,
     "Mobile": 420
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     6
+     8
     ],
     [
      "Drawer",
@@ -14397,6 +14813,10 @@
     [
      "Drawer",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14409,14 +14829,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 16,
+   "direct": 18,
    "aliases": [],
-   "layers": 16,
+   "layers": 18,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Drawer",
@@ -14427,6 +14847,10 @@
     [
      "Drawer",
      16
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14439,14 +14863,14 @@
     "Desktop": 240,
     "Mobile": 240
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Side Navigation",
@@ -14461,6 +14885,10 @@
     [
      "Design Review — Presentation",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Proposals",
@@ -14481,14 +14909,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Side Navigation",
@@ -14503,6 +14931,10 @@
     [
      "Design Review — Presentation",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Proposals",
@@ -14523,14 +14955,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Side Navigation",
@@ -14545,6 +14977,10 @@
     [
      "Design Review — Presentation",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Proposals",
@@ -14565,14 +15001,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Side Navigation",
@@ -14587,6 +15023,10 @@
     [
      "Design Review — Presentation",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Proposals",
@@ -14607,14 +15047,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 67,
+   "direct": 69,
    "aliases": [],
-   "layers": 67,
+   "layers": 69,
    "productLayers": 9,
    "components": [
     [
      "(documentation, not a component)",
-     58
+     60
     ],
     [
      "Side Nav Item",
@@ -14645,6 +15085,10 @@
     [
      "Dashboard shell",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14657,14 +15101,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 67,
+   "direct": 69,
    "aliases": [],
-   "layers": 67,
+   "layers": 69,
    "productLayers": 9,
    "components": [
     [
      "(documentation, not a component)",
-     58
+     60
     ],
     [
      "Side Nav Item",
@@ -14695,6 +15139,10 @@
     [
      "Dashboard shell",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14707,14 +15155,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Table",
@@ -14725,6 +15173,10 @@
     [
      "Table",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Drawer",
@@ -14757,14 +15209,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Table",
@@ -14775,6 +15227,10 @@
     [
      "Table",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Drawer",
@@ -14807,14 +15263,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 91,
+   "direct": 93,
    "aliases": [],
-   "layers": 91,
+   "layers": 93,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     81
+     83
     ],
     [
      "Table",
@@ -14853,6 +15309,10 @@
     [
      "Design Review — Proposals",
      7
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14865,14 +15325,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 91,
+   "direct": 93,
    "aliases": [],
-   "layers": 91,
+   "layers": 93,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     81
+     83
     ],
     [
      "Table",
@@ -14911,6 +15371,10 @@
     [
      "Design Review — Proposals",
      7
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14923,14 +15387,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 20,
+   "direct": 22,
    "aliases": [],
-   "layers": 20,
+   "layers": 22,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ],
     [
      "Overview Card",
@@ -14941,6 +15405,10 @@
     [
      "Overview",
      20
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -14953,16 +15421,16 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [
     "component/annotation/body-padding-v"
    ],
-   "layers": 30,
+   "layers": 34,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     22
+     26
     ],
     [
      "Jira Annotation",
@@ -14975,12 +15443,16 @@
    ],
    "pages": [
     [
+     "Annotation",
+     15
+    ],
+    [
      "Overview",
      15
     ],
     [
-     "Annotation",
-     15
+     "Figma to Code",
+     4
     ]
    ]
   },
@@ -14993,14 +15465,14 @@
     "Desktop": 24,
     "Mobile": 24
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     4
+     6
     ],
     [
      "Overview Card",
@@ -15011,6 +15483,10 @@
     [
      "Overview",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15023,14 +15499,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     6
+     8
     ],
     [
      "Overview Card",
@@ -15049,6 +15525,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15061,14 +15541,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 34,
+   "direct": 36,
    "aliases": [],
-   "layers": 34,
+   "layers": 36,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     28
+     30
     ],
     [
      "Overview Card",
@@ -15099,6 +15579,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -15119,14 +15603,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 113,
+   "direct": 115,
    "aliases": [],
-   "layers": 113,
+   "layers": 115,
    "productLayers": 19,
    "components": [
     [
      "(documentation, not a component)",
-     94
+     96
     ],
     [
      "Overview Card",
@@ -15149,6 +15633,10 @@
     [
      "Group Cards",
      49
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -15169,14 +15657,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 113,
+   "direct": 115,
    "aliases": [],
-   "layers": 113,
+   "layers": 115,
    "productLayers": 19,
    "components": [
     [
      "(documentation, not a component)",
-     94
+     96
     ],
     [
      "Overview Card",
@@ -15201,6 +15689,10 @@
      49
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
@@ -15219,14 +15711,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 34,
+   "direct": 36,
    "aliases": [],
-   "layers": 34,
+   "layers": 36,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     28
+     30
     ],
     [
      "Overview Card",
@@ -15257,6 +15749,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -15277,14 +15773,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 31,
+   "direct": 33,
    "aliases": [],
-   "layers": 31,
+   "layers": 33,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     26
+     28
     ],
     [
      "Overview Card",
@@ -15309,6 +15805,10 @@
      14
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      1
     ],
@@ -15327,14 +15827,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     4
+     6
     ],
     [
      "Overview Card",
@@ -15345,6 +15845,10 @@
     [
      "Overview",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15357,14 +15861,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 42,
+   "direct": 44,
    "aliases": [],
-   "layers": 42,
+   "layers": 44,
    "productLayers": 14,
    "components": [
     [
      "(documentation, not a component)",
-     28
+     30
     ],
     [
      "Jira Annotation",
@@ -15375,6 +15879,10 @@
     [
      "Annotation",
      42
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15387,14 +15895,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Jira Annotation",
@@ -15405,6 +15913,10 @@
     [
      "Annotation",
      15
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15417,14 +15929,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 9,
+   "direct": 11,
    "aliases": [],
-   "layers": 9,
+   "layers": 11,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     6
+     8
     ],
     [
      "Jira Annotation",
@@ -15435,6 +15947,10 @@
     [
      "Annotation",
      9
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15447,14 +15963,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 3,
+   "direct": 5,
    "aliases": [],
-   "layers": 3,
+   "layers": 5,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ],
     [
      "Jira Annotation",
@@ -15465,6 +15981,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15477,14 +15997,14 @@
     "Desktop": 8,
     "Mobile": 8
    },
-   "direct": 3,
+   "direct": 5,
    "aliases": [],
-   "layers": 3,
+   "layers": 5,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ],
     [
      "Jira Annotation",
@@ -15495,6 +16015,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15507,14 +16031,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 3,
+   "direct": 5,
    "aliases": [],
-   "layers": 3,
+   "layers": 5,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ],
     [
      "Jira Annotation",
@@ -15525,6 +16049,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15537,14 +16065,14 @@
     "Desktop": "component/overview/body-padding",
     "Mobile": "component/overview/body-padding"
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Jira Annotation",
@@ -15555,6 +16083,10 @@
     [
      "Annotation",
      15
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15567,14 +16099,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Jira Annotation",
@@ -15585,6 +16117,10 @@
     [
      "Annotation",
      15
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -15596,7 +16132,7 @@
    "values": {
     "Value": "#6F6F6F"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant",
@@ -15604,12 +16140,12 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5356,
+   "layers": 5367,
    "productLayers": 330,
    "components": [
     [
      "(documentation, not a component)",
-     5026
+     5037
     ],
     [
      "Input",
@@ -15624,11 +16160,11 @@
      30
     ],
     [
-     "Avatar",
+     "Form Field",
      24
     ],
     [
-     "Form Field",
+     "Avatar",
      24
     ],
     [
@@ -15648,15 +16184,15 @@
      11
     ],
     [
+     "Search Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
     [
      "Toggle",
-     10
-    ],
-    [
-     "Search Bar",
      10
     ],
     [
@@ -15700,14 +16236,6 @@
      4
     ],
     [
-     "Menu Item",
-     4
-    ],
-    [
-     "Table Row",
-     4
-    ],
-    [
      "Combobox",
      4
     ],
@@ -15716,15 +16244,27 @@
      4
     ],
     [
-     "Content Card",
-     3
+     "Menu Item",
+     4
+    ],
+    [
+     "Table Row",
+     4
     ],
     [
      "Toast",
      3
     ],
     [
+     "Content Card",
+     3
+    ],
+    [
      "Section / Quote",
+     2
+    ],
+    [
+     "Filter Bar",
      2
     ],
     [
@@ -15740,8 +16280,12 @@
      2
     ],
     [
-     "Filter Bar",
-     2
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
+     1
     ],
     [
      "Stat Card",
@@ -15757,14 +16301,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
      1
     ]
    ],
@@ -15811,17 +16347,21 @@
    "values": {
     "Value": "#CE7B80"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -15836,17 +16376,21 @@
    "values": {
     "Value": "#B29257"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -15861,17 +16405,21 @@
    "values": {
     "Value": "#6C9AC6"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -15886,17 +16434,21 @@
    "values": {
     "Value": "#65A584"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -15911,16 +16463,16 @@
    "values": {
     "Value": "#F0D3D5"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "accent-red-container"
    ],
-   "layers": 49,
+   "layers": 52,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     43
+     46
     ],
     [
      "Avatar",
@@ -15953,6 +16505,10 @@
      8
     ],
     [
+     "Figma to Code",
+     3
+    ],
+    [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
     ],
@@ -15963,10 +16519,6 @@
     [
      "🤝 03 · Contribution & Governance",
      2
-    ],
-    [
-     "📖 01 · Getting Started",
-     1
     ]
    ]
   },
@@ -15978,16 +16530,16 @@
    "values": {
     "Value": "#E4C9F9"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "accent-purple-container"
    ],
-   "layers": 59,
+   "layers": 62,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     53
+     56
     ],
     [
      "Avatar",
@@ -16020,15 +16572,15 @@
      8
     ],
     [
+     "Figma to Code",
+     6
+    ],
+    [
      "🤝 03 · Contribution & Governance",
      4
     ],
     [
      "📝 02 · Changelog",
-     3
-    ],
-    [
-     "Figma to Code",
      3
     ],
     [
@@ -16045,16 +16597,16 @@
    "values": {
     "Value": "#CAE6F3"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "accent-blue-container"
    ],
-   "layers": 128,
+   "layers": 131,
    "productLayers": 14,
    "components": [
     [
      "(documentation, not a component)",
-     114
+     117
     ],
     [
      "Overview Card",
@@ -16103,12 +16655,12 @@
      11
     ],
     [
-     "📝 02 · Changelog",
-     5
+     "Figma to Code",
+     7
     ],
     [
-     "Figma to Code",
-     4
+     "📝 02 · Changelog",
+     5
     ]
    ]
   },
@@ -16120,16 +16672,16 @@
    "values": {
     "Value": "#DEDBDA"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "accent-stone-container"
    ],
-   "layers": 69,
+   "layers": 72,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     63
+     66
     ],
     [
      "Avatar",
@@ -16146,16 +16698,16 @@
    ],
    "pages": [
     [
+     "Figma to Code",
+     13
+    ],
+    [
      "Colour",
      11
     ],
     [
      "Avatar",
      11
-    ],
-    [
-     "Figma to Code",
-     10
     ],
     [
      "Overview",
@@ -16188,14 +16740,14 @@
     "Light": "accent/red-soft",
     "Dark": "accent/red-soft"
    },
-   "direct": 48,
+   "direct": 50,
    "aliases": [],
-   "layers": 48,
+   "layers": 50,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     42
+     44
     ],
     [
      "Avatar",
@@ -16240,8 +16792,8 @@
      2
     ],
     [
-     "📖 01 · Getting Started",
-     1
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -16254,14 +16806,14 @@
     "Light": "accent/purple-soft",
     "Dark": "accent/purple-soft"
    },
-   "direct": 58,
+   "direct": 60,
    "aliases": [],
-   "layers": 58,
+   "layers": 60,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     52
+     54
     ],
     [
      "Avatar",
@@ -16294,15 +16846,15 @@
      8
     ],
     [
+     "Figma to Code",
+     5
+    ],
+    [
      "🤝 03 · Contribution & Governance",
      4
     ],
     [
      "📝 02 · Changelog",
-     3
-    ],
-    [
-     "Figma to Code",
      3
     ],
     [
@@ -16320,14 +16872,14 @@
     "Light": "accent/blue-soft",
     "Dark": "accent/blue-soft"
    },
-   "direct": 127,
+   "direct": 129,
    "aliases": [],
-   "layers": 127,
+   "layers": 129,
    "productLayers": 14,
    "components": [
     [
      "(documentation, not a component)",
-     113
+     115
     ],
     [
      "Overview Card",
@@ -16376,12 +16928,12 @@
      10
     ],
     [
-     "📝 02 · Changelog",
-     5
+     "Figma to Code",
+     6
     ],
     [
-     "Figma to Code",
-     4
+     "📝 02 · Changelog",
+     5
     ]
    ]
   },
@@ -16394,14 +16946,14 @@
     "Light": "accent/stone-soft",
     "Dark": "accent/stone-soft"
    },
-   "direct": 68,
+   "direct": 70,
    "aliases": [],
-   "layers": 68,
+   "layers": 70,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     62
+     64
     ],
     [
      "Avatar",
@@ -16418,12 +16970,12 @@
    ],
    "pages": [
     [
-     "Avatar",
-     11
+     "Figma to Code",
+     12
     ],
     [
-     "Figma to Code",
-     10
+     "Avatar",
+     11
     ],
     [
      "Colour",
@@ -16460,14 +17012,14 @@
     "Desktop": 2,
     "Mobile": 0
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     34
+     36
     ],
     [
      "Tab",
@@ -16490,6 +17042,10 @@
     [
      "Zero state",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -16502,14 +17058,14 @@
     "Desktop": 8,
     "Mobile": 0
    },
-   "direct": 39,
+   "direct": 41,
    "aliases": [],
-   "layers": 39,
+   "layers": 41,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     34
+     36
     ],
     [
      "Tab",
@@ -16532,6 +17088,10 @@
     [
      "Zero state",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -16544,16 +17104,16 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 198,
+   "direct": 200,
    "aliases": [
     "ctx/focus"
    ],
-   "layers": 216,
+   "layers": 220,
    "productLayers": 72,
    "components": [
     [
      "(documentation, not a component)",
-     144
+     148
     ],
     [
      "Input",
@@ -16676,14 +17236,14 @@
     "Desktop": 2,
     "Mobile": 2
    },
-   "direct": 141,
+   "direct": 143,
    "aliases": [],
-   "layers": 141,
+   "layers": 143,
    "productLayers": 48,
    "components": [
     [
      "(documentation, not a component)",
-     93
+     95
     ],
     [
      "Input",
@@ -16810,14 +17370,14 @@
     "Desktop": 4,
     "Mobile": 0
    },
-   "direct": 13,
+   "direct": 15,
    "aliases": [],
-   "layers": 13,
+   "layers": 15,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Toast",
@@ -16828,6 +17388,10 @@
     [
      "Toast",
      11
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Radius & Elevation",
@@ -16848,14 +17412,14 @@
     "Desktop": -7,
     "Mobile": 0
    },
-   "direct": 9,
+   "direct": 11,
    "aliases": [],
-   "layers": 9,
+   "layers": 11,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     9
     ],
     [
      "Tooltip",
@@ -16866,6 +17430,10 @@
     [
      "Tooltip",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "🧪 06 · Components: Molecules",
@@ -16882,17 +17450,17 @@
     "Light": "neutral/500",
     "Dark": "neutral/750"
    },
-   "direct": 102,
+   "direct": 104,
    "aliases": [
     "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant"
    ],
-   "layers": 493,
+   "layers": 499,
    "productLayers": 46,
    "components": [
     [
      "(documentation, not a component)",
-     447
+     453
     ],
     [
      "Overview Card",
@@ -16979,14 +17547,14 @@
     "Desktop": 80,
     "Mobile": 80
    },
-   "direct": 10,
+   "direct": 12,
    "aliases": [],
-   "layers": 10,
+   "layers": 12,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     9
+     11
     ],
     [
      "Skeleton",
@@ -16997,6 +17565,10 @@
     [
      "Skeleton",
      10
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -17009,16 +17581,16 @@
     "Light": "neutral/850",
     "Dark": "neutral/200"
    },
-   "direct": 14,
+   "direct": 16,
    "aliases": [
     "ctx/primary-hover"
    ],
-   "layers": 33,
+   "layers": 37,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     21
+     25
     ],
     [
      "Button",
@@ -17045,6 +17617,10 @@
     [
      "Checkbox",
      8
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Slider",
@@ -17069,16 +17645,16 @@
     "Light": "neutral/200",
     "Dark": "neutral/850"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/primary-hover"
    ],
-   "layers": 19,
+   "layers": 23,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     13
+     17
     ],
     [
      "Button",
@@ -17089,6 +17665,10 @@
     [
      "Button",
      18
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "📝 02 · Changelog",
@@ -17105,16 +17685,16 @@
     "Light": "neutral/800",
     "Dark": "neutral/400"
    },
-   "direct": 14,
+   "direct": 16,
    "aliases": [
     "ctx/primary-pressed"
    ],
-   "layers": 20,
+   "layers": 24,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     16
     ],
     [
      "Checkbox",
@@ -17143,6 +17723,10 @@
      6
     ],
     [
+     "Figma to Code",
+     4
+    ],
+    [
      "Slider",
      3
     ],
@@ -17161,16 +17745,16 @@
     "Light": "neutral/400",
     "Dark": "neutral/800"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/primary-pressed"
    ],
-   "layers": 6,
+   "layers": 10,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     4
+     8
     ],
     [
      "Button",
@@ -17181,6 +17765,10 @@
     [
      "Button",
      6
+    ],
+    [
+     "Figma to Code",
+     4
     ]
    ]
   },
@@ -17193,14 +17781,14 @@
     "Default": "primary",
     "Inverted": "inverse-primary"
    },
-   "direct": 90,
+   "direct": 92,
    "aliases": [],
-   "layers": 90,
+   "layers": 92,
    "productLayers": 16,
    "components": [
     [
      "(documentation, not a component)",
-     74
+     76
     ],
     [
      "Button",
@@ -17253,7 +17841,7 @@
      4
     ],
     [
-     "Tone of Voice",
+     "Figma to Code",
      4
     ]
    ]
@@ -17267,14 +17855,14 @@
     "Default": "on-primary",
     "Inverted": "inverse-on-primary"
    },
-   "direct": 337,
+   "direct": 339,
    "aliases": [],
-   "layers": 337,
+   "layers": 339,
    "productLayers": 64,
    "components": [
     [
      "(documentation, not a component)",
-     273
+     275
     ],
     [
      "Button",
@@ -17341,14 +17929,14 @@
     "Default": "primary-hover",
     "Inverted": "inverse-primary-hover"
    },
-   "direct": 19,
+   "direct": 21,
    "aliases": [],
-   "layers": 19,
+   "layers": 21,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     13
+     15
     ],
     [
      "Button",
@@ -17359,6 +17947,10 @@
     [
      "Button",
      18
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "📝 02 · Changelog",
@@ -17375,14 +17967,14 @@
     "Default": "primary-pressed",
     "Inverted": "inverse-primary-pressed"
    },
-   "direct": 6,
+   "direct": 8,
    "aliases": [],
-   "layers": 6,
+   "layers": 8,
    "productLayers": 2,
    "components": [
     [
      "(documentation, not a component)",
-     4
+     6
     ],
     [
      "Button",
@@ -17393,6 +17985,10 @@
     [
      "Button",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -17405,14 +18001,14 @@
     "Default": "outline",
     "Inverted": "inverse-outline"
    },
-   "direct": 117,
+   "direct": 119,
    "aliases": [],
-   "layers": 117,
+   "layers": 119,
    "productLayers": 17,
    "components": [
     [
      "(documentation, not a component)",
-     100
+     102
     ],
     [
      "Button",
@@ -17483,14 +18079,14 @@
     "Default": "focus",
     "Inverted": "inverse-outline"
    },
-   "direct": 18,
+   "direct": 20,
    "aliases": [],
-   "layers": 18,
+   "layers": 20,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     12
+     14
     ],
     [
      "Button",
@@ -17501,6 +18097,10 @@
     [
      "Button",
      18
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -17513,14 +18113,14 @@
     "Default": "surface",
     "Inverted": "inverse-surface"
    },
-   "direct": 274,
+   "direct": 276,
    "aliases": [],
-   "layers": 274,
+   "layers": 276,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     249
+     251
     ],
     [
      "Section / Full Width",
@@ -17611,14 +18211,14 @@
     "Default": "surface-container",
     "Inverted": "inverse-surface"
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     4
+     6
     ],
     [
      "Overview Card",
@@ -17629,6 +18229,10 @@
     [
      "Overview",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -17641,14 +18245,14 @@
     "Default": "on-surface",
     "Inverted": "inverse-on-surface"
    },
-   "direct": 1239,
+   "direct": 1241,
    "aliases": [],
-   "layers": 1239,
+   "layers": 1241,
    "productLayers": 139,
    "components": [
     [
      "(documentation, not a component)",
-     1100
+     1102
     ],
     [
      "Button",
@@ -17763,14 +18367,14 @@
     "Default": "on-surface-variant",
     "Inverted": "inverse-on-surface-variant"
    },
-   "direct": 364,
+   "direct": 366,
    "aliases": [],
-   "layers": 364,
+   "layers": 366,
    "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
-     324
+     326
     ],
     [
      "Overview Card",
@@ -17845,14 +18449,14 @@
     "Default": "outline-variant",
     "Inverted": "inverse-outline-variant"
    },
-   "direct": 55,
+   "direct": 57,
    "aliases": [],
-   "layers": 55,
+   "layers": 57,
    "productLayers": 9,
    "components": [
     [
      "(documentation, not a component)",
-     46
+     48
     ],
     [
      "Overview Card",
@@ -17877,6 +18481,10 @@
      21
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
@@ -17895,17 +18503,21 @@
     "Default": "inverse-surface",
     "Inverted": "surface"
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     5
+     7
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     2
+    ],
     [
      "Design Review — Presentation",
      2
@@ -17929,12 +18541,22 @@
     "Default": "surface",
     "Inverted": "inverse-surface"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [],
-   "layers": 0,
+   "layers": 2,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
   },
   "surface-hover · Semantic": {
    "name": "surface-hover",
@@ -17945,14 +18567,14 @@
     "Light": "neutral/200",
     "Dark": "neutral/850"
    },
-   "direct": 255,
+   "direct": 257,
    "aliases": [],
-   "layers": 255,
+   "layers": 257,
    "productLayers": 54,
    "components": [
     [
      "(documentation, not a component)",
-     201
+     203
     ],
     [
      "Avatar",
@@ -18071,14 +18693,14 @@
     "Light": "neutral/400",
     "Dark": "neutral/800"
    },
-   "direct": 15,
+   "direct": 17,
    "aliases": [],
-   "layers": 15,
+   "layers": 17,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     10
+     12
     ],
     [
      "Checkbox",
@@ -18107,6 +18729,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Colour",
      2
     ]
@@ -18120,20 +18746,24 @@
    "values": {
     "Value": "#2A1617"
    },
-   "direct": 7,
+   "direct": 8,
    "aliases": [],
-   "layers": 7,
+   "layers": 8,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     8
     ]
    ],
    "pages": [
     [
      "Colour",
      7
+    ],
+    [
+     "Figma to Code",
+     1
     ]
    ]
   },
@@ -18145,16 +18775,16 @@
    "values": {
     "Value": "#7A2D31"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-error-container"
    ],
-   "layers": 17,
+   "layers": 20,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     17
+     20
     ]
    ],
    "pages": [
@@ -18168,7 +18798,7 @@
     ],
     [
      "Figma to Code",
-     1
+     4
     ]
    ]
   },
@@ -18180,17 +18810,21 @@
    "values": {
     "Value": "#C15459"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18205,17 +18839,21 @@
    "values": {
     "Value": "#DB9A9E"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18230,16 +18868,16 @@
    "values": {
     "Value": "#E9BBBE"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-surface-error"
    ],
-   "layers": 606,
+   "layers": 609,
    "productLayers": 83,
    "components": [
     [
      "(documentation, not a component)",
-     523
+     526
     ],
     [
      "Checkbox",
@@ -18316,12 +18954,12 @@
      38
     ],
     [
-     "File Uploader",
+     "Figma to Code",
      27
     ],
     [
-     "Figma to Code",
-     24
+     "File Uploader",
+     27
     ],
     [
      "Form Field",
@@ -18337,16 +18975,16 @@
    "values": {
     "Value": "#F4DDDF"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-error-container"
    ],
-   "layers": 17,
+   "layers": 20,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     17
+     20
     ]
    ],
    "pages": [
@@ -18360,7 +18998,7 @@
     ],
     [
      "Figma to Code",
-     1
+     4
     ]
    ]
   },
@@ -18372,17 +19010,21 @@
    "values": {
     "Value": "#FEF8F8"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18397,20 +19039,24 @@
    "values": {
     "Value": "#221A0A"
    },
-   "direct": 7,
+   "direct": 8,
    "aliases": [],
-   "layers": 7,
+   "layers": 8,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     8
     ]
    ],
    "pages": [
     [
      "Colour",
      7
+    ],
+    [
+     "Figma to Code",
+     1
     ]
    ]
   },
@@ -18422,22 +19068,26 @@
    "values": {
     "Value": "#5C4212"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-warning-container"
    ],
-   "layers": 11,
+   "layers": 14,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     14
     ]
    ],
    "pages": [
     [
      "Colour",
      11
+    ],
+    [
+     "Figma to Code",
+     3
     ]
    ]
   },
@@ -18449,17 +19099,21 @@
    "values": {
     "Value": "#98702A"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18474,17 +19128,21 @@
    "values": {
     "Value": "#C3A876"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18499,16 +19157,16 @@
    "values": {
     "Value": "#DAC49B"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-surface-warning"
    ],
-   "layers": 182,
+   "layers": 185,
    "productLayers": 8,
    "components": [
     [
      "(documentation, not a component)",
-     174
+     177
     ],
     [
      "Badge",
@@ -18566,22 +19224,26 @@
    "values": {
     "Value": "#F1E1C2"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-warning-container"
    ],
-   "layers": 11,
+   "layers": 14,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     14
     ]
    ],
    "pages": [
     [
      "Colour",
      11
+    ],
+    [
+     "Figma to Code",
+     3
     ]
    ]
   },
@@ -18593,17 +19255,21 @@
    "values": {
     "Value": "#FFF9ED"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18618,20 +19284,24 @@
    "values": {
     "Value": "#101E17"
    },
-   "direct": 7,
+   "direct": 8,
    "aliases": [],
-   "layers": 7,
+   "layers": 8,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     8
     ]
    ],
    "pages": [
     [
      "Colour",
      7
+    ],
+    [
+     "Figma to Code",
+     1
     ]
    ]
   },
@@ -18643,16 +19313,16 @@
    "values": {
     "Value": "#1B5035"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-success-container"
    ],
-   "layers": 17,
+   "layers": 20,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     17
+     20
     ]
    ],
    "pages": [
@@ -18666,7 +19336,7 @@
     ],
     [
      "Figma to Code",
-     1
+     4
     ]
    ]
   },
@@ -18678,17 +19348,21 @@
    "values": {
     "Value": "#38855D"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18703,17 +19377,21 @@
    "values": {
     "Value": "#87B69B"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18728,16 +19406,16 @@
    "values": {
     "Value": "#AECEBB"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-surface-success"
    ],
-   "layers": 240,
+   "layers": 243,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     228
+     231
     ],
     [
      "Badge",
@@ -18799,16 +19477,16 @@
    "values": {
     "Value": "#D6E6DC"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-success-container"
    ],
-   "layers": 17,
+   "layers": 20,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     17
+     20
     ]
    ],
    "pages": [
@@ -18822,7 +19500,7 @@
     ],
     [
      "Figma to Code",
-     1
+     4
     ]
    ]
   },
@@ -18834,17 +19512,21 @@
    "values": {
     "Value": "#F6FAF7"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18859,20 +19541,24 @@
    "values": {
     "Value": "#121D26"
    },
-   "direct": 7,
+   "direct": 8,
    "aliases": [],
-   "layers": 7,
+   "layers": 8,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     7
+     8
     ]
    ],
    "pages": [
     [
      "Colour",
      7
+    ],
+    [
+     "Figma to Code",
+     1
     ]
    ]
   },
@@ -18884,22 +19570,26 @@
    "values": {
     "Value": "#1E496E"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-info-container"
    ],
-   "layers": 11,
+   "layers": 14,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     14
     ]
    ],
    "pages": [
     [
      "Colour",
      11
+    ],
+    [
+     "Figma to Code",
+     3
     ]
    ]
   },
@@ -18911,17 +19601,21 @@
    "values": {
     "Value": "#427BB1"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18936,17 +19630,21 @@
    "values": {
     "Value": "#8EAFD0"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -18961,16 +19659,16 @@
    "values": {
     "Value": "#B3C9DF"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-surface-info"
    ],
-   "layers": 279,
+   "layers": 282,
    "productLayers": 14,
    "components": [
     [
      "(documentation, not a component)",
-     265
+     268
     ],
     [
      "Jira Annotation",
@@ -19015,7 +19713,7 @@
      9
     ],
     [
-     "Tone of Voice",
+     "Figma to Code",
      3
     ]
    ]
@@ -19028,22 +19726,26 @@
    "values": {
     "Value": "#D9E4EE"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [
     "on-info-container"
    ],
-   "layers": 11,
+   "layers": 14,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     14
     ]
    ],
    "pages": [
     [
      "Colour",
      11
+    ],
+    [
+     "Figma to Code",
+     3
     ]
    ]
   },
@@ -19055,17 +19757,21 @@
    "values": {
     "Value": "#F7FAFC"
    },
-   "direct": 1,
+   "direct": 2,
    "aliases": [],
-   "layers": 1,
+   "layers": 2,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1
+     2
     ]
    ],
    "pages": [
+    [
+     "Figma to Code",
+     1
+    ],
     [
      "Colour",
      1
@@ -19081,20 +19787,24 @@
     "Light": "brand/white",
     "Dark": "brand/white"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     8
+     10
     ]
    ],
    "pages": [
     [
      "Colour",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19107,14 +19817,14 @@
     "Light": "error/30",
     "Dark": "error/90"
    },
-   "direct": 16,
+   "direct": 18,
    "aliases": [],
-   "layers": 16,
+   "layers": 18,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ]
    ],
    "pages": [
@@ -19128,7 +19838,7 @@
     ],
     [
      "Figma to Code",
-     1
+     3
     ]
    ]
   },
@@ -19141,20 +19851,24 @@
     "Light": "brand/white",
     "Dark": "brand/white"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     8
+     10
     ]
    ],
    "pages": [
     [
      "Colour",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19166,6 +19880,36 @@
    "values": {
     "Light": "warning/30",
     "Dark": "warning/90"
+   },
+   "direct": 12,
+   "aliases": [],
+   "layers": 12,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     12
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
+     10
+    ],
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
+  },
+  "on-success · Semantic": {
+   "name": "on-success",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-success",
+   "values": {
+    "Light": "brand/white",
+    "Dark": "brand/white"
    },
    "direct": 10,
    "aliases": [],
@@ -19180,33 +19924,11 @@
    "pages": [
     [
      "Colour",
-     10
-    ]
-   ]
-  },
-  "on-success · Semantic": {
-   "name": "on-success",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-success",
-   "values": {
-    "Light": "brand/white",
-    "Dark": "brand/white"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
      8
-    ]
-   ],
-   "pages": [
+    ],
     [
-     "Colour",
-     8
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19219,14 +19941,14 @@
     "Light": "success/30",
     "Dark": "success/90"
    },
-   "direct": 16,
+   "direct": 18,
    "aliases": [],
-   "layers": 16,
+   "layers": 18,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ]
    ],
    "pages": [
@@ -19240,7 +19962,7 @@
     ],
     [
      "Figma to Code",
-     1
+     3
     ]
    ]
   },
@@ -19252,32 +19974,6 @@
    "values": {
     "Light": "brand/white",
     "Dark": "brand/white"
-   },
-   "direct": 8,
-   "aliases": [],
-   "layers": 8,
-   "productLayers": 0,
-   "components": [
-    [
-     "(documentation, not a component)",
-     8
-    ]
-   ],
-   "pages": [
-    [
-     "Colour",
-     8
-    ]
-   ]
-  },
-  "on-info-container · Semantic": {
-   "name": "on-info-container",
-   "collection": "Semantic",
-   "type": "COLOR",
-   "code": "--on-info-container",
-   "values": {
-    "Light": "info/30",
-    "Dark": "info/90"
    },
    "direct": 10,
    "aliases": [],
@@ -19292,7 +19988,41 @@
    "pages": [
     [
      "Colour",
+     8
+    ],
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
+  },
+  "on-info-container · Semantic": {
+   "name": "on-info-container",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--on-info-container",
+   "values": {
+    "Light": "info/30",
+    "Dark": "info/90"
+   },
+   "direct": 12,
+   "aliases": [],
+   "layers": 12,
+   "productLayers": 0,
+   "components": [
+    [
+     "(documentation, not a component)",
+     12
+    ]
+   ],
+   "pages": [
+    [
+     "Colour",
      10
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19305,14 +20035,14 @@
     "Light": "error/40",
     "Dark": "error/40"
    },
-   "direct": 16,
+   "direct": 18,
    "aliases": [],
-   "layers": 16,
+   "layers": 18,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     16
+     18
     ]
    ],
    "pages": [
@@ -19323,6 +20053,10 @@
     [
      "Design Review — Presentation",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Proposals",
@@ -19343,20 +20077,24 @@
     "Light": "warning/40",
     "Dark": "warning/40"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     8
+     10
     ]
    ],
    "pages": [
     [
      "Colour",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19369,20 +20107,24 @@
     "Light": "success/40",
     "Dark": "success/40"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     8
+     10
     ]
    ],
    "pages": [
     [
      "Colour",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19395,20 +20137,24 @@
     "Light": "info/40",
     "Dark": "info/40"
    },
-   "direct": 8,
+   "direct": 10,
    "aliases": [],
-   "layers": 8,
+   "layers": 10,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     8
+     10
     ]
    ],
    "pages": [
     [
      "Colour",
      8
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -19421,16 +20167,16 @@
     "Default": 13,
     "Text 200%": 26
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/caption"
    ],
-   "layers": 3104,
+   "layers": 3108,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     3039
+     3043
     ],
     [
      "Input",
@@ -19497,17 +20243,17 @@
     "Default": 14,
     "Text 200%": 28
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/footnote",
     "font-size/label"
    ],
-   "layers": 2892,
+   "layers": 2898,
    "productLayers": 178,
    "components": [
     [
      "(documentation, not a component)",
-     2714
+     2720
     ],
     [
      "Checkbox",
@@ -19546,11 +20292,11 @@
      5
     ],
     [
-     "Footer",
+     "Avatar",
      4
     ],
     [
-     "Avatar",
+     "Footer",
      4
     ],
     [
@@ -19626,16 +20372,16 @@
     "Default": 15,
     "Text 200%": 30
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/body-sm"
    ],
-   "layers": 1460,
+   "layers": 1464,
    "productLayers": 62,
    "components": [
     [
      "(documentation, not a component)",
-     1398
+     1402
     ],
     [
      "Overview Card",
@@ -19708,12 +20454,12 @@
      69
     ],
     [
-     "📝 02 · Changelog",
-     61
+     "Figma to Code",
+     63
     ],
     [
-     "Figma to Code",
-     59
+     "📝 02 · Changelog",
+     61
     ],
     [
      "Group Cards",
@@ -19734,18 +20480,18 @@
     "Default": 16,
     "Text 200%": 32
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/body",
     "font-size/button",
     "font-size/h7"
    ],
-   "layers": 2946,
+   "layers": 2954,
    "productLayers": 323,
    "components": [
     [
      "(documentation, not a component)",
-     2623
+     2631
     ],
     [
      "Button",
@@ -19936,16 +20682,16 @@
     "Default": 17,
     "Text 200%": 34
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/button"
    ],
-   "layers": 849,
+   "layers": 853,
    "productLayers": 136,
    "components": [
     [
      "(documentation, not a component)",
-     713
+     717
     ],
     [
      "Button",
@@ -20068,17 +20814,17 @@
     "Default": 18,
     "Text 200%": 36
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/body-lg",
     "font-size/h6"
    ],
-   "layers": 478,
+   "layers": 484,
    "productLayers": 45,
    "components": [
     [
      "(documentation, not a component)",
-     433
+     439
     ],
     [
      "Search Bar",
@@ -20105,12 +20851,24 @@
      3
     ],
     [
+     "Accordion Item",
+     2
+    ],
+    [
      "Section / Quote",
      2
     ],
     [
-     "Accordion Item",
-     2
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Filter Bar",
+     1
     ],
     [
      "Key Stakeholders Card",
@@ -20131,28 +20889,16 @@
     [
      "Cookie Banner",
      1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Filter Bar",
-     1
     ]
    ],
    "pages": [
     [
-     "🗂️ 10 · Templates & Presentation Layouts",
-     43
+     "Figma to Code",
+     47
     ],
     [
-     "Figma to Code",
-     41
+     "🗂️ 10 · Templates & Presentation Layouts",
+     43
     ],
     [
      "Search Bar",
@@ -20167,11 +20913,11 @@
      29
     ],
     [
-     "File Uploader",
+     "📝 02 · Changelog",
      26
     ],
     [
-     "📝 02 · Changelog",
+     "File Uploader",
      26
     ],
     [
@@ -20189,16 +20935,16 @@
     "Default": 20,
     "Text 200%": 40
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h5"
    ],
-   "layers": 628,
+   "layers": 632,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     603
+     607
     ],
     [
      "Section / Columns",
@@ -20273,16 +21019,16 @@
     "Default": 22,
     "Text 200%": 44
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h4"
    ],
-   "layers": 338,
+   "layers": 342,
    "productLayers": 19,
    "components": [
     [
      "(documentation, not a component)",
-     319
+     323
     ],
     [
      "Accordion Item",
@@ -20331,12 +21077,12 @@
      40
     ],
     [
-     "📝 02 · Changelog",
-     33
+     "Figma to Code",
+     36
     ],
     [
-     "Figma to Code",
-     32
+     "📝 02 · Changelog",
+     33
     ],
     [
      "Accordion Item",
@@ -20365,16 +21111,16 @@
     "Default": 24,
     "Text 200%": 48
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h4"
    ],
-   "layers": 338,
+   "layers": 342,
    "productLayers": 19,
    "components": [
     [
      "(documentation, not a component)",
-     319
+     323
     ],
     [
      "Accordion Item",
@@ -20423,12 +21169,12 @@
      40
     ],
     [
-     "📝 02 · Changelog",
-     33
+     "Figma to Code",
+     36
     ],
     [
-     "Figma to Code",
-     32
+     "📝 02 · Changelog",
+     33
     ],
     [
      "Accordion Item",
@@ -20457,22 +21203,22 @@
     "Default": 28,
     "Text 200%": 56
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h3"
    ],
-   "layers": 9,
+   "layers": 13,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     9
+     13
     ]
    ],
    "pages": [
     [
      "Figma to Code",
-     4
+     8
     ],
     [
      "Design Review — Proposals",
@@ -20497,17 +21243,17 @@
     "Default": 32,
     "Text 200%": 64
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h2",
     "font-size/h3"
    ],
-   "layers": 189,
+   "layers": 195,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     179
+     185
     ],
     [
      "Section / Full Width",
@@ -20544,6 +21290,10 @@
      11
     ],
     [
+     "Figma to Code",
+     10
+    ],
+    [
      "Design Review — Proposals",
      9
     ],
@@ -20553,10 +21303,6 @@
     ],
     [
      "Page rhythm",
-     9
-    ],
-    [
-     "Full Width · Large media examples",
      9
     ]
    ]
@@ -20570,17 +21316,17 @@
     "Default": 36,
     "Text 200%": 72
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h1",
     "font-size/stat"
    ],
-   "layers": 136,
+   "layers": 142,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     135
+     141
     ],
     [
      "Stat Card",
@@ -20605,6 +21351,10 @@
      8
     ],
     [
+     "Figma to Code",
+     6
+    ],
+    [
      "Dashboard shell",
      6
     ],
@@ -20614,10 +21364,6 @@
     ],
     [
      "Radius & Elevation",
-     1
-    ],
-    [
-     "🧪 06 · Components: Molecules",
      1
     ]
    ]
@@ -20631,16 +21377,16 @@
     "Default": 40,
     "Text 200%": 80
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h2"
    ],
-   "layers": 180,
+   "layers": 184,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     170
+     174
     ],
     [
      "Section / Full Width",
@@ -20703,16 +21449,16 @@
     "Default": 42,
     "Text 200%": 84
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/display"
    ],
-   "layers": 86,
+   "layers": 90,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     83
+     87
     ],
     [
      "Section / Header",
@@ -20745,15 +21491,15 @@
      7
     ],
     [
+     "Figma to Code",
+     5
+    ],
+    [
      "Section / Quote",
      5
     ],
     [
      "📖 01 · Getting Started",
-     1
-    ],
-    [
-     "📝 02 · Changelog",
      1
     ]
    ]
@@ -20767,16 +21513,16 @@
     "Default": 44,
     "Text 200%": 88
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/stat"
    ],
-   "layers": 118,
+   "layers": 122,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     117
+     121
     ],
     [
      "Stat Card",
@@ -20805,15 +21551,15 @@
      6
     ],
     [
+     "Figma to Code",
+     4
+    ],
+    [
      "📖 01 · Getting Started",
      3
     ],
     [
      "Radius & Elevation",
-     1
-    ],
-    [
-     "🧪 06 · Components: Molecules",
      1
     ]
    ]
@@ -20827,16 +21573,16 @@
     "Default": 48,
     "Text 200%": 96
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/h1"
    ],
-   "layers": 18,
+   "layers": 22,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     18
+     22
     ]
    ],
    "pages": [
@@ -20847,6 +21593,10 @@
     [
      "Design Review — Presentation",
      9
+    ],
+    [
+     "Figma to Code",
+     4
     ]
    ]
   },
@@ -20859,16 +21609,16 @@
     "Default": 56,
     "Text 200%": 112
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "font-size/display"
    ],
-   "layers": 86,
+   "layers": 90,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     83
+     87
     ],
     [
      "Section / Header",
@@ -20901,15 +21651,15 @@
      7
     ],
     [
+     "Figma to Code",
+     5
+    ],
+    [
      "Section / Quote",
      5
     ],
     [
      "📖 01 · Getting Started",
-     1
-    ],
-    [
-     "📝 02 · Changelog",
      1
     ]
    ]
@@ -20923,14 +21673,14 @@
     "Desktop": "type-size/48",
     "Mobile": "type-size/36"
    },
-   "direct": 18,
+   "direct": 20,
    "aliases": [],
-   "layers": 18,
+   "layers": 20,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     18
+     20
     ]
    ],
    "pages": [
@@ -20941,6 +21691,10 @@
     [
      "Design Review — Presentation",
      9
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -20953,20 +21707,20 @@
     "Desktop": "type-size/32",
     "Mobile": "type-size/28"
    },
-   "direct": 9,
+   "direct": 11,
    "aliases": [],
-   "layers": 9,
+   "layers": 11,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     9
+     11
     ]
    ],
    "pages": [
     [
      "Figma to Code",
-     4
+     6
     ],
     [
      "Design Review — Proposals",
@@ -20991,14 +21745,14 @@
     "Desktop": "type-size/18",
     "Mobile": "type-size/18"
    },
-   "direct": 191,
+   "direct": 193,
    "aliases": [],
-   "layers": 191,
+   "layers": 193,
    "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
-     171
+     173
     ],
     [
      "File Uploader",
@@ -21040,7 +21794,7 @@
    "pages": [
     [
      "Figma to Code",
-     40
+     42
     ],
     [
      "🗂️ 10 · Templates & Presentation Layouts",
@@ -21081,12 +21835,22 @@
     "Desktop": "type-size/16",
     "Mobile": "type-size/16"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [],
-   "layers": 0,
+   "layers": 2,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
   },
   "inverse-surface-hover · Semantic": {
    "name": "inverse-surface-hover",
@@ -21097,14 +21861,14 @@
     "Light": "neutral/850",
     "Dark": "neutral/200"
    },
-   "direct": 3,
+   "direct": 5,
    "aliases": [],
-   "layers": 3,
+   "layers": 5,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ],
     [
      "Side Nav Item",
@@ -21115,6 +21879,10 @@
     [
      "Side Nav Item",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -21127,14 +21895,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 45,
+   "direct": 47,
    "aliases": [],
-   "layers": 45,
+   "layers": 47,
    "productLayers": 7,
    "components": [
     [
      "(documentation, not a component)",
-     38
+     40
     ],
     [
      "Overview Card",
@@ -21159,6 +21927,10 @@
      20
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
@@ -21177,14 +21949,14 @@
     "Desktop": 225,
     "Mobile": 148
    },
-   "direct": 55,
+   "direct": 57,
    "aliases": [],
-   "layers": 55,
+   "layers": 57,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     52
+     54
     ],
     [
      "Content Card",
@@ -21203,6 +21975,10 @@
     [
      "Filter Bar",
      6
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -21215,14 +21991,14 @@
     "Desktop": 160,
     "Mobile": 120
    },
-   "direct": 48,
+   "direct": 50,
    "aliases": [],
-   "layers": 48,
+   "layers": 50,
    "productLayers": 6,
    "components": [
     [
      "(documentation, not a component)",
-     42
+     44
     ],
     [
      "Logo Strip",
@@ -21237,6 +22013,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      18
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -21249,14 +22029,14 @@
     "Desktop": 47,
     "Mobile": 47
    },
-   "direct": 133,
+   "direct": 135,
    "aliases": [],
-   "layers": 133,
+   "layers": 135,
    "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
-     113
+     115
     ],
     [
      "Input",
@@ -21293,11 +22073,11 @@
      6
     ],
     [
-     "Radius & Elevation",
-     2
+     "Figma to Code",
+     3
     ],
     [
-     "Tone of Voice",
+     "Radius & Elevation",
      2
     ]
    ]
@@ -21311,14 +22091,14 @@
     "Desktop": 320,
     "Mobile": 320
    },
-   "direct": 31,
+   "direct": 33,
    "aliases": [],
-   "layers": 31,
+   "layers": 33,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     28
+     30
     ],
     [
      "Section / Full Width",
@@ -21345,6 +22125,10 @@
     [
      "🗂️ 10 · Templates & Presentation Layouts",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -21357,14 +22141,14 @@
     "Desktop": 360,
     "Mobile": 360
    },
-   "direct": 18,
+   "direct": 20,
    "aliases": [],
-   "layers": 18,
+   "layers": 20,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     15
+     17
     ],
     [
      "Section / Full Width",
@@ -21379,6 +22163,10 @@
     [
      "Section / Full Width",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Presentation",
@@ -21407,14 +22195,14 @@
     "Desktop": 5,
     "Mobile": 5
    },
-   "direct": 57,
+   "direct": 59,
    "aliases": [],
-   "layers": 57,
+   "layers": 59,
    "productLayers": 5,
    "components": [
     [
      "(documentation, not a component)",
-     52
+     54
     ],
     [
      "Alert",
@@ -21435,6 +22223,10 @@
      17
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Tone of Voice",
      2
     ],
@@ -21453,14 +22245,14 @@
     "Default": "inverse-surface",
     "Inverted": "surface"
    },
-   "direct": 27,
+   "direct": 29,
    "aliases": [],
-   "layers": 27,
+   "layers": 29,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     26
+     28
     ],
     [
      "Footer",
@@ -21475,6 +22267,10 @@
     [
      "Footer",
      10
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Presentation",
@@ -21499,12 +22295,22 @@
     "Default": "inverse-on-surface",
     "Inverted": "on-surface"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [],
-   "layers": 0,
+   "layers": 2,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
   },
   "ctx/inverse-on-surface-variant · Context": {
    "name": "ctx/inverse-on-surface-variant",
@@ -21515,14 +22321,14 @@
     "Default": "inverse-on-surface-variant",
     "Inverted": "on-surface-variant"
    },
-   "direct": 27,
+   "direct": 29,
    "aliases": [],
-   "layers": 27,
+   "layers": 29,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     26
+     28
     ],
     [
      "Footer",
@@ -21537,6 +22343,10 @@
     [
      "Footer",
      10
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Design Review — Presentation",
@@ -21561,16 +22371,16 @@
     "Light": "gradient-stop/team-1",
     "Dark": "gradient-stop/team-1"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-1"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -21593,6 +22403,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -21609,16 +22423,16 @@
     "Light": "gradient-stop/team-1",
     "Dark": "gradient-stop/team-1"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-1"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -21641,6 +22455,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -21657,14 +22475,14 @@
     "Default": "heading-stop-1",
     "Inverted": "inverse-heading-stop-1"
    },
-   "direct": 60,
+   "direct": 62,
    "aliases": [],
-   "layers": 60,
+   "layers": 62,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     58
     ],
     [
      "Section / Header",
@@ -21691,6 +22509,10 @@
     [
      "Page rhythm",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -21702,18 +22524,18 @@
    "values": {
     "Value": "#A044D1"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-2",
     "heading-stop-2",
     "inverse-heading-stop-2"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -21732,6 +22554,10 @@
     [
      "Section / Header",
      15
+    ],
+    [
+     "Figma to Code",
+     7
     ],
     [
      "Section / Let's Connect",
@@ -21752,16 +22578,16 @@
     "Light": "gradient-stop/heading-stop-2",
     "Dark": "gradient-stop/team-2"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-2"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -21784,6 +22610,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -21800,16 +22630,16 @@
     "Light": "gradient-stop/team-2",
     "Dark": "gradient-stop/heading-stop-2"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-2"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -21832,6 +22662,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -21848,14 +22682,14 @@
     "Default": "heading-stop-2",
     "Inverted": "inverse-heading-stop-2"
    },
-   "direct": 60,
+   "direct": 62,
    "aliases": [],
-   "layers": 60,
+   "layers": 62,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     58
     ],
     [
      "Section / Header",
@@ -21882,6 +22716,10 @@
     [
      "Page rhythm",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -21893,18 +22731,18 @@
    "values": {
     "Value": "#147C9F"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-3",
     "heading-stop-3",
     "inverse-heading-stop-3"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -21923,6 +22761,10 @@
     [
      "Section / Header",
      15
+    ],
+    [
+     "Figma to Code",
+     7
     ],
     [
      "Section / Let's Connect",
@@ -21943,16 +22785,16 @@
     "Light": "gradient-stop/heading-stop-3",
     "Dark": "gradient-stop/team-3"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-3"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -21975,6 +22817,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -21991,16 +22837,16 @@
     "Light": "gradient-stop/team-3",
     "Dark": "gradient-stop/heading-stop-3"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-3"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -22023,6 +22869,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -22039,14 +22889,14 @@
     "Default": "heading-stop-3",
     "Inverted": "inverse-heading-stop-3"
    },
-   "direct": 60,
+   "direct": 62,
    "aliases": [],
-   "layers": 60,
+   "layers": 62,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     58
     ],
     [
      "Section / Header",
@@ -22073,6 +22923,10 @@
     [
      "Page rhythm",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -22084,18 +22938,18 @@
    "values": {
     "Value": "#827670"
    },
-   "direct": 0,
+   "direct": 1,
    "aliases": [
     "ctx/heading-stop-4",
     "heading-stop-4",
     "inverse-heading-stop-4"
    ],
-   "layers": 60,
+   "layers": 67,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     63
     ],
     [
      "Section / Header",
@@ -22114,6 +22968,10 @@
     [
      "Section / Header",
      15
+    ],
+    [
+     "Figma to Code",
+     7
     ],
     [
      "Section / Let's Connect",
@@ -22134,16 +22992,16 @@
     "Light": "gradient-stop/heading-stop-4",
     "Dark": "gradient-stop/team-4"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-4"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -22166,6 +23024,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -22182,16 +23044,16 @@
     "Light": "gradient-stop/team-4",
     "Dark": "gradient-stop/heading-stop-4"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [
     "ctx/heading-stop-4"
    ],
-   "layers": 60,
+   "layers": 64,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     60
     ],
     [
      "Section / Header",
@@ -22214,6 +23076,10 @@
     [
      "Section / Let's Connect",
      5
+    ],
+    [
+     "Figma to Code",
+     4
     ],
     [
      "Page rhythm",
@@ -22230,14 +23096,14 @@
     "Default": "heading-stop-4",
     "Inverted": "inverse-heading-stop-4"
    },
-   "direct": 60,
+   "direct": 62,
    "aliases": [],
-   "layers": 60,
+   "layers": 62,
    "productLayers": 4,
    "components": [
     [
      "(documentation, not a component)",
-     56
+     58
     ],
     [
      "Section / Header",
@@ -22264,6 +23130,10 @@
     [
      "Page rhythm",
      4
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -22276,12 +23146,22 @@
     "Light": "False",
     "Dark": "True"
    },
-   "direct": 0,
+   "direct": 2,
    "aliases": [],
-   "layers": 0,
+   "layers": 2,
    "productLayers": 0,
-   "components": [],
-   "pages": []
+   "components": [
+    [
+     "(documentation, not a component)",
+     2
+    ]
+   ],
+   "pages": [
+    [
+     "Figma to Code",
+     2
+    ]
+   ]
   },
   "space/fixed-4 · Dimension": {
    "name": "space/fixed-4",
@@ -22292,14 +23172,14 @@
     "Desktop": 4,
     "Mobile": 4
    },
-   "direct": 21,
+   "direct": 23,
    "aliases": [],
-   "layers": 21,
+   "layers": 23,
    "productLayers": 3,
    "components": [
     [
      "(documentation, not a component)",
-     18
+     20
     ],
     [
      "Breadcrumb Item",
@@ -22332,6 +23212,10 @@
      3
     ],
     [
+     "Figma to Code",
+     2
+    ],
+    [
      "Design Review — Proposals",
      2
     ],
@@ -22350,14 +23234,14 @@
     "Desktop": 6,
     "Mobile": 6
    },
-   "direct": 273,
+   "direct": 275,
    "aliases": [],
-   "layers": 273,
+   "layers": 275,
    "productLayers": 50,
    "components": [
     [
      "(documentation, not a component)",
-     223
+     225
     ],
     [
      "Checkbox",
@@ -22416,14 +23300,14 @@
     "Desktop": 12,
     "Mobile": 12
    },
-   "direct": 87,
+   "direct": 89,
    "aliases": [],
-   "layers": 87,
+   "layers": 89,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     75
+     77
     ],
     [
      "Side Nav Item",
@@ -22490,14 +23374,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 31,
+   "direct": 33,
    "aliases": [],
-   "layers": 31,
+   "layers": 33,
    "productLayers": 13,
    "components": [
     [
      "(documentation, not a component)",
-     18
+     20
     ],
     [
      ".Slider / In use demo",
@@ -22532,6 +23416,10 @@
     [
      "Annotation",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -22544,14 +23432,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 100,
+   "direct": 102,
    "aliases": [],
-   "layers": 100,
+   "layers": 102,
    "productLayers": 12,
    "components": [
     [
      "(documentation, not a component)",
-     88
+     90
     ],
     [
      "Table",
@@ -22614,24 +23502,28 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 3,
    "components": [
     [
-     ".Slider / In use demo",
-     3
+     "(documentation, not a component)",
+     4
     ],
     [
-     "(documentation, not a component)",
-     2
+     ".Slider / In use demo",
+     3
     ]
    ],
    "pages": [
     [
      "Slider",
      5
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -22644,14 +23536,14 @@
     "Desktop": 144,
     "Mobile": 144
    },
-   "direct": 3,
+   "direct": 5,
    "aliases": [],
-   "layers": 3,
+   "layers": 5,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     2
+     4
     ],
     [
      "File Uploader",
@@ -22662,6 +23554,10 @@
     [
      "File Uploader",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ]
    ]
   },
@@ -22674,17 +23570,17 @@
     "Light": "neutral/800",
     "Dark": "neutral/500"
    },
-   "direct": 5,
+   "direct": 7,
    "aliases": [],
-   "layers": 5,
+   "layers": 7,
    "productLayers": 3,
    "components": [
     [
-     "Input",
-     2
+     "(documentation, not a component)",
+     4
     ],
     [
-     "(documentation, not a component)",
+     "Input",
      2
     ],
     [
@@ -22696,6 +23592,10 @@
     [
      "Select",
      3
+    ],
+    [
+     "Figma to Code",
+     2
     ],
     [
      "Input",

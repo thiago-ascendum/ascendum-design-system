@@ -2,7 +2,7 @@
 
 When someone publishes the Figma library, this opens a pull request with the changes. Nobody clicks the Send to code button.
 
-**Nothing here is deployed.** The receiver is not hosted, no webhook exists, and no secrets are set. It also cannot work on the Organization plan. See below.
+**Nothing here is deployed.** The receiver is not hosted, no webhook exists, and no secrets are set. See [the release checks](cloud.md) for the Organization plan.
 
 ## The pieces
 
@@ -30,8 +30,7 @@ The Send to code button keeps working as before.
 
 **Figma**
 
-- The Enterprise plan. The REST API for variables is not available on lower plans.
-- A token with `file_variables:read`, from a person with a Full seat. The same token also needs `file_content:read`.
+- Team-managed read access to the document with `file_content:read`. The publish route reads visible values from bound samples.
 
 **A place to host the receiver**
 
@@ -86,7 +85,7 @@ Figma sends a `PING` when the webhook is created. The receiver answers 200.
 node --test automation/receiver/*.test.mjs
 ```
 
-**The workflow**, once it is on `main`. Open Actions, choose "Figma library published", then Run workflow. Or:
+**Optional Enterprise diagnostic only** uses the direct Variables API via manual dispatch. Or:
 
 ```bash
 gh workflow run figma-publish.yml
@@ -120,23 +119,11 @@ curl -i -X POST https://<receiver-host>/figma \
 | 500 | A receiver setting is missing |
 | 502 | GitHub refused or did not answer. `githubStatus` says why. |
 
-## Today, on the Organization plan
+## Activation
 
-Figma answers 403 when the variables are read. The reader exits with code 3. The workflow ends successfully, changes nothing, and writes this in the job summary:
-
-> Figma plan does not allow reading variables through REST. Nothing was changed. Use the Send to code button.
-
-Any other error makes the run fail.
-
-## Switch it on when the plan changes
-
-- [ ] The library file is in the Enterprise organization.
-- [ ] A person with a Full seat creates the Figma token.
-- [ ] `FIGMA_TOKEN` and `FIGMA_FILE_KEY` are set in GitHub.
-- [ ] Run the workflow by hand. Review the first pull request with care: the REST reader and the plugin do not describe the file in exactly the same way. Read "Limits of the REST reader" below first; text styles are the main risk.
-- [ ] Host the receiver and set its four settings.
-- [ ] Create the webhook. Check that the ping got a 200.
-- [ ] Publish a small library change. Check that one pull request appears.
+- [ ] Complete independent review and install the workflow on the default branch.
+- [ ] Set the file connection, host the receiver, register the webhook and verify PING.
+- [ ] After team authorization, publish one test change. Confirm a single review, compare generated values, verify checks and inspect the site after approval.
 
 ## Limits
 
@@ -146,8 +133,8 @@ Any other error makes the run fail.
 - **A first pull request with no real change is possible.** `main` may hold a snapshot made by the plugin. The REST reader does not describe everything the same way.
 - **Older pull requests stay open.** A newer publish opens a new one. Close the old one.
 - **The receiver trusts the passcode.** Anyone who has it can start the workflow. They cannot choose what goes into the pull request: the workflow reads Figma itself. Rotate the passcode if it leaks.
-- **The workflow reads the file as it is now.** Unpublished changes in the file are included. Review the pull request.
-- **A failed dispatch.** The receiver answers 502. Figma retries a few times, then gives up. Run the workflow by hand.
+- **Review the snapshot.** The workflow rejects a file modified after the event. The timestamp cannot prove the exact scope of a partial publish.
+- **A failed dispatch.** The receiver answers 502. Figma retries a few times, then gives up. Investigate and redeliver the verified event.
 
 ## Limits of the REST reader
 
@@ -156,7 +143,7 @@ The REST API does not give everything the plugin reads. These limits come from F
 - **Text style values are read from the layers that use the style.** The API has no direct list of style definitions. When all layers agree, that value is used. When they differ only because the field is bound to one shared variable (Desktop and Mobile sizes), the value comes from that variable's default mode, as the plugin reports it. Any other disagreement stops the run: the reader never picks one. So an override shared by every layer of a style can look like a change of the style.
 - **A deleted style looks the same as an unused one.** Both are missing from the answer, so the reader keeps them from the snapshot in Git. Removing a style has to be sent with the plugin.
 - **Letter spacing has no unit in REST.** It arrives in pixels. The reader keeps the unit already in Git only when it explains the spacing of every layer at its own size; otherwise it writes what the layers show. A style seen at one size only can change from a percentage to the same number of pixels without it showing. Line height does carry its unit, so a change of unit there always shows.
-- **The variables part has never run against Figma.** It is tested with a file built from the plugin snapshot, in the shape Figma documents. The first real run needs a careful look.
-- **The version is the latest one of the file,** which can be newer than what was published if someone kept editing.
+- **The publication route uses samples.** Structural changes require updating the sample map. See cloud.md.
+- **The manual diagnostic** uses the current document and requires separate Variables API access.
 
 The snapshot says which styles were read from layers (`meta.restInferred`) and which were kept from Git (`meta.restCarried`). When a publish changes text styles, or removes anything, use the Send to code button.
