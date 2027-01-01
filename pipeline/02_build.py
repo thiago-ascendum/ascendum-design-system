@@ -25,7 +25,7 @@ layers = S["layers"]
 _ign = [p.lower() for p in GOV["ignoredPages"]]
 # out of scope: internal and deprecated pages, and artwork that is used as supplied (governance: artwork)
 _artp = [p.lower() for p in GOV.get("artworkPages", [])]
-layers = [L for L in layers if not any(p in L["page"].lower() for p in _ign) and not L.get("art") and not (L.get("component") or "").lower().startswith(("icon/", "logo", "ascendum logo", "ascedum icon")) and not any(L["page"].lower().endswith(p) for p in _artp)]
+layers = [L for L in layers if not any(p in L["page"].lower() for p in _ign) and not L.get("art") and (L.get("component") == "Logo Strip" or not (L.get("component") or "").lower().startswith(("icon/", "logo", "ascendum logo", "ascedum icon"))) and not any(L["page"].lower().endswith(p) for p in _artp)]
 S["components"] = [c for c in S["components"] if not any(p in c["page"].lower() for p in _ign)]
 ignored = [p.lower() for p in GOV["ignoredPages"]]
 
@@ -259,14 +259,50 @@ _ref = tuple(GOV.get("referenceOnly", []))
 unused = [v for v in local.values() if not uses.get(v["id"]) and not alias_users.get(v["id"]) and not v["name"].startswith(_ref)]
 unused_ids = {v["id"] for v in unused}
 doc_only = [v for v in local.values() if v["id"] not in unused_ids and not v["name"].startswith(_ref) and impact(v["id"])["productLayers"] == 0]
-ug = collections.Counter(v["name"].split("/")[0] for v in unused)
-dg = collections.Counter(v["name"].split("/")[0] for v in doc_only)
-add("unused-token", "warn", "Every token is used by a component", len(unused) + len(doc_only),
-    f"Of {len(local)} tokens, {len(unused)} are bound by nothing at all, and {len(doc_only)} more are used only by "
-    "their own swatch on a documentation page, never by a component.",
-    ["bound by nothing, by group: " + ", ".join(top(ug, 12)), "names: " + ", ".join(sorted(v["name"] for v in unused)),
-     "documentation-only, by group: " + ", ".join(top(dg, 12)), "names: " + ", ".join(sorted(v["name"] for v in doc_only)[:60])],
-    gary=[6, 7], fix="Delete, or record why it is kept (for example: reference-only values behind a gradient style).")
+# Keep the Figma-only count visible. Trace references outside the component
+# graph before calling a token orphaned. Include inherited uses through aliases.
+other_uses = collections.defaultdict(set)
+for layer in S["layers"]:
+    if any(p in layer["page"].lower() for p in ignored):
+        continue
+    for vid in layer["vars"]:
+        other_uses[vid].add(layer["page"])
+
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+code_refs = collections.defaultdict(set)
+for area in ("src/components", "stories", ".storybook"):
+    for directory, _, filenames in os.walk(os.path.join(root, area)):
+        for filename in filenames:
+            if filename.endswith((".css", ".jsx", ".tsx")):
+                with open(os.path.join(directory, filename), encoding="utf-8") as source:
+                    for name in re.findall(r"var\(\s*(--[\w-]+)", re.sub(r"/\*.*?\*/", "", source.read(), flags=re.S)):
+                        code_refs["var(" + name + ")"].add(area)
+
+traces = collections.defaultdict(list)
+for v in unused + doc_only:
+    ids = {v["id"]} | dependents(v["id"])
+    refs = set().union(*(code_refs.get(V[i].get("codeSyntax"), set()) for i in ids))
+    pages = set().union(*(other_uses.get(i, set()) for i in ids))
+    if "src/components" in refs:
+        reason = "Component code"
+    elif refs:
+        reason = "Storybook"
+    elif "Colour" in pages and v["type"] == "COLOR":
+        reason = "Colour reference"
+    elif "Typography" in pages and v["name"].startswith(("font-size/", "type-size/")):
+        reason = "Type specimen"
+    elif pages:
+        reason = "Other Figma references"
+    else:
+        reason = "No reference found"
+    traces[reason].append(v["name"])
+
+add("unused-token", "warn", "Tokens outside Figma component bindings", len(unused) + len(doc_only),
+    f"{len(unused) + len(doc_only)} of {len(local)} tokens have no binding in the component scope. "
+    f"{len(traces.get('No reference found', []))} lack a reference across the file, code and Storybook. "
+    "Each token is listed once, with code references first. Alias chains are included.",
+    [f"{key} ({len(names)}): " + ", ".join(sorted(names)) for key, names in sorted(traces.items())],
+    gary=[6, 7], fix="Keep documented palette, layout and type roles. Check external consumers before retiring a token.")
 
 remote = [v for v in V.values() if v["remote"]]
 remote_libs = sorted({c["library"] for c in S["collections"] if c["remote"] and c["library"]})
@@ -282,7 +318,8 @@ add("deleted-but-present", "warn", "Deleted tokens are really gone", len(ghosts)
     "Tokens deleted in the UI but still stored in the file.", ghosts, fix="Re-save after cleanup; verify on the next snapshot.")
 
 texts = [L for L in layers if L.get("text")]
-no_style = [L for L in texts if not L["text"]["style"]]
+no_style = [L for L in texts if not L["text"]["style"] or
+            (in_component(L) and L["text"]["style"].startswith(".Review/"))]
 ns_pages = collections.Counter(L["component"] or L["page"] for L in no_style)
 ns_sizes = collections.Counter(L["text"]["size"] for L in no_style if L["text"]["size"] is not None)
 add("text-without-style", "warn", "Every text layer uses a text style", len(no_style),
@@ -296,10 +333,10 @@ for s in tstyles:
     norm[re.sub(r"[^a-z]", "", s["name"].lower().replace("body", "").replace("default", "")) or s["name"]].append(s["name"])
 by_spec = collections.defaultdict(list)
 for s in tstyles:
-    by_spec[(s["family"], s["weight"], s["size"], tuple(s["lineHeight"]), tuple(s["letterSpacing"]))].append(s["name"])
+    by_spec[(s["family"], s["weight"], s["size"], tuple(s["lineHeight"]), tuple(s["letterSpacing"]), s.get("leadingTrim", "NONE"))].append(s["name"])
 dups = [sorted(v) for v in by_spec.values() if len(v) > 1]
 add("duplicate-text-style", "warn", "No two text styles say the same thing", sum(len(d) - 1 for d in dups),
-    f"{len(tstyles)} text styles in the file; {len(dups)} groups are identical in font, weight, size, line height and tracking.",
+    f"{len(tstyles)} text styles in the file; {len(dups)} groups are identical in font, weight, size, line height, tracking and cap-height trim.",
     [" = ".join(d) for d in dups[:10]], gary=[9], fix="Keep one, remap the others, delete.")
 
 fx = [L for L in layers if L.get("effects")]
@@ -338,7 +375,14 @@ icons = sum(1 for c in S["components"] if c["name"].startswith("Icon/"))
 sets_n = sum(1 for c in S["components"] if c["set"])
 variants_n = sum(len(c["variants"]) for c in S["components"])
 effects_n = sum(1 for s in S["styles"] if s["kind"] == "EFFECT")
+# Figma cannot bind maxWidth on text nodes. Verify the number against both modes.
 claims = {}
+widths = [L["maxWidth"] for L in layers if L.get("component") == "Empty State" and L.get("name") == "Text" and "maxWidth" in L]
+if any("maxWidth" in layer for layer in S["layers"]) or "reviewStyles" in S:
+    for v in local.values():
+        if v["name"] == "component/empty/max-width":
+            for mode, value in v["values"].items():
+                claims["Empty State max width " + mode] = (widths[0] if len(widths) == 1 else None, value.get("value"))
 for L in texts:
     if "changelog" in L["page"].lower():
         continue  # a changelog is history: old numbers there are correct
