@@ -8,6 +8,7 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 - **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
 - **Layout and navigation** — The sidebar stays dark. Headings use solid text with a gradient accent. Dialog actions wrap and quote attribution is editable.
 - **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
+- **Footer contrast** The legal bar now contrasts with the links in all four theme and context combinations. The logo and legal text switch with it. Desktop height stays at 96 px.
 - **Side navigation** Side Navigation keeps a dark background in both themes. A thin edge separates the panel from dark pages. The examples now show both page colours.
 - **Column boundaries** A solid 1 px outline marks the edges of Section / Columns in light and dark examples. The component and its spacing are unchanged.
 - **Alert alignment** Alert aligns its icon with the first line of the title. At 480 px wide, a short alert starts at 80 px high. Longer text wraps on smaller screens.

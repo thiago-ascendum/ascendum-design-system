@@ -675,7 +675,7 @@
   ]
  },
  "summary": {
-  "added": 109,
+  "added": 112,
   "components": [
    47,
    54
@@ -690,14 +690,14 @@
   "valueChanges": 51,
   "variables": [
    254,
-   331
+   334
   ],
   "variants": [
    243,
    326
   ]
  },
- "to": "2027-01-01T17:25:27.429Z",
+ "to": "2027-01-01T17:34:14.063Z",
  "variables": {
   "added": [
    [
@@ -849,6 +849,21 @@
     "Context",
     "ctx/focus",
     "Default: focus; Inverted: inverse-outline"
+   ],
+   [
+    "Context",
+    "ctx/inverse-on-surface",
+    "Default: inverse-on-surface; Inverted: on-surface"
+   ],
+   [
+    "Context",
+    "ctx/inverse-on-surface-variant",
+    "Default: inverse-on-surface-variant; Inverted: on-surface-variant"
+   ],
+   [
+    "Context",
+    "ctx/inverse-surface",
+    "Default: inverse-surface; Inverted: surface"
    ],
    [
     "Context",
