@@ -1,6 +1,6 @@
 # Ascendum Design System · contract for AI tools
 
-Generated from snapshot `5lhRMZkLHZijqgdigjk3J1` on 2026-12-25. Do not edit by hand: change the design system, then regenerate.
+Generated from snapshot `5lhRMZkLHZijqgdigjk3J1` on 2027-01-01. Do not edit by hand: change the design system, then regenerate.
 
 Read this file instead of the Figma pages. The pages are documentation for people; their layout is not a pattern to copy.
 
@@ -180,25 +180,27 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 
 ### Button
 
-Starts an action. Solid is the main action and there is one per view. Outline is the second choice. Ghost has no border and is for quiet actions such as Back and Cancel. On an inverted surface, set the Context mode to Inverted on the section: every button inside follows. Corners stay at 0. No icon unless it adds meaning.
+Choose Label or Icon. Use Loading to keep the label width while waiting. Give icon-only buttons an accessible name in code. Use one icon at a time. For long labels, set the row to Fill and check both lines.
 
 - **Style**: Ghost, Outline, Solid
-- **State**: Default, Disabled, Focus, Hover, Pressed
+- **State**: Default, Disabled, Focus, Hover, Loading, Pressed
+- **Format**: Icon, Label
 - PROPOSAL, pending the owner: one Solid button per view is the primary action; Outline is secondary; Ghost only inside dense toolbars.
 - Hover and Focus are behaviours of one button in code, not separate designs. Do not draw them as separate components.
 
 ### Input
 
-Text field for short answers, and a textarea for longer ones.
+Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. Filled remains available for compatibility.
 
 - **Type**: Text, Textarea
-- **State**: Default, Disabled, Error, Focus, Hover  ·  not allowed: Filled
+- **State**: Default, Disabled, Error, Error focus, Focus, Hover, Read only  ·  not allowed: Filled
+- **Content**: Placeholder, Value
 - PROPOSAL, pending the owner: 'Filled' is not a state, it is a Default input with a value.
 - The message slot under the field is always present, so validation never shifts the layout.
 
 ### Badge
 
-Small status pill. Use it to show the state of an item in a table or list. Do not use it for actions or for decoration.
+Write the status in words. Enable Status icon to distinguish tones without colour. Use either the dot or the symbol.
 
 - **Tone**: Error, Info, Neutral, Success, Warning
 - **Dot**: False, True

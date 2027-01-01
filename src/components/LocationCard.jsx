@@ -16,7 +16,7 @@ export function LocationCard({ city = CITY, address = ADDRESS, phone = PHONE }) 
     <article className="ds-location-card" aria-labelledby={id}>
       <h3 className="ds-location-card__city" id={id}>{city}</h3>
       <address className="ds-location-card__address">{address}</address>
-      <p className="ds-location-card__phone">{phone}</p>
+      {phone && <p className="ds-location-card__phone">{phone}</p>}
     </article>
   );
 }

@@ -1,0 +1,15 @@
+.asc-template { background: var(--surface); color: var(--on-surface); max-width: 1366px; margin-inline: auto; overflow-wrap: anywhere; }
+.asc-block, .asc-grid { padding: var(--space-xs) var(--space-md); }
+.asc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: var(--space-xs); }
+.asc-contact { display: grid; max-width: 571px; gap: var(--space-2xs); grid-template-columns: minmax(0, 1fr); }
+.asc-contact .ds-button { justify-self: end; }
+.asc-scroll { margin-top: var(--space-xs); overflow-x: auto; }
+.asc-scroll .ds-table { width: 100%; min-width: 760px; }
+.asc-scroll button { font: inherit; color: inherit; background: transparent; border: 0; text-align: start; cursor: pointer; text-decoration: underline; }
+@media (max-width: 767px) {
+  #template-menu a { color: inherit; padding-block: var(--space-2xs); }
+  .asc-template .ds-navigation-bar { flex-wrap: wrap; padding-inline: 16px; }
+  .asc-template .ds-navigation-bar__logo { font-size: 22px; }
+  .asc-template .ds-footer__links { flex-wrap: wrap; }
+}
+#storybook-root:has(.asc-template, .asc-table) .ads-themefloat { position: static; display: flex; justify-content: end; padding: 8px 16px; }

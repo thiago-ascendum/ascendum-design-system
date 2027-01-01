@@ -11,11 +11,13 @@ const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), selec
  * Compose it with ModalTitle, ModalText and ModalActions. To show it over the page on a scrim, wrap it in ModalOverlay.
  * Figma has one component with no properties.
  */
-export function Modal({ children, ...rest }) {
+export function Modal({ title, text, children, ...rest }) {
   const id = useId();
   return (
     <ModalContext.Provider value={id}>
       <div className="ds-modal" role="dialog" aria-modal="true" aria-labelledby={`${id}-title`} {...rest}>
+        {title && <ModalTitle>{title}</ModalTitle>}
+        {text && <ModalText>{text}</ModalText>}
         {children}
       </div>
     </ModalContext.Provider>
@@ -70,6 +72,8 @@ export function ModalOverlay({ open = false, onClose, children }) {
 }
 
 Modal.propTypes = {
+  title: PropTypes.string,
+  text: PropTypes.string,
   /** The title, text and actions, in that order. */
   children: PropTypes.node,
 };

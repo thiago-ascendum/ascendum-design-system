@@ -60,7 +60,7 @@ function propsFor(variant, doc, sample) {
   delete p.countValue;
   if ('checked' in p || 'on' in p) p.onChange = noop;
   if (typeof p.value === 'string' && doc.defaults && 'Value' in doc.defaults) {
-    const shown = force.includes('filled') || p.state === 'error' || p.state === 'disabled';
+    const shown = p.content === 'value' || force.includes('filled') || p.state === 'error' || p.state === 'disabled';
     if (shown) p.defaultValue = p.value; else p.placeholder = p.value;
     delete p.value;
   }
@@ -122,6 +122,7 @@ export function DocPage() {
   const name = preparedMeta.title.split('/').pop();
   const doc = figmaDocs.docs[ds.figmaName || name] || Object.values(figmaDocs.docs).find((d) => d.figmaId === ds.figma);
   const Component = preparedMeta.component;
+  const examples = Object.values(csfFile.stories).filter(s => /--(portrait|with-status-icon|loading|icon-only|trailing-icon|with-help|with-error|strong|with-count|read-only|with-icon|avatar-sizes|positions)$/.test(s.id));
   const inUse = Object.values(csfFile.stories).filter((s) => /^In use/.test(s.name));
 
   if (ds.figmaOnly) {
@@ -154,13 +155,22 @@ export function DocPage() {
         <div className="fd-body">
           <div className="fd-main">
             <section className="fd-group">
-              <h3 className="fd-h5">Every variant, named</h3>
+              <h3 className="fd-h5">Component examples</h3>
               <Rows doc={doc} Component={Component} sample={ds.sample} />
             </section>
             <section className="fd-group fd-dark" data-theme="dark">
               <h3 className="fd-h5">The same in dark mode</h3>
               <Rows doc={doc} Component={Component} sample={ds.sample} dark />
             </section>
+            {examples.length > 0 && (
+              <section className="fd-group">
+                <h3 className="fd-h5">More examples</h3>
+                {examples.map(s => <div key={s.id} className="fd-use sb-unstyled">
+                  <h4 className="fd-label">{s.name}</h4>
+                  <Story of={s.moduleExport} />
+                </div>)}
+              </section>
+            )}
             {inUse.length ? (
               <section className="fd-group">
                 <h3 className="fd-h5">In use</h3>

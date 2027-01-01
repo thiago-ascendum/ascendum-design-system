@@ -29,3 +29,9 @@
 .ds-checkbox:active .ds-checkbox__input:not(:checked):not(:indeterminate):not(:disabled) + .ds-checkbox__box { background: var(--surface-pressed); }
 .ds-checkbox:hover .ds-checkbox__input:is(:checked, :indeterminate):not(:disabled) + .ds-checkbox__box { background: var(--primary-hover); border-color: var(--primary-hover); }
 .ds-checkbox:active .ds-checkbox__input:is(:checked, :indeterminate):not(:disabled) + .ds-checkbox__box { background: var(--primary-pressed); border-color: var(--primary-pressed); }
+
+.ds-checkbox { align-items: flex-start; max-width: 100%; min-height: 44px; box-sizing: border-box; padding-block: 10px; }
+.ds-checkbox__label { overflow-wrap: anywhere; min-width: 0; }
+.ds-checkbox__label small { display: block; margin-top: 6px; color: var(--on-surface-variant); }
+.ds-checkbox__label .ds-checkbox__error { color: var(--on-surface-error); }
+.ds-checkbox[data-layout="wrap"] { width: min(264px, 100%); }

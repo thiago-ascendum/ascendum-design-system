@@ -25,7 +25,7 @@ export function Footer({ variant = 'default', children, ...rest }) {
           </div>
         ))}
       </div>
-      <div className="ds-footer__legal">
+      <div data-theme="light" className="ds-footer__legal">
         <span className="ds-footer__logo" aria-label="Ascendum">ascendum</span>
         <span className="ds-footer__legal-text">© 2026 Ascendum · Privacy · Terms</span>
       </div>

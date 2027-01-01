@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 103,
+  "variablesCreated": 105,
   "variablesRenamed": 51,
-  "variablesUpdated": 242
+  "variablesUpdated": 244
  },
  "variables": {
   "create": [
@@ -137,8 +137,20 @@
    },
    {
     "collection": "Component",
+    "id": "VariableID:1427:16685",
+    "name": "component/content-card/media-height",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
     "id": "VariableID:1237:4630",
     "name": "component/group-card/list-gap",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1427:16686",
+    "name": "component/logo-strip/slot-width",
     "type": "FLOAT"
    },
    {
@@ -1696,6 +1708,24 @@
     "name": "component/combobox/min-height"
    },
    {
+    "codeSyntax": "var(--content-card-media-height)",
+    "collection": "Component",
+    "description": "Media height for a content card at desktop and mobile widths.",
+    "id": "VariableID:1427:16685",
+    "name": "component/content-card/media-height",
+    "scopes": [
+     "WIDTH_HEIGHT"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 225
+     },
+     "Mobile": {
+      "value": 148
+     }
+    }
+   },
+   {
     "codeSyntax": "var(--group-card-body-gap-h)",
     "collection": "Component",
     "description": "Group cards: horizontal gap inside the body.",
@@ -1816,6 +1846,24 @@
     "description": "Minimum height for a multiline field, from textarea.field-input in components-fields.html.",
     "id": "VariableID:42:7",
     "name": "component/input/textarea-min"
+   },
+   {
+    "codeSyntax": "var(--logo-strip-slot-width)",
+    "collection": "Component",
+    "description": "Two logo slots fit a 264 px content column on mobile.",
+    "id": "VariableID:1427:16686",
+    "name": "component/logo-strip/slot-width",
+    "scopes": [
+     "WIDTH_HEIGHT"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 160
+     },
+     "Mobile": {
+      "value": 120
+     }
+    }
    },
    {
     "codeSyntax": "var(--overview-actions-gap)",

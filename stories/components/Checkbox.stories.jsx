@@ -4,7 +4,7 @@ export default {
   title: 'Components/Checkbox',
   component: Checkbox,
   tags: ['autodocs'],
-  args: { label: 'Email me a weekly summary', checked: false, state: 'default' },
+  args: { label: 'Email me a weekly summary', state: 'default' },
   parameters: {
     ds: {
       lead: 'Choose any number of options from a list. Each option stands alone and always has a visible label.',
@@ -33,7 +33,7 @@ export default {
         'It is a native checkbox inside a label, so clicking the label toggles it. The drawn box is hidden from assistive technology.',
         'Indeterminate is set on the input itself, so assistive technology reads it as mixed.',
         'Focus is a 2px ring set 2px away from the box. Disabled is 40% opacity and the browser blocks focus.',
-        'The box is 20px and the whole row is about 22px high on desktop and 21px on mobile. This is under the 44px touch target: an open point.',
+        'The full label is a target at least 44px tall. Keep related help and error text connected to the control.',
       ],
       open: ['Disabled is kept. Is a disabled option the right experience, or should the option be hidden with a reason?'],
       changes: ['1.1.0: Focus is a visible ring.'],
@@ -62,3 +62,6 @@ export const InUse = {
     </fieldset>
   ),
 };
+
+export const WithHelp = { args: { layout: 'wrap', label: 'Send a summary of project updates every Monday', description: 'Uses the project time zone.' } };
+export const WithError = { args: { errorMessage: 'Could not save this setting. Try again.' } };

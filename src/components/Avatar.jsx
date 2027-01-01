@@ -14,16 +14,21 @@ function initialsOf(name) {
  * Keep the same tone for the same person everywhere.
  * Props mirror the Figma component: Initials, Size, Tone.
  */
-export function Avatar({ name, initials, size = 'medium', tone = 'blue' }) {
+export function Avatar({ name, portrait, content = 'initials', initials, size = 'medium', tone = 'blue' }) {
   return (
     <span className={`ds-avatar ds-avatar--${size} ds-avatar--${tone}`} role="img" aria-label={name}>
       <span aria-hidden="true">{initials || initialsOf(name)}</span>
+      {content === 'photo' && portrait && (
+        <img key={portrait} src={portrait} alt="" onError={e => { e.currentTarget.hidden = true; }} />
+      )}
     </span>
   );
 }
 
 Avatar.propTypes = {
   /** Full name. It becomes the accessible name. */
+  content: PropTypes.oneOf(['initials', 'photo']),
+  portrait: PropTypes.string,
   name: PropTypes.string.isRequired,
   /** Figma: Initials. Leave it out and they are taken from the first and last word of the name. */
   initials: PropTypes.string,

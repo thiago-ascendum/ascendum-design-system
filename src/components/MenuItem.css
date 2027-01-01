@@ -11,3 +11,4 @@
 .ds-menu-item--error .ds-menu-item__label { color: var(--on-surface-error); }
 .ds-menu-item__shortcut { color: var(--on-surface-variant); font: 700 var(--text-label-size)/1.3 Barlow, system-ui, sans-serif; }
 .ds-menu-item__check { display: inline-flex; flex: none; color: var(--on-surface); }
+.ds-menu-item:hover .ds-menu-item__shortcut { color: var(--on-surface); }

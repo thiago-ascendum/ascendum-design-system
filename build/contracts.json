@@ -1,5 +1,21 @@
 [
   {
+    "component": ".Avatar / Portrait slot",
+    "figmaPage": "Avatar",
+    "properties": {},
+    "rules": [
+      "Use only the properties and values listed here. To add one, propose it.",
+      "Bind only the tokens listed here. Never type a raw colour, size or spacing value."
+    ],
+    "states": [],
+    "tokens": [
+      "--on-surface-variant",
+      "--surface-hover"
+    ],
+    "use": "Replace this fallback portrait with a circular image component through the Avatar portrait property.",
+    "variants": 0
+  },
+  {
     "component": ".Slider / In use demo",
     "figmaPage": "Slider",
     "properties": {
@@ -72,7 +88,8 @@
       "--surface-container",
       "--surface-hover",
       "--text-body-lg-size",
-      "--text-h4-size"
+      "--text-h4-size",
+      "--text-label-size"
     ],
     "use": "One row of an accordion. Use it to tuck away secondary detail, such as FAQs, so the page stays short. Stack instances in an auto-layout and set the last row's bottom stroke to zero. Do not hide content people need to compare side by side.",
     "variants": 5
@@ -124,6 +141,10 @@
     "component": "Avatar",
     "figmaPage": "Avatar",
     "properties": {
+      "Content": [
+        "Initials",
+        "Photo"
+      ],
       "Size": [
         "Large",
         "Medium",
@@ -151,14 +172,16 @@
       "--avatar-size-sm",
       "--container-radius",
       "--on-accent-container",
+      "--on-surface-variant",
       "--radius-pill",
       "--surface-container",
+      "--surface-hover",
       "--text-button-size",
       "--text-h4-size",
       "--text-label-size"
     ],
-    "use": "Initials on a soft accent tint with dark text. Three sizes: Small 32, Medium 48, Large 72. The tone only tells people apart; it carries no meaning, so never use it for status. For a photo, place an image fill on the instance.",
-    "variants": 12
+    "use": "Choose Initials or Photo. Swap Portrait for a photo component. The neutral silhouette marks an empty photo. Use two initials at most.",
+    "variants": 24
   },
   {
     "component": "Badge",
@@ -201,7 +224,7 @@
       "--surface-container-low",
       "--warning-container"
     ],
-    "use": "Small status pill. Use it to show the state of an item in a table or list. Do not use it for actions or for decoration.\n\nEach tone has one meaning. Neutral is the default state with nothing to flag. Success means done or healthy. Info means in progress or worth knowing, with no problem. Warning means it needs attention soon. Error means it is blocked or has failed.\n\nThe dot is optional and repeats the colour for people who cannot tell the tones apart.",
+    "use": "Write the status in words. Enable Status icon to distinguish tones without colour. Use either the dot or the symbol.",
     "variants": 10
   },
   {
@@ -244,11 +267,16 @@
     "component": "Button",
     "figmaPage": "Button",
     "properties": {
+      "Format": [
+        "Icon",
+        "Label"
+      ],
       "State": [
         "Default",
         "Disabled",
         "Focus",
         "Hover",
+        "Loading",
         "Pressed"
       ],
       "Style": [
@@ -266,6 +294,7 @@
       "Disabled",
       "Focus",
       "Hover",
+      "Loading",
       "Pressed"
     ],
     "tokens": [
@@ -287,8 +316,8 @@
       "--text-button-size",
       "--transparent"
     ],
-    "use": "Starts an action. Solid is the main action and there is one per view. Outline is the second choice. Ghost has no border and is for quiet actions such as Back and Cancel. On an inverted surface, set the Context mode to Inverted on the section: every button inside follows. Corners stay at 0. No icon unless it adds meaning.",
-    "variants": 15
+    "use": "Choose Label or Icon. Use Loading to keep the label width while waiting. Give icon-only buttons an accessible name in code. Use one icon at a time. For long labels, set the row to Fill and check both lines.",
+    "variants": 36
   },
   {
     "component": "Checkbox",
@@ -298,6 +327,10 @@
         "False",
         "Indeterminate",
         "True"
+      ],
+      "Layout": [
+        "Inline",
+        "Wrap"
       ],
       "State": [
         "Default",
@@ -327,6 +360,8 @@
       "--focus",
       "--inverse-on-surface",
       "--on-surface",
+      "--on-surface-error",
+      "--on-surface-variant",
       "--outline",
       "--primary-hover",
       "--primary-pressed",
@@ -335,10 +370,11 @@
       "--surface-container",
       "--surface-hover",
       "--surface-pressed",
-      "--text-button-size"
+      "--text-button-size",
+      "--text-label-size"
     ],
-    "use": "Choose any number of options from a list. Use it for settings and filters where each option stands alone. Use Radio when only one answer is allowed, and Toggle when the change takes effect straight away.\n\nChecked and Indeterminate fill the box so the state reads without colour. Indeterminate is for a parent whose children are only partly selected. Focus adds a ring around the box. Disabled is for options that are unavailable right now, so say why in nearby text.",
-    "variants": 15
+    "use": "Choose any number of options. Indeterminate means some children are selected. Labels wrap at a mobile reading width. Use a 44 px hit area in the product.",
+    "variants": 30
   },
   {
     "component": "Code Block",
@@ -444,6 +480,7 @@
       "--border-width-hairline",
       "--button-radius",
       "--container-radius",
+      "--content-card-media-height",
       "--focus",
       "--font-size-body-sm",
       "--on-surface",
@@ -499,6 +536,10 @@
     "component": "Divider",
     "figmaPage": "Divider",
     "properties": {
+      "Contrast": [
+        "Strong",
+        "Subtle"
+      ],
       "Orientation": [
         "Horizontal",
         "Vertical"
@@ -512,11 +553,12 @@
     "tokens": [
       "--border-width-hairline",
       "--container-radius",
+      "--outline-medium",
       "--outline-variant",
       "--surface-container"
     ],
-    "use": "A thin line that separates groups of content. Use it between sections of a list or items in a toolbar when spacing alone is not clear enough. Do not stack it with borders or cards that already separate the content.\n\nOne hairline in border/default, horizontal or vertical. Stretch it to the width or height of the content it divides.",
-    "variants": 2
+    "use": "Subtle separates groups. Use Strong for meaningful boundaries on the page surface. Set the long axis to Fill in auto layout.",
+    "variants": 4
   },
   {
     "component": "Drawer",
@@ -708,16 +750,18 @@
       "--ctx-surface",
       "--inverse-on-surface-variant",
       "--inverse-surface",
+      "--outline-medium",
       "--space-2xs",
       "--space-3xs",
       "--space-md",
       "--space-sm",
+      "--space-xs",
       "--surface-container",
       "--text-body-size",
       "--text-footnote-size",
       "--text-label-size"
     ],
-    "use": "Page footer: a row of links above a legal bar. Use it once, at the bottom of every page. The legal bar is always dark, in both variants and both modes, so it anchors the page.",
+    "use": "Page footer: a row of links above a legal bar. Use it once, at the bottom of every page. The legal bar is always dark, in both variants and both modes, so it anchors the page. The bar keeps clear space above and below the logo, at least the height of the symbol, as the brand guide asks.",
     "variants": 1
   },
   {
@@ -771,7 +815,7 @@
       "--text-body-size",
       "--text-label-size"
     ],
-    "use": "A label, an input and, only when needed, a message. Use it for every text entry in a form. Help text is hidden by default: add it only when the label alone is not enough, and show it before the person types. Validation messages replace help text and use the error colour.",
+    "use": "Edit Label and Message on the form field. Edit the input value from the exposed Field properties. Keep one line free for validation and let longer feedback wrap. Select the nested Field in the properties panel to change the typed value.",
     "variants": 12
   },
   {
@@ -818,13 +862,19 @@
     "component": "Input",
     "figmaPage": "Input",
     "properties": {
+      "Content": [
+        "Placeholder",
+        "Value"
+      ],
       "State": [
         "Default",
         "Disabled",
+        "Error focus",
         "Error",
         "Filled",
         "Focus",
-        "Hover"
+        "Hover",
+        "Read only"
       ],
       "Type": [
         "Text",
@@ -838,10 +888,12 @@
     "states": [
       "Default",
       "Disabled",
+      "Error focus",
       "Error",
       "Filled",
       "Focus",
-      "Hover"
+      "Hover",
+      "Read only"
     ],
     "tokens": [
       "--border-width-field",
@@ -849,20 +901,24 @@
       "--container-radius",
       "--field-radius",
       "--focus",
+      "--font-size-caption",
       "--input-padding-h",
       "--input-padding-v",
       "--input-textarea-min",
       "--on-surface",
       "--on-surface-error",
       "--on-surface-placeholder",
+      "--on-surface-variant",
       "--outline",
+      "--outline-medium",
       "--outline-variant",
       "--surface-container",
+      "--surface-container-high",
       "--surface-hover",
       "--text-body-size"
     ],
-    "use": "Text field for short answers, and a textarea for longer ones.\n\nUse it when the person has to type something. Use Select or Combobox when the answers come from a list. Always pair it with a visible label above the field; the placeholder is an example, not a label.\n\n1.5 px border and 4 px radius, between the sharp button and the round card. Focus adds a ring around the field. Errors use feedback/error and need a short message under the field that says how to fix it.",
-    "variants": 12
+    "use": "Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. Filled remains available for compatibility.",
+    "variants": 30
   },
   {
     "component": "Jira Annotation",
@@ -1018,6 +1074,7 @@
       "--field-radius",
       "--font-size-caption",
       "--full-width-width",
+      "--logo-strip-slot-width",
       "--on-surface-variant",
       "--outline-medium",
       "--space-2xs",
@@ -1211,17 +1268,29 @@
   {
     "component": "Person Card",
     "figmaPage": "Person Card",
-    "properties": {},
+    "properties": {
+      "State": [
+        "Default",
+        "Focus",
+        "Hover"
+      ]
+    },
     "rules": [
       "Use only the properties and values listed here. To add one, propose it.",
       "Bind only the tokens listed here. Never type a raw colour, size or spacing value."
     ],
-    "states": [],
+    "states": [
+      "Default",
+      "Focus",
+      "Hover"
+    ],
     "tokens": [
       "--accent-blue-container",
       "--avatar-size-lg",
+      "--border-width-focus",
       "--border-width-hairline",
       "--container-radius",
+      "--focus",
       "--font-size-body-sm",
       "--on-accent-container",
       "--on-surface",
@@ -1237,8 +1306,8 @@
       "--text-h4-size",
       "--text-h6-size"
     ],
-    "use": "One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts.",
-    "variants": 0
+    "use": "One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts. The link is the only interactive part: it underlines on hover and shows a focus ring on keyboard focus.",
+    "variants": 3
   },
   {
     "component": "Progress Bar",
@@ -1272,7 +1341,7 @@
       "--radius-pill",
       "--surface-container"
     ],
-    "use": "Determinate progress for a task with a known length, such as an upload or a migration. Set the width of the Fill layer on the instance to show the value. Use Small inside cards and tables and Large when the bar is the main thing on screen. Pair it with a label and a percentage. Do not use it when the length is unknown.",
+    "use": "Use Fill on the inner bar and set right padding on the instance to the unfilled length. For example a 700 px bar at 72% has 196 px of right padding. In code set value to 72.",
     "variants": 8
   },
   {
@@ -1308,6 +1377,8 @@
       "--container-radius",
       "--focus",
       "--on-surface",
+      "--on-surface-error",
+      "--on-surface-variant",
       "--outline",
       "--radio-dot",
       "--radius-pill",
@@ -1316,9 +1387,10 @@
       "--surface-container",
       "--surface-hover",
       "--surface-pressed",
-      "--text-button-size"
+      "--text-button-size",
+      "--text-label-size"
     ],
-    "use": "Choose one option from a short list. Use it when every option should be visible at once. Use a Select when there are more than five options, and Checkbox when more than one answer is allowed.\n\nThe selected option shows a filled dot. Focus is a separate ring around the circle, so it never gets mistaken for a selection. Always have one option selected by default.",
+    "use": "Choose one option. Start without a selection when the person must explicitly choose. Labels wrap at a mobile reading width. Use a 44 px hit area in the product.",
     "variants": 10
   },
   {
@@ -1470,7 +1542,7 @@
       "--text-h2-size",
       "--text-h5-size"
     ],
-    "use": "Section heading with a gradient second line. Use it to open a page section. Leave Gradient Line empty for a single line. Gradient paints do not follow Light and Dark, so the accent line looks the same in both. Padding binds to space/sm and space/md, so Mobile mode drops it to 32/48.",
+    "use": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Choose the level for the section hierarchy.",
     "variants": 3
   },
   {
@@ -1504,7 +1576,7 @@
       "--text-h2-size",
       "--transparent"
     ],
-    "use": "Closing call to action. Use it once, as the last block of a page. For a dark band, set the Context mode to Inverted: the section and its button follow. Centred, with the gradient on the second line.",
+    "use": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Use once to close the page with a single action.",
     "variants": 1
   },
   {
@@ -1678,6 +1750,7 @@
       "--inverse-on-surface",
       "--inverse-surface",
       "--on-surface",
+      "--outline-medium",
       "--sidenav-gap",
       "--sidenav-item-padding-h",
       "--sidenav-item-padding-v",
@@ -1688,7 +1761,7 @@
       "--text-button-size",
       "--text-h6-size"
     ],
-    "use": "Application side navigation, always dark in every mode. Use it for apps with several top-level areas. Do not use it on marketing pages (use Navigation Bar). Fixed width of 240px.",
+    "use": "Application sidebar. Keep the panel dark in both themes. Choose a distinct icon for each destination.",
     "variants": 0
   },
   {
@@ -1696,6 +1769,9 @@
     "figmaPage": "Skeleton",
     "properties": {
       "Shape": [
+        "Avatar Large",
+        "Avatar Medium",
+        "Avatar Small",
         "Block",
         "Circle",
         "Line",
@@ -1708,6 +1784,9 @@
     ],
     "states": [],
     "tokens": [
+      "--avatar-size-lg",
+      "--avatar-size-md",
+      "--avatar-size-sm",
       "--container-radius",
       "--field-radius",
       "--radius-pill",
@@ -1718,13 +1797,20 @@
       "--surface-container",
       "--surface-container-highest"
     ],
-    "use": "A grey placeholder that holds the shape of content while it loads. Use it for lists and cards that take more than a moment to appear. Do not use it for actions or for content that is missing; use an empty state for that.\n\nMatch the real layout: Circle for an avatar, Line for text, Line Large for a heading and Block for an image. In code the placeholder pulses gently. Figma cannot animate, so this shows the still state.",
-    "variants": 4
+    "use": "Match the final content. Avatar shapes use the same size variables as Avatar. Circle retains the original 40 px size.",
+    "variants": 7
   },
   {
     "component": "Slider",
     "figmaPage": "Slider",
     "properties": {
+      "Position": [
+        "0",
+        "100",
+        "25",
+        "50",
+        "75"
+      ],
       "State": [
         "Default",
         "Disabled",
@@ -1749,7 +1835,7 @@
       "--container-radius",
       "--focus",
       "--outline",
-      "--outline-variant",
+      "--outline-medium",
       "--primary-hover",
       "--primary-pressed",
       "--radius-pill",
@@ -1760,8 +1846,8 @@
       "--slider-track-radius",
       "--surface-container"
     ],
-    "use": "Pick a value inside a range by dragging. Use it when an approximate value is fine and the range is bounded. Use an Input when people need to type an exact number.\n\nAlways show a label and the current value next to it. Focus adds a ring around the thumb. Disabled is for a range that is locked, so say why in nearby text. Fill width and thumb position are set on the instance.",
-    "variants": 5
+    "use": "Choose Position as a percentage. Track and thumb resize together. Place the current value next to the label. Use Input for precise values.",
+    "variants": 25
   },
   {
     "component": "Stat Card",
@@ -1909,7 +1995,7 @@
       "--text-body-size",
       "--text-label-size"
     ],
-    "use": "One table row, including the Header variant. Use it only inside Table. Cells share the row by weight, so columns survive a resize. Stack rows in a clipped container and set the last row's bottom stroke to zero.",
+    "use": "Use Selected to keep the marker visible during focus and hover. The Selected state remains available for existing tables.",
     "variants": 5
   },
   {
@@ -2019,6 +2105,8 @@
       "--focus",
       "--inverse-on-surface",
       "--on-surface",
+      "--on-surface-error",
+      "--on-surface-variant",
       "--outline",
       "--primary-hover",
       "--primary-pressed",
@@ -2028,13 +2116,14 @@
       "--surface-hover",
       "--surface-pressed",
       "--text-button-size",
+      "--text-label-size",
       "--toggle-height",
       "--toggle-inset-h",
       "--toggle-inset-v",
       "--toggle-knob",
       "--toggle-width"
     ],
-    "use": "Switch one setting on or off, with the change applying straight away. Use Checkbox when the choice only counts after a Save button is pressed.\n\nThe track fills when On and the knob moves to the right. Focus adds a ring around the track. Label it with the setting itself, not the action, so the same words work for On and Off.",
+    "use": "Use for immediate changes. Explain a failed update with Error message. Labels wrap at a mobile reading width. Use a 44 px hit area in the product.",
     "variants": 10
   },
   {

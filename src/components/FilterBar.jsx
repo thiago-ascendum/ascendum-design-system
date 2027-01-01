@@ -20,7 +20,7 @@ export function FilterBar({ count = COUNT, activeFilters = true, placeholder = P
     <form className="ds-filter-bar" role="search" aria-label={placeholder} onSubmit={(event) => event.preventDefault()}>
       <div className="ds-filter-bar__controls">
         <div className="ds-filter-bar__search">
-          <SearchBar placeholder={placeholder} name={name} onChange={onChange} />
+          <SearchBar placeholder={placeholder === PLACEHOLDER ? 'Search' : placeholder} aria-label={placeholder} name={name} onChange={onChange} />
         </div>
         <Button label="Filter" style="outline" value="filter" onClick={onClick} />
       </div>
@@ -31,7 +31,7 @@ export function FilterBar({ count = COUNT, activeFilters = true, placeholder = P
             <ul className="ds-filter-bar__filters" aria-label="Active filters">
               {filters.map((label) => <li key={label}><Badge label={label} /></li>)}
             </ul>
-            <Button label="Clear all" style="ghost" value="clear" onClick={onClick} />
+            <Button label="Clear filters" style="ghost" value="clear" onClick={onClick} />
           </>
         ) : null}
       </div>

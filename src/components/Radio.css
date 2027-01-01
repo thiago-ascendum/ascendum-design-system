@@ -14,3 +14,8 @@
 /* Hover and Pressed, as in Figma: the ring takes surface-hover / surface-pressed, checked or not. */
 .ds-radio:hover .ds-radio__input:not(:disabled) + .ds-radio__ring { background: var(--surface-hover); }
 .ds-radio:active .ds-radio__input:not(:disabled) + .ds-radio__ring { background: var(--surface-pressed); }
+
+.ds-radio { align-items: flex-start; max-width: 100%; min-height: 44px; box-sizing: border-box; padding-block: 10px; }
+.ds-radio__label { overflow-wrap: anywhere; min-width: 0; }
+.ds-radio__label small { display: block; margin-top: 6px; color: var(--on-surface-variant); }
+.ds-radio__label .ds-radio__error { color: var(--on-surface-error); }

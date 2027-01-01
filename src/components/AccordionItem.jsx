@@ -7,7 +7,7 @@ import './AccordionItem.css';
  * Children is the answer, shown when the row is expanded. The row opens and closes itself when pressed;
  * pass state to set it from outside. Props mirror the Figma component: Title, State. Hover comes from the browser.
  */
-export function AccordionItem({ title, state, defaultState = 'collapsed', children, onClick, ...rest }) {
+export function AccordionItem({ answer, title, state, defaultState = 'collapsed', children, onClick, ...rest }) {
   const [inner, setInner] = useState(defaultState);
   const current = state || inner;
   const expanded = current === 'expanded';
@@ -30,13 +30,14 @@ export function AccordionItem({ title, state, defaultState = 'collapsed', childr
         </button>
       </h3>
       <div className="ds-accordion-item__body" id={`${uid}-b`} role="region" aria-labelledby={`${uid}-h`} hidden={!expanded}>
-        <p className="ds-accordion-item__text">{children}</p>
+        <p className="ds-accordion-item__text">{children ?? answer}</p>
       </div>
     </div>
   );
 }
 
 AccordionItem.propTypes = {
+  answer: PropTypes.string,
   /** Figma: Title. Write the header as the question people ask. */
   title: PropTypes.string.isRequired,
   /** Figma: State. Expanded shows the answer. Hover comes from the browser. Leave it out to let the row open itself. */

@@ -18,9 +18,10 @@ export default {
         ['Vertical: between toolbar items', 'Between items in a row, such as Archive and Edit. It runs the full height of the row.'],
       ],
       use: ['Stretch it to the width or height of the content it divides.', 'Use it only where spacing alone is not clear enough.'],
-      avoid: ['Stacking it with a border or a card that already separates the content.', 'Changing its weight or colour: it has no options for either.'],
+      avoid: ['Stacking it with a border or a card that already separates the content.', 'Using Strong for decoration.'],
       tokens: [
-        ['outline-variant', '--outline-variant', 'Colour of the line'],
+        ['outline-variant', '--outline-variant', 'Subtle line'],
+        ['outline-medium', '--outline-medium', 'Strong line'],
         ['border-width/hairline', '--border-width-hairline', 'Weight of the line: 1'],
       ],
       a11y: [
@@ -55,3 +56,5 @@ export const InUse = {
     </div>
   ),
 };
+
+export const Strong = { args: { contrast: 'strong' } };

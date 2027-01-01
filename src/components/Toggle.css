@@ -18,3 +18,8 @@
 .ds-toggle:active .ds-toggle__input:not(:checked):not(:disabled) + .ds-toggle__track { background: var(--surface-pressed); }
 .ds-toggle:hover .ds-toggle__input:checked:not(:disabled) + .ds-toggle__track { background: var(--primary-hover); border-color: var(--primary-hover); }
 .ds-toggle:active .ds-toggle__input:checked:not(:disabled) + .ds-toggle__track { background: var(--primary-pressed); border-color: var(--primary-pressed); }
+
+.ds-toggle { align-items: flex-start; max-width: 100%; min-height: 44px; box-sizing: border-box; padding-block: 10px; }
+.ds-toggle__label { overflow-wrap: anywhere; min-width: 0; }
+.ds-toggle__label small { display: block; margin-top: 6px; color: var(--on-surface-variant); }
+.ds-toggle__label .ds-toggle__error { color: var(--on-surface-error); }

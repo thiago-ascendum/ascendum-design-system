@@ -14,3 +14,6 @@
 .ds-table-row:focus-visible, .ds-table-row:has(:focus-visible) { outline: var(--border-width-focus) solid var(--focus); outline-offset: calc(-2 * var(--border-width-focus)); }
 .ds-table-row--selected { background: var(--surface-container-low); }
 .ds-table-row--header, .ds-table-row--header:hover { background: var(--surface-container-low); color: var(--on-surface-variant); font: 700 var(--text-label-size)/1.2 Barlow, system-ui, sans-serif; }
+.ds-table-row[aria-selected="true"] { position: relative; }
+.ds-table-row[aria-selected="true"]::before { content: ''; position: absolute; inset-block: 4px; inset-inline-start: 4px; width: 3px; background: var(--on-surface); }
+.ds-table-row[aria-selected="true"]:hover { background: var(--surface-hover); }

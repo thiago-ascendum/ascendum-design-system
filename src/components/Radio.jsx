@@ -1,3 +1,4 @@
+import { useId } from 'react';
 import PropTypes from 'prop-types';
 import './Radio.css';
 
@@ -6,19 +7,31 @@ import './Radio.css';
  * Use a Select past five options, and Checkbox when more than one answer is allowed.
  * Props mirror the Figma component: Label, Checked, State.
  */
-export function Radio({ label, name, value, checked, defaultChecked, state = 'default', onChange, ...rest }) {
+export function Radio({ label, description, showDescription = Boolean(description), errorMessage, showError = Boolean(errorMessage), name, value, checked, defaultChecked, state = 'default', onChange, ...rest }) {
   const control = checked === undefined ? { defaultChecked } : { checked };
+  const id = useId();
+  const help = showDescription && description;
+  const error = showError && errorMessage;
+  const describedBy = [rest['aria-describedby'], help && id + '-help', error && id + '-error'].filter(Boolean).join(' ');
   return (
     <label className="ds-radio">
-      <input type="radio" className="ds-radio__input" name={name} value={value} disabled={state === 'disabled'} onChange={onChange} {...control} {...rest} />
+      <input type="radio" className="ds-radio__input" name={name} value={value} disabled={state === 'disabled'} onChange={onChange} {...control} {...rest}
+        aria-invalid={error ? true : rest['aria-invalid']} aria-describedby={describedBy || undefined} />
       <span className="ds-radio__ring" aria-hidden="true" />
-      <span className="ds-radio__label">{label}</span>
+      <span className="ds-radio__label">{label}
+        {help && <small id={id + '-help'} aria-hidden="true">{description}</small>}
+        {error && <small id={id + '-error'} aria-hidden="true" className="ds-radio__error">{errorMessage}</small>}
+      </span>
     </label>
   );
 }
 
 Radio.propTypes = {
   /** Figma: Label. A short phrase in sentence case. */
+  description: PropTypes.string,
+  showDescription: PropTypes.bool,
+  errorMessage: PropTypes.string,
+  showError: PropTypes.bool,
   label: PropTypes.string.isRequired,
   /** Groups the options. Every radio in one list shares the same name. */
   name: PropTypes.string.isRequired,

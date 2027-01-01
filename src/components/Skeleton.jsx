@@ -11,5 +11,5 @@ export function Skeleton({ shape = 'line' }) {
 
 Skeleton.propTypes = {
   /** Circle for an avatar, line for text, line-large for a heading and block for an image. */
-  shape: PropTypes.oneOf(['line', 'line-large', 'block', 'circle']),
+  shape: PropTypes.oneOf(['line', 'line-large', 'block', 'circle', 'avatar-small', 'avatar-medium', 'avatar-large']),
 };

@@ -8,3 +8,4 @@
 .ds-side-navigation__name { font: 700 var(--text-h6-size)/1.2 Barlow, system-ui, sans-serif; color: var(--inverse-on-surface); }
 .ds-side-navigation__items { display: flex; flex-direction: column; gap: var(--space-3xs); }
 .ds-side-navigation__items > .ds-side-nav-item { max-width: none; }
+.ds-side-navigation { max-width: 100%; border-inline-end: 1px solid var(--outline-medium); }

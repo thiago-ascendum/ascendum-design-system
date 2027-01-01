@@ -26,3 +26,4 @@
   font: 400 var(--text-body-size)/1.25 Barlow, system-ui, sans-serif; color: var(--on-surface);
 }
 .ds-combobox__input::placeholder { color: var(--on-surface-placeholder); opacity: 1; }
+.ds-combobox:hover .ds-combobox__input::placeholder { color: var(--on-surface); }

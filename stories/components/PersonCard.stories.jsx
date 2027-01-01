@@ -11,7 +11,7 @@ export default {
     ds: {
       lead: 'One person: avatar, name, role, an optional short bio and a link to their profile.',
       group: 'Organisms',
-      figma: '1244:8071',
+      figma: '1427:10173',
       code: 'src/components/PersonCard.jsx',
       when: [
         ['Leadership and contacts', 'One card per person.'],
@@ -36,7 +36,7 @@ export default {
         ['focus', '--focus', 'Focus ring on the link'],
       ],
       a11y: ['The card is an article named by the person.', 'The avatar is hidden from assistive technology: the name is already there as a heading.', 'The link row is 24 px high. Give it room on mobile.'],
-      open: ['The website shows photographs. Photo avatars are not drawn in Avatar yet.'],
+      open: [],
     },
   },
 };

@@ -16,3 +16,4 @@
 }
 .ds-footer__logo { font: 700 32px/1 Barlow, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--inverse-on-surface); }
 .ds-footer__legal-text { font: 400 var(--text-footnote-size)/1.2 Barlow, system-ui, sans-serif; color: var(--inverse-on-surface-variant); }
+.ds-footer__legal { border-top: 1px solid var(--outline-medium); }

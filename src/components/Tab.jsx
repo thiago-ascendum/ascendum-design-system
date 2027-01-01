@@ -6,18 +6,19 @@ import './Tab.css';
  * The count is optional and only for things that can be counted, such as open items.
  * Props mirror the Figma component: Label, State, Count.
  */
-export function Tab({ label, state = 'default', count, type = 'button', ...rest }) {
+export function Tab({ countLabel, label, state = 'default', count, type = 'button', ...rest }) {
   const active = state === 'active';
   const hasCount = count !== undefined && count !== null && count !== false;
   return (
     <button type={type} role="tab" aria-selected={active} tabIndex={active ? 0 : -1} className={`ds-tab${active ? ' ds-tab--active' : ''}`} {...rest}>
       <span className="ds-tab__label">{label}</span>
-      {hasCount ? <span className="ds-tab__count">{count}</span> : null}
+      {hasCount ? <span className="ds-tab__count">{countLabel ?? count}</span> : null}
     </button>
   );
 }
 
 Tab.propTypes = {
+  countLabel: PropTypes.string,
   /** Figma: Label. Name of the view, one or two words, sentence case. */
   label: PropTypes.string.isRequired,
   /** Figma: State. Active is the tab whose view is showing; only one per row. Hover comes from the browser. */

@@ -24,3 +24,4 @@
 .ds-content-card__link::after { content: ''; position: absolute; inset: 0; }
 .ds-content-card__link:focus-visible { outline: none; }
 .ds-content-card__arrow { flex: none; }
+.ds-content-card__media { height: var(--content-card-media-height); aspect-ratio: auto; }
