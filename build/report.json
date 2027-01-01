@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T18:06:12.423Z",
-  "nodes": 34582,
+  "generatedAt": "2027-01-01T18:16:24.671Z",
+  "nodes": 34593,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439543499156127894",
-   "title": "5.1 · Changelog wording",
-   "savedAt": "2027-01-01T18:06:12.422Z",
+   "id": "2439548279435377427",
+   "title": "5.2 · Brand illustration library",
+   "savedAt": "2027-01-01T18:16:24.671Z",
    "status": "saved"
   },
   "aliasCount": 202,
@@ -29,10 +29,11 @@
    "variants": 322,
    "icons": 211,
    "textStyles": 21,
-   "textLayers": 13059,
-   "paints": 23483,
+   "textLayers": 13065,
+   "paints": 23491,
    "fonts": {
-    "Barlow": 12651,
+    "Barlow": 12655,
+    "(mixed)": 2,
     "Inter": 408
    }
   }
@@ -202,7 +203,7 @@
    "level": "warn",
    "title": "Every colour is bound to a token or a style",
    "count": 0,
-   "summary": "0 of 23483 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
+   "summary": "0 of 23491 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
    "evidence": [
     "split: ",
     "where: ",
@@ -270,7 +271,7 @@
    "level": "warn",
    "title": "Every text layer uses a text style",
    "count": 0,
-   "summary": "0 of 13059 text layers have no text style, in 0 different sizes.",
+   "summary": "0 of 13065 text layers have no text style, in 0 different sizes.",
    "evidence": [
     "where: ",
     "sizes (px): "
@@ -1057,14 +1058,14 @@
     "Desktop": 0,
     "Mobile": 0
    },
-   "direct": 1069,
+   "direct": 1071,
    "aliases": [],
-   "layers": 1069,
+   "layers": 1071,
    "productLayers": 0,
    "components": [
     [
      "(documentation, not a component)",
-     1069
+     1071
     ]
    ],
    "pages": [
@@ -1086,7 +1087,7 @@
     ],
     [
      "🤝 03 · Contribution & Governance",
-     57
+     59
     ],
     [
      "Iconography",
@@ -1221,14 +1222,14 @@
     "Desktop": 16,
     "Mobile": 12
    },
-   "direct": 1460,
+   "direct": 1461,
    "aliases": [],
-   "layers": 1460,
+   "layers": 1461,
    "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
-     1420
+     1421
     ],
     [
      "Section / Columns",
@@ -1298,7 +1299,7 @@
     ],
     [
      "🤝 03 · Contribution & Governance",
-     65
+     66
     ],
     [
      "📝 02 · Changelog",
@@ -1323,14 +1324,14 @@
     "Desktop": 32,
     "Mobile": 24
    },
-   "direct": 977,
+   "direct": 978,
    "aliases": [],
-   "layers": 977,
+   "layers": 978,
    "productLayers": 24,
    "components": [
     [
      "(documentation, not a component)",
-     953
+     954
     ],
     [
      "Section / Full Width",
@@ -1400,7 +1401,7 @@
     ],
     [
      "🤝 03 · Contribution & Governance",
-     27
+     28
     ],
     [
      "🧱 07 · Components: Organisms",
@@ -2556,14 +2557,14 @@
     "Desktop": 999,
     "Mobile": 999
    },
-   "direct": 1185,
+   "direct": 1186,
    "aliases": [],
-   "layers": 1185,
+   "layers": 1186,
    "productLayers": 120,
    "components": [
     [
      "(documentation, not a component)",
-     1065
+     1066
     ],
     [
      "Avatar",
@@ -2674,14 +2675,14 @@
     "Desktop": 1,
     "Mobile": 1
    },
-   "direct": 1016,
+   "direct": 1017,
    "aliases": [],
-   "layers": 1016,
+   "layers": 1017,
    "productLayers": 48,
    "components": [
     [
      "(documentation, not a component)",
-     968
+     969
     ],
     [
      "Table",
@@ -3026,14 +3027,14 @@
     "Desktop": "type-size/20",
     "Mobile": "type-size/20"
    },
-   "direct": 638,
+   "direct": 639,
    "aliases": [],
-   "layers": 638,
+   "layers": 639,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     613
+     614
     ],
     [
      "Section / Columns",
@@ -3091,7 +3092,7 @@
     ],
     [
      "📝 02 · Changelog",
-     24
+     25
     ],
     [
      "🧱 07 · Components: Organisms",
@@ -3108,14 +3109,14 @@
     "Desktop": "type-size/18",
     "Mobile": "type-size/18"
    },
-   "direct": 283,
+   "direct": 284,
    "aliases": [],
-   "layers": 283,
+   "layers": 284,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     258
+     259
     ],
     [
      "Search Bar",
@@ -3165,7 +3166,7 @@
     ],
     [
      "📝 02 · Changelog",
-     22
+     23
     ],
     [
      "Section / Full Width",
@@ -3320,14 +3321,14 @@
     "Desktop": "type-size/16",
     "Mobile": "type-size/16"
    },
-   "direct": 2087,
+   "direct": 2090,
    "aliases": [],
-   "layers": 2087,
+   "layers": 2090,
    "productLayers": 187,
    "components": [
     [
      "(documentation, not a component)",
-     1900
+     1903
     ],
     [
      "Input",
@@ -3466,14 +3467,14 @@
     "Desktop": "type-size/14",
     "Mobile": "type-size/14"
    },
-   "direct": 2392,
+   "direct": 2393,
    "aliases": [],
-   "layers": 2392,
+   "layers": 2393,
    "productLayers": 175,
    "components": [
     [
      "(documentation, not a component)",
-     2217
+     2218
     ],
     [
      "Checkbox",
@@ -3855,12 +3856,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10718,
+   "layers": 10723,
    "productLayers": 982,
    "components": [
     [
      "(documentation, not a component)",
-     9736
+     9741
     ],
     [
      "Button",
@@ -3907,11 +3908,11 @@
      26
     ],
     [
-     "Avatar",
+     "File Uploader",
      24
     ],
     [
-     "File Uploader",
+     "Avatar",
      24
     ],
     [
@@ -3923,11 +3924,11 @@
      23
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
@@ -3951,15 +3952,15 @@
      14
     ],
     [
-     "Person Card",
-     14
-    ],
-    [
      "Filter Bar",
      14
     ],
     [
-     "Toast",
+     "Person Card",
+     14
+    ],
+    [
+     "Cookie Banner",
      13
     ],
     [
@@ -3967,7 +3968,7 @@
      13
     ],
     [
-     "Cookie Banner",
+     "Toast",
      13
     ],
     [
@@ -3987,11 +3988,11 @@
      11
     ],
     [
-     "Side Navigation",
+     "Menu Item",
      10
     ],
     [
-     "Menu Item",
+     "Side Navigation",
      10
     ],
     [
@@ -4015,19 +4016,19 @@
      6
     ],
     [
-     "Code Block",
-     6
-    ],
-    [
-     "Tooltip",
-     6
-    ],
-    [
      "Inline Edit",
      6
     ],
     [
      "Drawer",
+     6
+    ],
+    [
+     "Code Block",
+     6
+    ],
+    [
+     "Tooltip",
      6
     ],
     [
@@ -4078,7 +4079,7 @@
     ],
     [
      "📝 02 · Changelog",
-     349
+     351
     ],
     [
      "Colour",
@@ -4127,12 +4128,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10435,
+   "layers": 10439,
    "productLayers": 938,
    "components": [
     [
      "(documentation, not a component)",
-     9497
+     9501
     ],
     [
      "Button",
@@ -4191,11 +4192,11 @@
      23
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
@@ -4223,7 +4224,7 @@
      14
     ],
     [
-     "Toast",
+     "Cookie Banner",
      13
     ],
     [
@@ -4231,7 +4232,7 @@
      13
     ],
     [
-     "Cookie Banner",
+     "Toast",
      13
     ],
     [
@@ -4251,11 +4252,11 @@
      11
     ],
     [
-     "Side Navigation",
+     "Menu Item",
      10
     ],
     [
-     "Menu Item",
+     "Side Navigation",
      10
     ],
     [
@@ -4283,19 +4284,19 @@
      6
     ],
     [
-     "Code Block",
-     6
-    ],
-    [
-     "Tooltip",
-     6
-    ],
-    [
      "Inline Edit",
      6
     ],
     [
      "Drawer",
+     6
+    ],
+    [
+     "Code Block",
+     6
+    ],
+    [
+     "Tooltip",
      6
     ],
     [
@@ -4346,7 +4347,7 @@
     ],
     [
      "📝 02 · Changelog",
-     336
+     338
     ],
     [
      "Colour",
@@ -4475,10 +4476,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -4564,6 +4561,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -5129,12 +5130,12 @@
     "surface-container-highest",
     "surface-hover"
    ],
-   "layers": 1486,
+   "layers": 1487,
    "productLayers": 123,
    "components": [
     [
      "(documentation, not a component)",
-     1363
+     1364
     ],
     [
      "Avatar",
@@ -5157,10 +5158,6 @@
      7
     ],
     [
-     "Overview Card",
-     6
-    ],
-    [
      "Accordion Item",
      6
     ],
@@ -5174,6 +5171,10 @@
     ],
     [
      "Button",
+     6
+    ],
+    [
+     "Overview Card",
      6
     ],
     [
@@ -5201,10 +5202,6 @@
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
      "Divider",
      2
     ],
@@ -5221,11 +5218,11 @@
      2
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
@@ -5237,8 +5234,8 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Key Stakeholders Card",
+     2
     ],
     [
      "Alert",
@@ -5261,11 +5258,15 @@
      1
     ],
     [
+     "Side Nav Item",
+     1
+    ],
+    [
      ".Avatar / Portrait slot",
      1
     ],
     [
-     "Side Nav Item",
+     "Team Card",
      1
     ]
    ],
@@ -5335,7 +5336,7 @@
      5
     ],
     [
-     "Toggle",
+     "Button",
      2
     ],
     [
@@ -5343,7 +5344,7 @@
      2
     ],
     [
-     "Button",
+     "Toggle",
      2
     ]
    ],
@@ -5357,7 +5358,7 @@
      7
     ],
     [
-     "Toggle",
+     "Button",
      6
     ],
     [
@@ -5365,7 +5366,7 @@
      6
     ],
     [
-     "Button",
+     "Toggle",
      6
     ],
     [
@@ -5390,12 +5391,12 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5024,
+   "layers": 5025,
    "productLayers": 294,
    "components": [
     [
      "(documentation, not a component)",
-     4730
+     4731
     ],
     [
      "Input",
@@ -5462,19 +5463,19 @@
      6
     ],
     [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
-    ],
-    [
      "Team Card",
      5
     ],
     [
      "Section / Full Width",
+     5
+    ],
+    [
+     "Alert",
+     5
+    ],
+    [
+     "Table",
      5
     ],
     [
@@ -5486,6 +5487,10 @@
      4
     ],
     [
+     "Footer",
+     4
+    ],
+    [
      "Menu Item",
      4
     ],
@@ -5494,19 +5499,23 @@
      4
     ],
     [
-     "Footer",
-     4
+     "Content Card",
+     3
     ],
     [
      "Toast",
      3
     ],
     [
-     "Content Card",
-     3
+     "Filter Bar",
+     2
     ],
     [
-     "Filter Bar",
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
      2
     ],
     [
@@ -5522,22 +5531,6 @@
      2
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
-     1
-    ],
-    [
      "Stat Card",
      1
     ],
@@ -5551,6 +5544,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -5647,11 +5648,11 @@
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -5854,11 +5855,11 @@
      6
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -5888,15 +5889,15 @@
      3
     ],
     [
+     "Page rhythm",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
-     2
-    ],
-    [
-     "Page rhythm",
      2
     ]
    ]
@@ -5919,12 +5920,12 @@
     "surface-container-highest",
     "surface-pressed"
    ],
-   "layers": 1398,
+   "layers": 1399,
    "productLayers": 89,
    "components": [
     [
      "(documentation, not a component)",
-     1309
+     1310
     ],
     [
      "Progress Bar",
@@ -5975,10 +5976,6 @@
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
      "Divider",
      2
     ],
@@ -5999,11 +5996,7 @@
      2
     ],
     [
-     "Radio",
-     2
-    ],
-    [
-     "Toggle",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -6011,8 +6004,12 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Radio",
+     2
+    ],
+    [
+     "Toggle",
+     2
     ],
     [
      "Alert",
@@ -6036,6 +6033,10 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Team Card",
      1
     ]
    ],
@@ -6107,11 +6108,11 @@
      8
     ],
     [
-     "Checkbox",
+     "Button",
      6
     ],
     [
-     "Button",
+     "Checkbox",
      6
     ],
     [
@@ -6143,6 +6144,10 @@
      2
     ],
     [
+     "Side Nav Item",
+     1
+    ],
+    [
      ".Avatar / Portrait slot",
      1
     ],
@@ -6160,10 +6165,6 @@
     ],
     [
      "Table Row",
-     1
-    ],
-    [
-     "Side Nav Item",
      1
     ],
     [
@@ -7042,6 +7043,10 @@
      7
     ],
     [
+     ".Slider / In use demo",
+     3
+    ],
+    [
      "Overview Card",
      3
     ],
@@ -7051,10 +7056,6 @@
     ],
     [
      "Section / Header",
-     3
-    ],
-    [
-     ".Slider / In use demo",
      3
     ],
     [
@@ -7596,17 +7597,17 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 6359,
+   "direct": 6363,
    "aliases": [
     "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
-   "layers": 7598,
+   "layers": 7602,
    "productLayers": 504,
    "components": [
     [
      "(documentation, not a component)",
-     7094
+     7098
     ],
     [
      "Button",
@@ -7796,7 +7797,7 @@
     ],
     [
      "📝 02 · Changelog",
-     315
+     317
     ],
     [
      "Form Field",
@@ -7825,17 +7826,17 @@
     "Light": "neutral/750",
     "Dark": "neutral/500"
    },
-   "direct": 4348,
+   "direct": 4349,
    "aliases": [
     "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant"
    ],
-   "layers": 4739,
+   "layers": 4740,
    "productLayers": 256,
    "components": [
     [
      "(documentation, not a component)",
-     4483
+     4484
     ],
     [
      "Checkbox",
@@ -7898,14 +7899,6 @@
      6
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
-     "Section / Full Width",
-     5
-    ],
-    [
      "Alert",
      5
     ],
@@ -7914,8 +7907,12 @@
      5
     ],
     [
-     "Footer",
-     4
+     "Team Card",
+     5
+    ],
+    [
+     "Section / Full Width",
+     5
     ],
     [
      "Menu Item",
@@ -7930,16 +7927,12 @@
      4
     ],
     [
+     "Footer",
+     4
+    ],
+    [
      "Content Card",
      3
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
     ],
     [
      ".Avatar / Portrait slot",
@@ -7951,6 +7944,14 @@
     ],
     [
      "Drawer",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
      2
     ],
     [
@@ -8257,16 +8258,16 @@
     "Light": "neutral/200",
     "Dark": "neutral/800"
    },
-   "direct": 1253,
+   "direct": 1254,
    "aliases": [
     "ctx/outline-variant"
    ],
-   "layers": 1308,
+   "layers": 1309,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     1243
+     1244
     ],
     [
      "Progress Bar",
@@ -8465,7 +8466,7 @@
      3
     ],
     [
-     "Progress Bar",
+     "Navigation Bar",
      2
     ],
     [
@@ -8473,12 +8474,16 @@
      2
     ],
     [
-     "Navigation Bar",
+     "Cookie Banner",
      2
     ],
     [
-     "Cookie Banner",
+     "Progress Bar",
      2
+    ],
+    [
+     "Section / Let's Connect",
+     1
     ],
     [
      "Inline Edit",
@@ -8486,10 +8491,6 @@
     ],
     [
      "Content Card",
-     1
-    ],
-    [
-     "Section / Let's Connect",
      1
     ]
    ],
@@ -8553,11 +8554,11 @@
      6
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -8587,15 +8588,15 @@
      3
     ],
     [
+     "Page rhythm",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
-     2
-    ],
-    [
-     "Page rhythm",
      2
     ]
    ]
@@ -9720,11 +9721,11 @@
    ],
    "pages": [
     [
-     "Figma to Code",
+     "Colour",
      13
     ],
     [
-     "Colour",
+     "Figma to Code",
      13
     ],
     [
@@ -10221,14 +10222,14 @@
     "Light": "brand/midnight",
     "Dark": "brand/midnight"
    },
-   "direct": 280,
+   "direct": 281,
    "aliases": [],
-   "layers": 280,
+   "layers": 281,
    "productLayers": 44,
    "components": [
     [
      "(documentation, not a component)",
-     236
+     237
     ],
     [
      "Avatar",
@@ -10281,7 +10282,7 @@
      13
     ],
     [
-     "🗂️ 10 · Templates & Presentation Layouts",
+     "🤝 03 · Contribution & Governance",
      12
     ]
    ]
@@ -11119,14 +11120,14 @@
     "Desktop": 32,
     "Mobile": 32
    },
-   "direct": 133,
+   "direct": 134,
    "aliases": [],
-   "layers": 133,
+   "layers": 134,
    "productLayers": 26,
    "components": [
     [
      "(documentation, not a component)",
-     107
+     108
     ],
     [
      "Overview Card",
@@ -11164,7 +11165,7 @@
     ],
     [
      "🤝 03 · Contribution & Governance",
-     6
+     7
     ],
     [
      "📝 02 · Changelog",
@@ -14935,11 +14936,11 @@
    ],
    "pages": [
     [
-     "Overview",
+     "Annotation",
      15
     ],
     [
-     "Annotation",
+     "Overview",
      15
     ]
    ]
@@ -15564,12 +15565,12 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5024,
+   "layers": 5025,
    "productLayers": 294,
    "components": [
     [
      "(documentation, not a component)",
-     4730
+     4731
     ],
     [
      "Input",
@@ -15636,19 +15637,19 @@
      6
     ],
     [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
-    ],
-    [
      "Team Card",
      5
     ],
     [
      "Section / Full Width",
+     5
+    ],
+    [
+     "Alert",
+     5
+    ],
+    [
+     "Table",
      5
     ],
     [
@@ -15660,6 +15661,10 @@
      4
     ],
     [
+     "Footer",
+     4
+    ],
+    [
      "Menu Item",
      4
     ],
@@ -15668,19 +15673,23 @@
      4
     ],
     [
-     "Footer",
-     4
+     "Content Card",
+     3
     ],
     [
      "Toast",
      3
     ],
     [
-     "Content Card",
-     3
+     "Filter Bar",
+     2
     ],
     [
-     "Filter Bar",
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
      2
     ],
     [
@@ -15696,22 +15705,6 @@
      2
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
-     1
-    ],
-    [
      "Stat Card",
      1
     ],
@@ -15725,6 +15718,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -15942,12 +15943,12 @@
    "aliases": [
     "accent-purple-container"
    ],
-   "layers": 61,
+   "layers": 62,
    "productLayers": 9,
    "components": [
     [
      "(documentation, not a component)",
-     52
+     53
     ],
     [
      "Avatar",
@@ -15980,11 +15981,11 @@
      8
     ],
     [
-     "📝 02 · Changelog",
-     3
+     "🤝 03 · Contribution & Governance",
+     4
     ],
     [
-     "🤝 03 · Contribution & Governance",
+     "📝 02 · Changelog",
      3
     ],
     [
@@ -16214,14 +16215,14 @@
     "Light": "accent/purple-soft",
     "Dark": "accent/purple-soft"
    },
-   "direct": 60,
+   "direct": 61,
    "aliases": [],
-   "layers": 60,
+   "layers": 61,
    "productLayers": 9,
    "components": [
     [
      "(documentation, not a component)",
-     51
+     52
     ],
     [
      "Avatar",
@@ -16254,11 +16255,11 @@
      8
     ],
     [
-     "📝 02 · Changelog",
-     3
+     "🤝 03 · Contribution & Governance",
+     4
     ],
     [
-     "🤝 03 · Contribution & Governance",
+     "📝 02 · Changelog",
      3
     ],
     [
@@ -19446,12 +19447,12 @@
     "font-size/footnote",
     "font-size/label"
    ],
-   "layers": 2895,
+   "layers": 2896,
    "productLayers": 182,
    "components": [
     [
      "(documentation, not a component)",
-     2713
+     2714
     ],
     [
      "Checkbox",
@@ -19684,12 +19685,12 @@
     "font-size/button",
     "font-size/h7"
    ],
-   "layers": 2940,
+   "layers": 2943,
    "productLayers": 327,
    "components": [
     [
      "(documentation, not a component)",
-     2613
+     2616
     ],
     [
      "Button",
@@ -20017,12 +20018,12 @@
     "font-size/body-lg",
     "font-size/h6"
    ],
-   "layers": 474,
+   "layers": 475,
    "productLayers": 45,
    "components": [
     [
      "(documentation, not a component)",
-     429
+     430
     ],
     [
      "Search Bar",
@@ -20049,12 +20050,24 @@
      3
     ],
     [
+     "Accordion Item",
+     2
+    ],
+    [
      "Section / Quote",
      2
     ],
     [
-     "Accordion Item",
-     2
+     "Empty State",
+     1
+    ],
+    [
+     "Modal",
+     1
+    ],
+    [
+     "Filter Bar",
+     1
     ],
     [
      "Key Stakeholders Card",
@@ -20074,18 +20087,6 @@
     ],
     [
      "Cookie Banner",
-     1
-    ],
-    [
-     "Empty State",
-     1
-    ],
-    [
-     "Modal",
-     1
-    ],
-    [
-     "Filter Bar",
      1
     ]
    ],
@@ -20120,7 +20121,7 @@
     ],
     [
      "📝 02 · Changelog",
-     22
+     23
     ]
    ]
   },
@@ -20137,12 +20138,12 @@
    "aliases": [
     "font-size/h5"
    ],
-   "layers": 638,
+   "layers": 639,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     613
+     614
     ],
     [
      "Section / Columns",
@@ -20200,7 +20201,7 @@
     ],
     [
      "📝 02 · Changelog",
-     24
+     25
     ],
     [
      "🧱 07 · Components: Organisms",
