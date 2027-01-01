@@ -675,7 +675,7 @@
   ]
  },
  "summary": {
-  "added": 108,
+  "added": 109,
   "components": [
    47,
    54
@@ -690,14 +690,14 @@
   "valueChanges": 51,
   "variables": [
    254,
-   330
+   331
   ],
   "variants": [
    243,
    326
   ]
  },
- "to": "2027-01-01T16:49:19.342Z",
+ "to": "2027-01-01T16:57:58.741Z",
  "variables": {
   "added": [
    [
@@ -784,6 +784,11 @@
     "Accessibility",
     "type-size/56",
     "Default: 56; Text 200%: 112"
+   ],
+   [
+    "Component",
+    "component/alert/title-offset",
+    "Desktop: 5; Mobile: 5"
    ],
    [
     "Component",

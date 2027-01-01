@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 108,
+  "variablesCreated": 109,
   "variablesRenamed": 51,
-  "variablesUpdated": 247
+  "variablesUpdated": 248
  },
  "variables": {
   "create": [
@@ -133,6 +133,12 @@
     "collection": "Accessibility",
     "id": "VariableID:1122:37464",
     "name": "type-size/56",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1427:17445",
+    "name": "component/alert/title-offset",
     "type": "FLOAT"
    },
    {
@@ -1573,6 +1579,24 @@
      },
      "Text 200%": {
       "value": 112
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--alert-title-offset)",
+    "collection": "Component",
+    "description": "Top inset that aligns the first title line with the alert icon.",
+    "id": "VariableID:1427:17445",
+    "name": "component/alert/title-offset",
+    "scopes": [
+     "GAP"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 5
+     },
+     "Mobile": {
+      "value": 5
      }
     }
    },

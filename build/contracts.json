@@ -116,6 +116,7 @@
       "--alert-gap",
       "--alert-padding-h",
       "--alert-padding-v",
+      "--alert-title-offset",
       "--border-width-hairline",
       "--container-radius",
       "--error-container",
