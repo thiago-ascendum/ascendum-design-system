@@ -1,0 +1,55 @@
+name: Button and form rehearsal
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/preview-test.yml'
+      - 'automation/verify-preview.mjs'
+  repository_dispatch:
+    types: [figma_library_publish]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    if: github.event_name != 'repository_dispatch' || (github.event.repository.private == false && github.event.client_payload.file_key == vars.FIGMA_FILE_KEY && vars.FIGMA_FILE_KEY != '')
+    runs-on: ubuntu-latest
+    env:
+      STORYBOOK_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build reference from checked-in design data
+        run: |
+          npm run build:site
+          mv dist "$RUNNER_TEMP/reference"
+      - name: Simulate a change in this runner only
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'
+          import assert from 'node:assert/strict'
+          const path='build/ds-snapshot.json'
+          const snapshot=JSON.parse(fs.readFileSync(path))
+          const matches=snapshot.variables.filter(v=>v.codeSyntax==='var(--button-padding-h)')
+          assert.equal(matches.length,1)
+          const [padding]=matches
+          for(const mode of ['Mobile','Desktop']){
+            assert(Number.isFinite(padding.values[mode].value))
+            padding.values[mode].value+=4
+          }
+          fs.writeFileSync(path,JSON.stringify(snapshot))
+          JS
+          npm run checks
+          npm run build-storybook
+          npm run check:contrast
+      - name: Verify the button, form and restoration
+        run: |
+          export CHROME_PATH="$(command -v google-chrome)"
+          node automation/verify-preview.mjs "$RUNNER_TEMP/reference"
+          echo 'Simulated padding change only. No live Figma read, proposal or publication.' >> "$GITHUB_STEP_SUMMARY"
+          cat ../measurements.json >> "$GITHUB_STEP_SUMMARY"

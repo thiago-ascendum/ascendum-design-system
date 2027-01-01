@@ -57,6 +57,13 @@ describe("Figma webhook receiver", () => {
     assert.equal(github.mock.callCount(), 0);
   };
 
+  test("malformed and oversized variable lists never reach GitHub", async () => {
+    for (const modified_variables of [null, {}, [null], [{}], [{name:" "}], [{name:"a".repeat(181)}]]) {
+      await expectNoCall(await send(publish({ modified_variables })), 400);
+    }
+    await expectNoCall(await send(publish({ modified_variables: Array(400).fill({name:"a".repeat(180)}) })), 413);
+  });
+
   test("wrong path is 404", async () => {
     await expectNoCall(await send(publish(), { path: "/other" }), 404);
     await expectNoCall(await send(publish(), { path: "/figma/extra" }), 404);

@@ -32,7 +32,7 @@ export function readSamples(previous,nodes){
   for(const c of previous.collections){
     const modes=schema.collections[c.id]
     assert.deepEqual(modes.map(m=>m.name),c.modes)
-    variableCollections[c.id]={id:c.id,name:c.name,modes,defaultModeId:modes[0].modeId}
+    variableCollections[c.id]={id:c.id,name:c.name,hiddenFromPublishing:!c.published,modes,defaultModeId:modes[0].modeId}
   }
   for(const v of previous.variables){
     variables[v.id]={id:v.id,name:v.name,variableCollectionId:v.collectionId,
@@ -84,6 +84,16 @@ export function validateEvent(event,key,file,previous){
   assert(Number.isFinite(Date.parse(p.timestamp)))
   assert(Date.parse(file.lastModified)<=Date.parse(p.timestamp),'Newer edits after publish')
   assert.match(file.version,/^\d+$/)
+  const baseline=previous.meta.figmaVersion
+  const saved=Date.parse(baseline?.savedAt)
+  assert(baseline?.id && Number.isFinite(saved),'Missing saved Figma baseline')
+  // File responses use second precision. Two distinct versions in the
+  // same second have no reliable ordering, so request a separate review.
+  const floor=Math.floor(saved/1000)*1000
+  const observed=Date.parse(file.lastModified)
+  assert(Date.parse(p.timestamp)>=floor,'Publication predates baseline')
+  assert(observed>=floor && (file.version===baseline.id || observed>floor),
+    'Older or ambiguous Figma version')
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
@@ -92,17 +102,26 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   assert.equal(key,previous.meta.fileKey)
   assert.match(key,/^[a-zA-Z0-9]+$/)
   assert(token)
-  const event=json(path)
-  const res=await fetch('https://api.figma.com/v1/files/'+key,{headers:{'X-Figma-Token':token},redirect:'error'})
+  const audit=process.env.GITHUB_EVENT_NAME==='workflow_dispatch'
+  const baseline=previous.meta.figmaVersion.id
+  assert.match(baseline,/^\d+$/)
+  const event=audit?null:json(path)
+  const suffix=audit?'?version='+baseline:''
+  const res=await fetch('https://api.figma.com/v1/files/'+key+suffix,{headers:{'X-Figma-Token':token},redirect:'error'})
   if(!res.ok)throw Error('File access failed '+res.status)
   const file=await res.json()
-  validateEvent(event,key,file,previous)
+  if(audit)assert.equal(file.version,baseline,'Different version returned')
+  else validateEvent(event,key,file,previous)
   const data=fromFile(file,previous)
   const write=(name,obj)=>fs.writeFileSync(dir+'/'+name,JSON.stringify(obj),{mode:0o600,flag:'wx'})
   write('design.json',file)
   write('observed.json',data)
   execFileSync('python3',['pipeline/01e_snapshot_rest.py',key,dir+'/figma-snapshot.json',
     '--file-json',dir+'/design.json','--variables-json',dir+'/observed.json',
-    '--previous',previousPath,'--version-title','Library publish '+event.client_payload.timestamp],{stdio:'inherit'})
-  fs.appendFileSync(process.env.GITHUB_OUTPUT,'ready=true\n')
+    '--previous',previousPath,'--version-title',audit?'Organization audit':'Library publish '+event.client_payload.timestamp],{stdio:'inherit'})
+  if(audit){
+    const {designKey}=await import('./design-key.mjs')
+    assert.equal(designKey(previous),designKey(json(dir+'/figma-snapshot.json')),'Audit differs from saved design')
+  }
+  fs.appendFileSync(process.env.GITHUB_OUTPUT,'ready='+(!audit)+'\n')
 }
