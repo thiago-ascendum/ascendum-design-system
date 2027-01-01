@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 105,
+  "variablesCreated": 106,
   "variablesRenamed": 51,
-  "variablesUpdated": 244
+  "variablesUpdated": 245
  },
  "variables": {
   "create": [
@@ -145,6 +145,12 @@
     "collection": "Component",
     "id": "VariableID:1237:4630",
     "name": "component/group-card/list-gap",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1427:17178",
+    "name": "component/input/height",
     "type": "FLOAT"
    },
    {
@@ -1818,6 +1824,24 @@
     "values": {
      "Desktop": {
       "value": 8
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--input-height)",
+    "collection": "Component",
+    "description": "Height of a single-line input including its border. Allow more space for enlarged text.",
+    "id": "VariableID:1427:17178",
+    "name": "component/input/height",
+    "scopes": [
+     "WIDTH_HEIGHT"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 47
+     },
+     "Mobile": {
+      "value": 47
      }
     }
    },

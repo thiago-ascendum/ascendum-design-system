@@ -58,6 +58,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--button-padding-h` | component/button/padding-h | 28 | 22 | Horizontal button padding |
 | `--button-padding-v` | component/button/padding-v | 16 | 12 | Button: top and bottom padding |
 | `--form-field-gap` | component/form-field/gap | 8 |  | Gap between label, field and message. |
+| `--input-height` | component/input/height | 47 |  | Height of a single-line input including its border |
 | `--input-padding-h` | component/input/padding-h | 16 |  | Input: left and right padding. |
 | `--input-padding-v` | component/input/padding-v | 18 |  | Input: top and bottom padding. |
 | `--input-textarea-min` | component/input/textarea-min | 80 |  | Minimum height for a multiline field, from textarea.field-input in components-fields.html. |
