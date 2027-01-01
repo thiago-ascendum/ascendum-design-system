@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T15:59:47.691Z",
-  "nodes": 34425,
+  "generatedAt": "2027-01-01T16:06:18.706Z",
+  "nodes": 34418,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439497457637846286",
-   "title": "1.3 · Contrast checks",
-   "savedAt": "2027-01-01T15:59:47.691Z",
+   "id": "2439511329834365610",
+   "title": "2.1 · Input content",
+   "savedAt": "2027-01-01T16:06:18.705Z",
    "status": "saved"
   },
   "aliasCount": 172,
@@ -26,13 +26,13 @@
    "tokens": 327,
    "collections": 6,
    "componentSets": 42,
-   "variants": 323,
+   "variants": 321,
    "icons": 211,
    "textStyles": 21,
-   "textLayers": 12993,
-   "paints": 23446,
+   "textLayers": 12991,
+   "paints": 23438,
    "fonts": {
-    "Barlow": 12585,
+    "Barlow": 12583,
     "Inter": 408
    }
   }
@@ -202,7 +202,7 @@
    "level": "warn",
    "title": "Every colour is bound to a token or a style",
    "count": 0,
-   "summary": "0 of 23446 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
+   "summary": "0 of 23438 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
    "evidence": [
     "split: ",
     "where: ",
@@ -270,7 +270,7 @@
    "level": "warn",
    "title": "Every text layer uses a text style",
    "count": 0,
-   "summary": "0 of 12993 text layers have no text style, in 0 different sizes.",
+   "summary": "0 of 12991 text layers have no text style, in 0 different sizes.",
    "evidence": [
     "where: ",
     "sizes (px): "
@@ -402,11 +402,11 @@
    "level": "decision",
    "title": "Components over the variant budget (12)",
    "count": 5,
-   "summary": "323 variants across 42 component sets. The audit says 'probably half can go'. This lists each set with its axes, so the cut is a decision per axis, not a redesign.",
+   "summary": "321 variants across 42 component sets. The audit says 'probably half can go'. This lists each set with its axes, so the cut is a decision per axis, not a redesign.",
    "evidence": [
     "Button: 36 = Style(3) x State(6) x Format(2)",
     "Checkbox: 30 = Checked(3) x State(5) x Layout(2)",
-    "Input: 30 = Type(2) x State(8) x Content(2)",
+    "Input: 28 = Type(2) x State(7) x Content(2)",
     "Slider: 25 = State(5) x Position(5)",
     "Avatar: 24 = Size(3) x Tone(4) x Content(2)",
     "Form Field: 12 = Type(2) x State(6)",
@@ -439,14 +439,14 @@
     "neutral/100 #F5F5F5: 1 tokens alias it, 5 component layers reached",
     "neutral/200 #ECECEC: 8 tokens alias it, 123 component layers reached",
     "neutral/400 #D6D6D6: 4 tokens alias it, 17 component layers reached",
-    "neutral/500 #C0C0C0: 4 tokens alias it, 296 component layers reached",
+    "neutral/500 #C0C0C0: 4 tokens alias it, 294 component layers reached",
     "neutral/600 #999999: 3 tokens alias it, 69 component layers reached",
     "neutral/650 #888888: 1 tokens alias it, 58 component layers reached",
     "neutral/700 #777777: 2 tokens alias it, 11 component layers reached",
-    "neutral/750 #6F6F6F: 4 tokens alias it, 296 component layers reached",
+    "neutral/750 #6F6F6F: 4 tokens alias it, 294 component layers reached",
     "neutral/800 #555555: 7 tokens alias it, 89 component layers reached",
     "neutral/850 #444444: 6 tokens alias it, 56 component layers reached",
-    "neutral/900 #2A2A2A: 2 tokens alias it, 178 component layers reached",
+    "neutral/900 #2A2A2A: 2 tokens alias it, 176 component layers reached",
     "neutral/925 #262626: 1 tokens alias it, 38 component layers reached"
    ],
    "gary": [
@@ -521,7 +521,7 @@
   },
   {
    "name": "Input",
-   "variants": 30,
+   "variants": 28,
    "axes": {
     "Type": [
      "Text",
@@ -532,7 +532,6 @@
      "Disabled",
      "Error",
      "Error focus",
-     "Filled",
      "Focus",
      "Hover",
      "Read only"
@@ -2239,10 +2238,10 @@
     "Desktop": 4,
     "Mobile": 4
    },
-   "direct": 947,
+   "direct": 945,
    "aliases": [],
-   "layers": 947,
-   "productLayers": 134,
+   "layers": 945,
+   "productLayers": 132,
    "components": [
     [
      "(documentation, not a component)",
@@ -2250,7 +2249,7 @@
     ],
     [
      "Input",
-     38
+     36
     ],
     [
      "Form Field",
@@ -2332,7 +2331,7 @@
     ],
     [
      "Input",
-     80
+     78
     ],
     [
      "Form Field",
@@ -3069,14 +3068,14 @@
     "Desktop": "type-size/20",
     "Mobile": "type-size/20"
    },
-   "direct": 626,
+   "direct": 627,
    "aliases": [],
-   "layers": 626,
+   "layers": 627,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     601
+     602
     ],
     [
      "Section / Columns",
@@ -3151,14 +3150,14 @@
     "Desktop": "type-size/18",
     "Mobile": "type-size/18"
    },
-   "direct": 273,
+   "direct": 274,
    "aliases": [],
-   "layers": 273,
+   "layers": 274,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     248
+     249
     ],
     [
      "Search Bar",
@@ -3215,12 +3214,12 @@
      16
     ],
     [
-     "🗂️ 10 · Templates & Presentation Layouts",
+     "📝 02 · Changelog",
      13
     ],
     [
-     "📝 02 · Changelog",
-     12
+     "🗂️ 10 · Templates & Presentation Layouts",
+     13
     ],
     [
      "Section / Showcase",
@@ -3367,10 +3366,10 @@
     "Desktop": "type-size/16",
     "Mobile": "type-size/16"
    },
-   "direct": 2057,
+   "direct": 2055,
    "aliases": [],
-   "layers": 2057,
-   "productLayers": 189,
+   "layers": 2055,
+   "productLayers": 187,
    "components": [
     [
      "(documentation, not a component)",
@@ -3378,7 +3377,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Jira Annotation",
@@ -3492,7 +3491,7 @@
     ],
     [
      "Input",
-     77
+     75
     ],
     [
      "Form Field",
@@ -3803,10 +3802,10 @@
     "Desktop": "type-size/13",
     "Mobile": "type-size/13"
    },
-   "direct": 3100,
+   "direct": 3098,
    "aliases": [],
-   "layers": 3100,
-   "productLayers": 67,
+   "layers": 3098,
+   "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
@@ -3814,7 +3813,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Form Field",
@@ -3844,7 +3843,7 @@
     ],
     [
      "Input",
-     117
+     115
     ],
     [
      "Button",
@@ -3900,12 +3899,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10729,
-   "productLayers": 991,
+   "layers": 10725,
+   "productLayers": 985,
    "components": [
     [
      "(documentation, not a component)",
-     9738
+     9740
     ],
     [
      "Button",
@@ -3917,7 +3916,7 @@
     ],
     [
      "Input",
-     76
+     70
     ],
     [
      "Slider",
@@ -3968,11 +3967,11 @@
      23
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
@@ -3996,16 +3995,12 @@
      14
     ],
     [
-     "Filter Bar",
-     14
-    ],
-    [
      "Person Card",
      14
     ],
     [
-     "Cookie Banner",
-     13
+     "Filter Bar",
+     14
     ],
     [
      "Toast",
@@ -4013,6 +4008,10 @@
     ],
     [
      "Side Nav Item",
+     13
+    ],
+    [
+     "Cookie Banner",
      13
     ],
     [
@@ -4056,19 +4055,19 @@
      7
     ],
     [
-     "Section / Quote",
-     6
-    ],
-    [
-     "Inline Edit",
-     6
-    ],
-    [
      "Code Block",
      6
     ],
     [
      "Tooltip",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
+    ],
+    [
+     "Inline Edit",
      6
     ],
     [
@@ -4096,11 +4095,11 @@
      2
     ],
     [
-     "Progress Bar",
+     "Location Card",
      2
     ],
     [
-     "Location Card",
+     "Progress Bar",
      2
     ],
     [
@@ -4131,7 +4130,7 @@
     ],
     [
      "📝 02 · Changelog",
-     329
+     331
     ],
     [
      "Form Field",
@@ -4139,7 +4138,7 @@
     ],
     [
      "Input",
-     250
+     244
     ]
    ]
   },
@@ -4174,12 +4173,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10446,
-   "productLayers": 947,
+   "layers": 10442,
+   "productLayers": 941,
    "components": [
     [
      "(documentation, not a component)",
-     9499
+     9501
     ],
     [
      "Button",
@@ -4191,7 +4190,7 @@
     ],
     [
      "Input",
-     76
+     70
     ],
     [
      "Slider",
@@ -4238,11 +4237,11 @@
      23
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
@@ -4270,15 +4269,15 @@
      14
     ],
     [
-     "Cookie Banner",
-     13
-    ],
-    [
      "Toast",
      13
     ],
     [
      "Side Nav Item",
+     13
+    ],
+    [
+     "Cookie Banner",
      13
     ],
     [
@@ -4326,19 +4325,19 @@
      7
     ],
     [
-     "Section / Quote",
-     6
-    ],
-    [
-     "Inline Edit",
-     6
-    ],
-    [
      "Code Block",
      6
     ],
     [
      "Tooltip",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
+    ],
+    [
+     "Inline Edit",
      6
     ],
     [
@@ -4366,11 +4365,11 @@
      2
     ],
     [
-     "Progress Bar",
+     "Location Card",
      2
     ],
     [
-     "Location Card",
+     "Progress Bar",
      2
     ],
     [
@@ -4397,7 +4396,7 @@
     ],
     [
      "📝 02 · Changelog",
-     316
+     318
     ],
     [
      "Colour",
@@ -4409,7 +4408,7 @@
     ],
     [
      "Input",
-     250
+     244
     ]
    ]
   },
@@ -4430,8 +4429,8 @@
     "on-warning",
     "surface-container"
    ],
-   "layers": 1450,
-   "productLayers": 178,
+   "layers": 1448,
+   "productLayers": 176,
    "components": [
     [
      "(documentation, not a component)",
@@ -4443,7 +4442,7 @@
     ],
     [
      "Input",
-     23
+     21
     ],
     [
      "Form Field",
@@ -4641,7 +4640,7 @@
     ],
     [
      "Input",
-     59
+     57
     ],
     [
      "Form Field",
@@ -5084,6 +5083,10 @@
      6
     ],
     [
+     "Checkbox",
+     6
+    ],
+    [
      "Accordion Item",
      6
     ],
@@ -5092,19 +5095,15 @@
      6
     ],
     [
-     "Checkbox",
-     6
-    ],
-    [
      "Button",
      6
     ],
     [
-     "Jira Annotation",
+     "Slider",
      5
     ],
     [
-     "Slider",
+     "Jira Annotation",
      5
     ],
     [
@@ -5128,6 +5127,10 @@
      2
     ],
     [
+     "Toggle",
+     2
+    ],
+    [
      "Divider",
      2
     ],
@@ -5144,10 +5147,6 @@
      2
     ],
     [
-     "Toggle",
-     2
-    ],
-    [
      "Radio",
      2
     ],
@@ -5158,6 +5157,10 @@
     [
      "Search Bar",
      2
+    ],
+    [
+     "Side Nav Item",
+     1
     ],
     [
      "Team Card",
@@ -5181,10 +5184,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Side Nav Item",
      1
     ],
     [
@@ -5312,8 +5311,8 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5011,
-   "productLayers": 296,
+   "layers": 5009,
+   "productLayers": 294,
    "components": [
     [
      "(documentation, not a component)",
@@ -5321,7 +5320,7 @@
     ],
     [
      "Input",
-     44
+     42
     ],
     [
      "Checkbox",
@@ -5348,15 +5347,15 @@
      11
     ],
     [
-     "Search Bar",
-     10
-    ],
-    [
      "Radio",
      10
     ],
     [
      "Toggle",
+     10
+    ],
+    [
+     "Search Bar",
      10
     ],
     [
@@ -5384,10 +5383,6 @@
      6
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
      "Alert",
      5
     ],
@@ -5396,7 +5391,15 @@
      5
     ],
     [
-     "Footer",
+     "Team Card",
+     5
+    ],
+    [
+     "Menu Item",
+     4
+    ],
+    [
+     "Table Row",
      4
     ],
     [
@@ -5408,15 +5411,11 @@
      4
     ],
     [
-     "Menu Item",
+     "Footer",
      4
     ],
     [
-     "Table Row",
-     4
-    ],
-    [
-     "Section / Full Width",
+     "Content Card",
      3
     ],
     [
@@ -5424,24 +5423,8 @@
      3
     ],
     [
-     "Content Card",
+     "Section / Full Width",
      3
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Filter Bar",
-     2
     ],
     [
      ".Avatar / Portrait slot",
@@ -5456,12 +5439,20 @@
      2
     ],
     [
-     "Code Block",
-     1
+     "Filter Bar",
+     2
     ],
     [
-     "Cookie Banner",
-     1
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
     ],
     [
      "Stat Card",
@@ -5477,6 +5468,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -5507,7 +5506,7 @@
     ],
     [
      "Input",
-     143
+     141
     ],
     [
      "Checkbox",
@@ -5565,10 +5564,6 @@
      3
     ],
     [
-     "Section / Quote",
-     2
-    ],
-    [
      "Divider",
      2
     ],
@@ -5582,6 +5577,10 @@
     ],
     [
      "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
      2
     ],
     [
@@ -5865,20 +5864,24 @@
      8
     ],
     [
+     "Table",
+     7
+    ],
+    [
      "Skeleton",
      7
     ],
     [
-     "Table",
-     7
+     "Checkbox",
+     6
     ],
     [
      "Overview Card",
      6
     ],
     [
-     "Checkbox",
-     6
+     "Slider",
+     5
     ],
     [
      "Accordion Item",
@@ -5893,10 +5896,6 @@
      5
     ],
     [
-     "Slider",
-     5
-    ],
-    [
      "Input",
      4
     ],
@@ -5907,6 +5906,18 @@
     [
      "Person Card",
      3
+    ],
+    [
+     "Button",
+     2
+    ],
+    [
+     "Radio",
+     2
+    ],
+    [
+     "Toggle",
+     2
     ],
     [
      "Key Stakeholders Card",
@@ -5930,18 +5941,6 @@
     ],
     [
      "Content Card",
-     2
-    ],
-    [
-     "Toggle",
-     2
-    ],
-    [
-     "Button",
-     2
-    ],
-    [
-     "Radio",
      2
     ],
     [
@@ -6041,11 +6040,11 @@
      8
     ],
     [
-     "Checkbox",
+     "Button",
      6
     ],
     [
-     "Button",
+     "Checkbox",
      6
     ],
     [
@@ -6053,11 +6052,11 @@
      5
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
@@ -6081,6 +6080,10 @@
      1
     ],
     [
+     "Inline Edit",
+     1
+    ],
+    [
      ".Avatar / Portrait slot",
      1
     ],
@@ -6099,10 +6102,6 @@
     [
      "Table Row",
      1
-    ],
-    [
-     "Inline Edit",
-     1
     ]
    ],
    "pages": [
@@ -6115,11 +6114,11 @@
      13
     ],
     [
-     "Checkbox",
+     "Input",
      12
     ],
     [
-     "Input",
+     "Checkbox",
      12
     ],
     [
@@ -6135,7 +6134,7 @@
      7
     ],
     [
-     "Toggle",
+     "Table",
      6
     ]
    ]
@@ -6153,8 +6152,8 @@
     "ctx/surface-container",
     "surface-container"
    ],
-   "layers": 1418,
-   "productLayers": 178,
+   "layers": 1416,
+   "productLayers": 176,
    "components": [
     [
      "(documentation, not a component)",
@@ -6166,7 +6165,7 @@
     ],
     [
      "Input",
-     23
+     21
     ],
     [
      "Form Field",
@@ -6364,7 +6363,7 @@
     ],
     [
      "Input",
-     59
+     57
     ],
     [
      "Form Field",
@@ -7071,12 +7070,12 @@
     "Light": "brand/white",
     "Dark": "neutral/900"
    },
-   "direct": 1412,
+   "direct": 1410,
    "aliases": [
     "ctx/surface-container"
    ],
-   "layers": 1417,
-   "productLayers": 178,
+   "layers": 1415,
+   "productLayers": 176,
    "components": [
     [
      "(documentation, not a component)",
@@ -7088,7 +7087,7 @@
     ],
     [
      "Input",
-     23
+     21
     ],
     [
      "Form Field",
@@ -7169,10 +7168,6 @@
     [
      "Side Navigation",
      2
-    ],
-    [
-     "Overview Card",
-     1
     ],
     [
      "Avatar",
@@ -7265,6 +7260,10 @@
     [
      "Filter Bar",
      1
+    ],
+    [
+     "Overview Card",
+     1
     ]
    ],
    "pages": [
@@ -7286,7 +7285,7 @@
     ],
     [
      "Input",
-     59
+     57
     ],
     [
      "Form Field",
@@ -7428,6 +7427,10 @@
      6
     ],
     [
+     "Tooltip",
+     4
+    ],
+    [
      "Overview Card",
      4
     ],
@@ -7436,8 +7439,8 @@
      4
     ],
     [
-     "Tooltip",
-     4
+     "Toast",
+     3
     ],
     [
      "Section / Columns",
@@ -7448,8 +7451,8 @@
      3
     ],
     [
-     "Toast",
-     3
+     "Tab",
+     2
     ],
     [
      "Footer",
@@ -7468,8 +7471,20 @@
      2
     ],
     [
-     "Tab",
-     2
+     "Code Block",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Side Navigation",
+     1
+    ],
+    [
+     "Cookie Banner",
+     1
     ],
     [
      "Key Stakeholders Card",
@@ -7485,22 +7500,6 @@
     ],
     [
      "Logo Strip",
-     1
-    ],
-    [
-     "Code Block",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Side Navigation",
-     1
-    ],
-    [
-     "Cookie Banner",
      1
     ]
    ],
@@ -7518,11 +7517,11 @@
      22
     ],
     [
-     "Section / Full Width",
+     "Combobox",
      22
     ],
     [
-     "Combobox",
+     "Section / Full Width",
      22
     ],
     [
@@ -7548,24 +7547,24 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 6300,
+   "direct": 6298,
    "aliases": [
     "ctx/on-surface"
    ],
-   "layers": 7599,
-   "productLayers": 512,
+   "layers": 7597,
+   "productLayers": 508,
    "components": [
     [
      "(documentation, not a component)",
-     7087
-    ],
-    [
-     "Input",
-     46
+     7089
     ],
     [
      "Button",
      44
+    ],
+    [
+     "Input",
+     42
     ],
     [
      "Form Field",
@@ -7751,7 +7750,7 @@
     ],
     [
      "📝 02 · Changelog",
-     295
+     297
     ],
     [
      "Form Field",
@@ -7763,7 +7762,7 @@
     ],
     [
      "Input",
-     174
+     170
     ],
     [
      "Table",
@@ -7780,12 +7779,12 @@
     "Light": "neutral/750",
     "Dark": "neutral/500"
    },
-   "direct": 4335,
+   "direct": 4333,
    "aliases": [
     "ctx/on-surface-variant"
    ],
-   "layers": 4699,
-   "productLayers": 257,
+   "layers": 4697,
+   "productLayers": 255,
    "components": [
     [
      "(documentation, not a component)",
@@ -7797,7 +7796,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Avatar",
@@ -7963,7 +7962,7 @@
     ],
     [
      "Input",
-     117
+     115
     ]
    ]
   },
@@ -8078,7 +8077,7 @@
      17
     ],
     [
-     "Toast",
+     "Navigation Bar",
      10
     ],
     [
@@ -8086,7 +8085,7 @@
      10
     ],
     [
-     "Navigation Bar",
+     "Toast",
      10
     ],
     [
@@ -8106,10 +8105,6 @@
      7
     ],
     [
-     "Combobox",
-     6
-    ],
-    [
      "Team Card",
      6
     ],
@@ -8122,15 +8117,19 @@
      6
     ],
     [
+     "Combobox",
+     6
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
      "Toggle",
      5
     ],
     [
      "Code Block",
-     5
-    ],
-    [
-     "Section / Let's Connect",
      5
     ],
     [
@@ -8158,15 +8157,15 @@
      3
     ],
     [
+     "Section / Showcase",
+     2
+    ],
+    [
      "Tab",
      2
     ],
     [
      "Tooltip",
-     2
-    ],
-    [
-     "Section / Showcase",
      2
     ],
     [
@@ -8362,12 +8361,12 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 699,
+   "direct": 697,
    "aliases": [
     "ctx/outline"
    ],
-   "layers": 816,
-   "productLayers": 162,
+   "layers": 814,
+   "productLayers": 160,
    "components": [
     [
      "(documentation, not a component)",
@@ -8386,12 +8385,12 @@
      15
     ],
     [
-     "Input",
-     14
-    ],
-    [
      "Toggle",
      13
+    ],
+    [
+     "Input",
+     12
     ],
     [
      "Button",
@@ -8426,7 +8425,7 @@
      3
     ],
     [
-     "Navigation Bar",
+     "Progress Bar",
      2
     ],
     [
@@ -8434,16 +8433,12 @@
      2
     ],
     [
+     "Navigation Bar",
+     2
+    ],
+    [
      "Cookie Banner",
      2
-    ],
-    [
-     "Progress Bar",
-     2
-    ],
-    [
-     "Section / Let's Connect",
-     1
     ],
     [
      "Inline Edit",
@@ -8451,6 +8446,10 @@
     ],
     [
      "Content Card",
+     1
+    ],
+    [
+     "Section / Let's Connect",
      1
     ]
    ],
@@ -9685,11 +9684,11 @@
    ],
    "pages": [
     [
-     "Figma to Code",
+     "Colour",
      13
     ],
     [
-     "Colour",
+     "Figma to Code",
      13
     ],
     [
@@ -9960,10 +9959,10 @@
     "Desktop": 1.5,
     "Mobile": 1.5
    },
-   "direct": 595,
+   "direct": 593,
    "aliases": [],
-   "layers": 595,
-   "productLayers": 121,
+   "layers": 593,
+   "productLayers": 119,
    "components": [
     [
      "(documentation, not a component)",
@@ -9975,7 +9974,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Form Field",
@@ -10029,7 +10028,7 @@
     ],
     [
      "Input",
-     66
+     64
     ],
     [
      "Form Field",
@@ -10448,10 +10447,10 @@
     "Desktop": 18,
     "Mobile": 18
    },
-   "direct": 194,
+   "direct": 192,
    "aliases": [],
-   "layers": 194,
-   "productLayers": 42,
+   "layers": 192,
+   "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
@@ -10459,7 +10458,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Form Field",
@@ -10469,7 +10468,7 @@
    "pages": [
     [
      "Input",
-     66
+     64
     ],
     [
      "Form Field",
@@ -10510,10 +10509,10 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 194,
+   "direct": 192,
    "aliases": [],
-   "layers": 194,
-   "productLayers": 42,
+   "layers": 192,
+   "productLayers": 40,
    "components": [
     [
      "(documentation, not a component)",
@@ -10521,7 +10520,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Form Field",
@@ -10531,7 +10530,7 @@
    "pages": [
     [
      "Input",
-     66
+     64
     ],
     [
      "Form Field",
@@ -10572,10 +10571,10 @@
     "Desktop": 80,
     "Mobile": 80
    },
-   "direct": 54,
+   "direct": 53,
    "aliases": [],
-   "layers": 54,
-   "productLayers": 21,
+   "layers": 53,
+   "productLayers": 20,
    "components": [
     [
      "(documentation, not a component)",
@@ -10583,7 +10582,7 @@
     ],
     [
      "Input",
-     15
+     14
     ],
     [
      "Form Field",
@@ -10593,7 +10592,7 @@
    "pages": [
     [
      "Input",
-     29
+     28
     ],
     [
      "Form Field",
@@ -14908,11 +14907,11 @@
    ],
    "pages": [
     [
-     "Overview",
+     "Annotation",
      15
     ],
     [
-     "Annotation",
+     "Overview",
      15
     ]
    ]
@@ -15536,8 +15535,8 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5011,
-   "productLayers": 296,
+   "layers": 5009,
+   "productLayers": 294,
    "components": [
     [
      "(documentation, not a component)",
@@ -15545,7 +15544,7 @@
     ],
     [
      "Input",
-     44
+     42
     ],
     [
      "Checkbox",
@@ -15572,15 +15571,15 @@
      11
     ],
     [
-     "Search Bar",
-     10
-    ],
-    [
      "Radio",
      10
     ],
     [
      "Toggle",
+     10
+    ],
+    [
+     "Search Bar",
      10
     ],
     [
@@ -15608,10 +15607,6 @@
      6
     ],
     [
-     "Team Card",
-     5
-    ],
-    [
      "Alert",
      5
     ],
@@ -15620,7 +15615,15 @@
      5
     ],
     [
-     "Footer",
+     "Team Card",
+     5
+    ],
+    [
+     "Menu Item",
+     4
+    ],
+    [
+     "Table Row",
      4
     ],
     [
@@ -15632,15 +15635,11 @@
      4
     ],
     [
-     "Menu Item",
+     "Footer",
      4
     ],
     [
-     "Table Row",
-     4
-    ],
-    [
-     "Section / Full Width",
+     "Content Card",
      3
     ],
     [
@@ -15648,24 +15647,8 @@
      3
     ],
     [
-     "Content Card",
+     "Section / Full Width",
      3
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
-     2
-    ],
-    [
-     "Section / Showcase",
-     2
-    ],
-    [
-     "Filter Bar",
-     2
     ],
     [
      ".Avatar / Portrait slot",
@@ -15680,12 +15663,20 @@
      2
     ],
     [
-     "Code Block",
-     1
+     "Filter Bar",
+     2
     ],
     [
-     "Cookie Banner",
-     1
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
+     "Section / Showcase",
+     2
     ],
     [
      "Stat Card",
@@ -15701,6 +15692,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -15731,7 +15730,7 @@
     ],
     [
      "Input",
-     143
+     141
     ],
     [
      "Checkbox",
@@ -19360,8 +19359,8 @@
    "aliases": [
     "font-size/caption"
    ],
-   "layers": 3100,
-   "productLayers": 67,
+   "layers": 3098,
+   "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
@@ -19369,7 +19368,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Form Field",
@@ -19399,7 +19398,7 @@
     ],
     [
      "Input",
-     117
+     115
     ],
     [
      "Button",
@@ -19675,8 +19674,8 @@
     "font-size/button",
     "font-size/h7"
    ],
-   "layers": 2910,
-   "productLayers": 329,
+   "layers": 2908,
+   "productLayers": 327,
    "components": [
     [
      "(documentation, not a component)",
@@ -19692,7 +19691,7 @@
     ],
     [
      "Input",
-     30
+     28
     ],
     [
      "Jira Annotation",
@@ -19715,6 +19714,10 @@
      12
     ],
     [
+     "Select",
+     10
+    ],
+    [
      "Radio",
      10
     ],
@@ -19727,10 +19730,6 @@
      10
     ],
     [
-     "Select",
-     10
-    ],
-    [
      "Footer",
      9
     ],
@@ -19739,11 +19738,11 @@
      9
     ],
     [
-     "Avatar",
+     "File Uploader",
      8
     ],
     [
-     "File Uploader",
+     "Avatar",
      8
     ],
     [
@@ -19751,7 +19750,11 @@
      7
     ],
     [
-     "Navigation Bar",
+     ".Slider / In use demo",
+     6
+    ],
+    [
+     "Combobox",
      6
     ],
     [
@@ -19763,23 +19766,19 @@
      6
     ],
     [
-     ".Slider / In use demo",
+     "Navigation Bar",
      6
-    ],
-    [
-     "Combobox",
-     6
-    ],
-    [
-     "Side Nav Item",
-     5
     ],
     [
      "Team Card",
      5
     ],
     [
-     "Side Navigation",
+     "Side Nav Item",
+     5
+    ],
+    [
+     "Breadcrumb Item",
      4
     ],
     [
@@ -19787,24 +19786,16 @@
      4
     ],
     [
-     "Breadcrumb Item",
+     "Side Navigation",
      4
-    ],
-    [
-     "Toast",
-     3
     ],
     [
      "Filter Bar",
      3
     ],
     [
-     "Empty State",
-     2
-    ],
-    [
-     "Modal",
-     2
+     "Toast",
+     3
     ],
     [
      "Key Stakeholders Card",
@@ -19820,6 +19811,14 @@
     ],
     [
      "Location Card",
+     2
+    ],
+    [
+     "Empty State",
+     2
+    ],
+    [
+     "Modal",
      2
     ],
     [
@@ -19854,7 +19853,7 @@
     ],
     [
      "Input",
-     77
+     75
     ],
     [
      "Checkbox",
@@ -20008,12 +20007,12 @@
     "font-size/body-lg",
     "font-size/h6"
    ],
-   "layers": 464,
+   "layers": 465,
    "productLayers": 45,
    "components": [
     [
      "(documentation, not a component)",
-     419
+     420
     ],
     [
      "Search Bar",
@@ -20132,12 +20131,12 @@
    "aliases": [
     "font-size/h5"
    ],
-   "layers": 626,
+   "layers": 627,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     601
+     602
     ],
     [
      "Section / Columns",

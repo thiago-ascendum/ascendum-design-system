@@ -74,6 +74,7 @@
     "value removed: Badge.Tone=Muted",
     "value removed: Badge.Tone=Solid",
     "value removed: Footer.Variant=Inverted",
+    "value removed: Input.State=Filled",
     "value removed: Key Stakeholders Card.Inverted=True",
     "value removed: Menu Item.Tone=Danger",
     "value removed: Navigation Bar.Variant=Inverted",

@@ -734,7 +734,7 @@
     ]
   },
   {
-    "description": "Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. Filled remains available for compatibility.",
+    "description": "Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. For an existing answer use State = Default and Content = Value.",
     "name": "Input",
     "page": "Input",
     "properties": [
@@ -775,8 +775,7 @@
           "Disabled",
           "Hover",
           "Error focus",
-          "Read only",
-          "Filled"
+          "Read only"
         ],
         "type": "VARIANT"
       },
@@ -789,7 +788,7 @@
         "type": "VARIANT"
       }
     ],
-    "variantCount": 30,
+    "variantCount": 28,
     "variants": [
       "Type=Text, State=Default, Content=Placeholder",
       "Type=Text, State=Default, Content=Value",
@@ -799,7 +798,6 @@
       "Type=Text, State=Error focus, Content=Value",
       "Type=Text, State=Error, Content=Placeholder",
       "Type=Text, State=Error, Content=Value",
-      "Type=Text, State=Filled, Content=Value",
       "Type=Text, State=Focus, Content=Placeholder",
       "Type=Text, State=Focus, Content=Value",
       "Type=Text, State=Hover, Content=Placeholder",
@@ -814,7 +812,6 @@
       "Type=Textarea, State=Error focus, Content=Value",
       "Type=Textarea, State=Error, Content=Placeholder",
       "Type=Textarea, State=Error, Content=Value",
-      "Type=Textarea, State=Filled, Content=Value",
       "Type=Textarea, State=Focus, Content=Placeholder",
       "Type=Textarea, State=Focus, Content=Value",
       "Type=Textarea, State=Hover, Content=Placeholder",

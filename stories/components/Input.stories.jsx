@@ -17,7 +17,7 @@ export default {
         ['Textarea: longer answers', 'A message or a note. The person can drag the corner to make it taller.'],
         ['Error: something to fix', 'The border takes the error colour, and a short message under the field says how to fix it.'],
       ],
-      use: ['Put a visible label above the field.', 'Use the placeholder for an example of a valid answer: "Jane Smith".', 'Write the error message so it says how to fix the problem.'],
+      use: ['Put a visible label above the field.', 'In Figma, set Content to Value and choose the interaction separately. In code, use value or defaultValue. The browser keeps the text on focus.', 'Use the placeholder for an example of a valid answer: "Jane Smith".', 'Write the error message so it says how to fix the problem.'],
       avoid: ['Using the placeholder as the label.', 'Using Input when the answers come from a list: use Select or Combobox.', 'Showing an error with the border alone, without a message.'],
       tokens: [
         ['outline', '--outline', 'Border of the field'],
