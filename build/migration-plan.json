@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 127,
+  "variablesCreated": 128,
   "variablesRenamed": 51,
-  "variablesUpdated": 266
+  "variablesUpdated": 267
  },
  "variables": {
   "create": [
@@ -656,6 +656,12 @@
     "id": "VariableID:1427:17486",
     "name": "heading-stop-4",
     "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:19856",
+    "name": "illustration/light-artwork",
+    "type": "STRING"
    },
    {
     "collection": "Semantic",
@@ -4401,6 +4407,24 @@
        "Primitives",
        "gradient-stop/heading-stop-4"
       ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Use light artwork on dark surfaces and dark artwork on light surfaces. Drives the Light variant in Ascendum Brand Illustrations.",
+    "id": "VariableID:1427:19856",
+    "name": "illustration/light-artwork",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "value": "True"
+     },
+     "Light": {
+      "value": "False"
      }
     }
    },

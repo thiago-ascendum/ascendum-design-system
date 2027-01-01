@@ -1,4 +1,4 @@
-/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439535360745969392 "Iconography · Link the 11 original illustration sets". Do not edit by hand. */
+/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439541575536151692 "Native illustration links · 11 components". Do not edit by hand. */
 :root, [data-theme="light"] {
   --accent-blue: #89cff0;
   --accent-blue-soft: #cae6f3;
@@ -90,6 +90,7 @@
   --heading-stop-2: var(--gradient-stop-heading-stop-2);
   --heading-stop-3: var(--gradient-stop-heading-stop-3);
   --heading-stop-4: var(--gradient-stop-heading-stop-4);
+  --illustration-light-artwork: False;
   --info: var(--info-40);
   --info-container: var(--info-95);
   --inverse-heading-stop-1: var(--gradient-stop-team-1);
@@ -356,6 +357,7 @@
   --heading-stop-2: var(--gradient-stop-team-2);
   --heading-stop-3: var(--gradient-stop-team-3);
   --heading-stop-4: var(--gradient-stop-team-4);
+  --illustration-light-artwork: True;
   --info-container: var(--info-20);
   --inverse-heading-stop-2: var(--gradient-stop-heading-stop-2);
   --inverse-heading-stop-3: var(--gradient-stop-heading-stop-3);
