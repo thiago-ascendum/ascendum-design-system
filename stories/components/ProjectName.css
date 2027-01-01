@@ -1,7 +1,10 @@
 .project-name {
   display: grid;
   gap: var(--space-3xs);
-  padding: var(--space-fixed-20);
+  box-sizing: border-box;
+  max-width: var(--columns-two);
+  margin-inline: auto;
+  padding: calc(var(--space-fixed-32) + var(--space-fixed-32)) var(--space-fixed-20) var(--space-fixed-20);
   background: var(--surface);
   color: var(--on-surface);
   font: var(--text-body-size)/normal Barlow, sans-serif;
