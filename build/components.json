@@ -638,7 +638,7 @@
     "variants": []
   },
   {
-    "description": "Page footer: a row of links above a legal bar. Use it once, at the bottom of every page. The legal bar is always dark, in both variants and both modes, so it anchors the page. The bar keeps clear space above and below the logo, at least the height of the symbol, as the brand guide asks.",
+    "description": "Use one footer per page. The legal bar always contrasts with the links. Keep clear space above and below the logo and allow the legal text to wrap.",
     "name": "Footer",
     "page": "Footer",
     "properties": [

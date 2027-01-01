@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 109,
+  "variablesCreated": 112,
   "variablesRenamed": 51,
-  "variablesUpdated": 248
+  "variablesUpdated": 251
  },
  "variables": {
   "create": [
@@ -211,6 +211,24 @@
     "collection": "Context",
     "id": "VariableID:1110:13487",
     "name": "ctx/focus",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17468",
+    "name": "ctx/inverse-on-surface",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17469",
+    "name": "ctx/inverse-on-surface-variant",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17467",
+    "name": "ctx/inverse-surface",
     "type": "COLOR"
    },
    {
@@ -2190,6 +2208,82 @@
       "alias": [
        "Semantic",
        "inverse-outline"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--ctx-inverse-on-surface)",
+    "collection": "Context",
+    "description": "Use on the side opposite the current section surface, including the footer legal bar.",
+    "id": "VariableID:1427:17468",
+    "name": "ctx/inverse-on-surface",
+    "scopes": [
+     "SHAPE_FILL",
+     "TEXT_FILL",
+     "STROKE_COLOR"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "inverse-on-surface"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "on-surface"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--ctx-inverse-on-surface-variant)",
+    "collection": "Context",
+    "description": "Use on the side opposite the current section surface, including the footer legal bar.",
+    "id": "VariableID:1427:17469",
+    "name": "ctx/inverse-on-surface-variant",
+    "scopes": [
+     "SHAPE_FILL",
+     "TEXT_FILL"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "inverse-on-surface-variant"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "on-surface-variant"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--ctx-inverse-surface)",
+    "collection": "Context",
+    "description": "Use on the side opposite the current section surface, including the footer legal bar.",
+    "id": "VariableID:1427:17467",
+    "name": "ctx/inverse-surface",
+    "scopes": [
+     "FRAME_FILL",
+     "SHAPE_FILL"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "inverse-surface"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "surface"
       ]
      }
     }

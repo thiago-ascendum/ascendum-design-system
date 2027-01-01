@@ -1,5 +1,4 @@
-/* Footer. The links area follows the Context mode (ctx/*). The legal bar is always inverse-surface, in both modes. */
-/* Resolve dimensions before the legal row sets its own colour theme. */
+/* Footer. The links area follows the Context mode (ctx/*). The bar takes the opposite surface and foreground roles. */
 .ds-footer { --footer-legal-padding: var(--space-xs) var(--space-md); display: flex; flex-direction: column; width: 100%; box-sizing: border-box; border-radius: 0; }
 .ds-footer__links {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--space-sm);
@@ -14,10 +13,10 @@
 .ds-footer__legal {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3xs); padding: var(--footer-legal-padding);
   box-shadow: inset 0 var(--border-width-hairline) var(--outline-medium);
-  background: var(--inverse-surface); color: var(--inverse-on-surface-variant);
+  background: var(--ctx-inverse-surface); color: var(--ctx-inverse-on-surface-variant);
 }
-.ds-footer__logo { font: 700 32px/1 Barlow, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--inverse-on-surface); }
-.ds-footer__legal-text { font: 400 var(--text-footnote-size)/1.2 Barlow, system-ui, sans-serif; color: var(--inverse-on-surface-variant); }
+.ds-footer__logo { font: 700 32px/1 Barlow, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--ctx-inverse-on-surface); }
+.ds-footer__legal-text { font: 400 var(--text-footnote-size)/1.2 Barlow, system-ui, sans-serif; color: var(--ctx-inverse-on-surface-variant); }
 
 @supports (text-box: trim-both cap alphabetic) and (height: 1cap) and (height: 1lh) {
   .ds-footer__title { text-box: trim-both cap alphabetic; padding-block: max(0px, (1lh - 1cap) / 2); }

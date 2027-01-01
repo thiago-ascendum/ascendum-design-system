@@ -4,17 +4,17 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T17:25:27.429Z",
-  "nodes": 34639,
+  "generatedAt": "2027-01-01T17:34:14.063Z",
+  "nodes": 34642,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439520263903792015",
-   "title": "4.1 · Side Navigation confirmed",
-   "savedAt": "2027-01-01T17:25:27.429Z",
+   "id": "2439541575538958772",
+   "title": "4.2 · Footer contrast",
+   "savedAt": "2027-01-01T17:34:14.062Z",
    "status": "saved"
   },
-  "aliasCount": 172,
+  "aliasCount": 178,
   "gate": "OPEN",
   "summary": {
    "block-pass": 6,
@@ -23,16 +23,16 @@
    "decision": 4
   },
   "totals": {
-   "tokens": 331,
+   "tokens": 334,
    "collections": 6,
    "componentSets": 41,
    "variants": 322,
    "icons": 211,
    "textStyles": 21,
-   "textLayers": 13057,
-   "paints": 23541,
+   "textLayers": 13059,
+   "paints": 23543,
    "fonts": {
-    "Barlow": 12649,
+    "Barlow": 12651,
     "Inter": 408
    }
   }
@@ -79,7 +79,7 @@
     "Default",
     "Inverted"
    ],
-   "tokens": 13,
+   "tokens": 16,
    "published": true
   },
   {
@@ -202,7 +202,7 @@
    "level": "warn",
    "title": "Every colour is bound to a token or a style",
    "count": 0,
-   "summary": "0 of 23541 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
+   "summary": "0 of 23543 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
    "evidence": [
     "split: ",
     "where: ",
@@ -220,11 +220,11 @@
    "id": "unused-token",
    "level": "warn",
    "title": "Tokens outside Figma component bindings",
-   "count": 58,
-   "summary": "58 of 331 tokens have no binding in the component scope. 0 lack a reference across the file, code and Storybook. Each token is listed once, with code references first. Alias chains are included.",
+   "count": 59,
+   "summary": "59 of 334 tokens have no binding in the component scope. 0 lack a reference across the file, code and Storybook. Each token is listed once, with code references first. Alias chains are included.",
    "evidence": [
     "Colour reference (39): accent/blue, accent/purple, accent/red, accent/stone, brand/grey, error, error/10, error/50, error/60, error/70, error/98, info, info/10, info/30, info/50, info/60, info/70, info/90, info/98, on-error, on-info, on-info-container, on-success, on-warning, on-warning-container, success, success/10, success/50, success/60, success/70, success/98, warning, warning/10, warning/30, warning/50, warning/60, warning/70, warning/90, warning/98",
-    "Component code (4): component/empty/max-width, ctx/logo, ctx/logo-glyph, size/icon-md",
+    "Component code (5): component/empty/max-width, ctx/inverse-on-surface, ctx/logo, ctx/logo-glyph, size/icon-md",
     "Other Figma references (2): size/icon-body, space/none",
     "Storybook (10): component/tabs/gap, error/30, error/90, font-size/h3, on-error-container, on-success-container, space/lg, success/30, success/90, type-size/28",
     "Type specimen (3): font-size/h1, font-size/h7, type-size/48"
@@ -270,7 +270,7 @@
    "level": "warn",
    "title": "Every text layer uses a text style",
    "count": 0,
-   "summary": "0 of 13057 text layers have no text style, in 0 different sizes.",
+   "summary": "0 of 13059 text layers have no text style, in 0 different sizes.",
    "evidence": [
     "where: ",
     "sizes (px): "
@@ -336,7 +336,7 @@
    "level": "warn",
    "title": "Every token names its code equivalent",
    "count": 0,
-   "summary": "The file says 'every variable carries a code syntax entry'. 0 of 331 do not.",
+   "summary": "The file says 'every variable carries a code syntax entry'. 0 of 334 do not.",
    "evidence": [
     ""
    ],
@@ -439,11 +439,11 @@
     "neutral/100 #F5F5F5: 1 tokens alias it, 5 component layers reached",
     "neutral/200 #ECECEC: 8 tokens alias it, 123 component layers reached",
     "neutral/400 #D6D6D6: 4 tokens alias it, 17 component layers reached",
-    "neutral/500 #C0C0C0: 4 tokens alias it, 294 component layers reached",
+    "neutral/500 #C0C0C0: 5 tokens alias it, 294 component layers reached",
     "neutral/600 #999999: 3 tokens alias it, 70 component layers reached",
     "neutral/650 #888888: 1 tokens alias it, 59 component layers reached",
     "neutral/700 #777777: 2 tokens alias it, 11 component layers reached",
-    "neutral/750 #6F6F6F: 4 tokens alias it, 294 component layers reached",
+    "neutral/750 #6F6F6F: 5 tokens alias it, 294 component layers reached",
     "neutral/800 #555555: 7 tokens alias it, 89 component layers reached",
     "neutral/850 #444444: 6 tokens alias it, 56 component layers reached",
     "neutral/900 #2A2A2A: 2 tokens alias it, 175 component layers reached",
@@ -3026,14 +3026,14 @@
     "Desktop": "type-size/20",
     "Mobile": "type-size/20"
    },
-   "direct": 637,
+   "direct": 638,
    "aliases": [],
-   "layers": 637,
+   "layers": 638,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     612
+     613
     ],
     [
      "Section / Columns",
@@ -3091,7 +3091,7 @@
     ],
     [
      "📝 02 · Changelog",
-     23
+     24
     ],
     [
      "🧱 07 · Components: Organisms",
@@ -3108,14 +3108,14 @@
     "Desktop": "type-size/18",
     "Mobile": "type-size/18"
    },
-   "direct": 282,
+   "direct": 283,
    "aliases": [],
-   "layers": 282,
+   "layers": 283,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     257
+     258
     ],
     [
      "Search Bar",
@@ -3165,7 +3165,7 @@
     ],
     [
      "📝 02 · Changelog",
-     21
+     22
     ],
     [
      "Section / Full Width",
@@ -3832,6 +3832,8 @@
    "direct": 4,
    "aliases": [
     "ctx/focus",
+    "ctx/inverse-on-surface",
+    "ctx/inverse-surface",
     "ctx/logo",
     "ctx/logo-glyph",
     "ctx/on-primary",
@@ -3853,12 +3855,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10776,
+   "layers": 10778,
    "productLayers": 986,
    "components": [
     [
      "(documentation, not a component)",
-     9790
+     9792
     ],
     [
      "Button",
@@ -3905,11 +3907,11 @@
      26
     ],
     [
-     "File Uploader",
+     "Avatar",
      24
     ],
     [
-     "Avatar",
+     "File Uploader",
      24
     ],
     [
@@ -3937,16 +3939,12 @@
      18
     ],
     [
-     "Accordion Item",
-     15
-    ],
-    [
      ".Slider / In use demo",
      15
     ],
     [
-     "Navigation Bar",
-     14
+     "Accordion Item",
+     15
     ],
     [
      "Person Card",
@@ -3957,15 +3955,19 @@
      14
     ],
     [
+     "Navigation Bar",
+     14
+    ],
+    [
+     "Toast",
+     13
+    ],
+    [
      "Side Nav Item",
      13
     ],
     [
      "Cookie Banner",
-     13
-    ],
-    [
-     "Toast",
      13
     ],
     [
@@ -3985,11 +3987,11 @@
      11
     ],
     [
-     "Menu Item",
+     "Side Navigation",
      10
     ],
     [
-     "Side Navigation",
+     "Menu Item",
      10
     ],
     [
@@ -4009,7 +4011,11 @@
      7
     ],
     [
-     "Section / Quote",
+     "Code Block",
+     6
+    ],
+    [
+     "Tooltip",
      6
     ],
     [
@@ -4021,11 +4027,7 @@
      6
     ],
     [
-     "Code Block",
-     6
-    ],
-    [
-     "Tooltip",
+     "Section / Quote",
      6
     ],
     [
@@ -4041,7 +4043,7 @@
      3
     ],
     [
-     "Logo Strip",
+     "Progress Bar",
      2
     ],
     [
@@ -4049,7 +4051,7 @@
      2
     ],
     [
-     "Progress Bar",
+     "Logo Strip",
      2
     ],
     [
@@ -4076,7 +4078,7 @@
     ],
     [
      "📝 02 · Changelog",
-     347
+     349
     ],
     [
      "Colour",
@@ -4103,6 +4105,8 @@
    "direct": 1,
    "aliases": [
     "ctx/focus",
+    "ctx/inverse-on-surface",
+    "ctx/inverse-surface",
     "ctx/logo",
     "ctx/logo-glyph",
     "ctx/on-primary",
@@ -4123,12 +4127,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10493,
+   "layers": 10495,
    "productLayers": 942,
    "components": [
     [
      "(documentation, not a component)",
-     9551
+     9553
     ],
     [
      "Button",
@@ -4203,20 +4207,24 @@
      18
     ],
     [
+     ".Slider / In use demo",
+     15
+    ],
+    [
      "Accordion Item",
      15
     ],
     [
-     ".Slider / In use demo",
-     15
+     "Filter Bar",
+     14
     ],
     [
      "Navigation Bar",
      14
     ],
     [
-     "Filter Bar",
-     14
+     "Toast",
+     13
     ],
     [
      "Side Nav Item",
@@ -4224,10 +4232,6 @@
     ],
     [
      "Cookie Banner",
-     13
-    ],
-    [
-     "Toast",
      13
     ],
     [
@@ -4239,19 +4243,19 @@
      12
     ],
     [
-     "Footer",
-     11
-    ],
-    [
      "Person Card",
      11
     ],
     [
-     "Menu Item",
-     10
+     "Footer",
+     11
     ],
     [
      "Side Navigation",
+     10
+    ],
+    [
+     "Menu Item",
      10
     ],
     [
@@ -4267,15 +4271,19 @@
      8
     ],
     [
-     "Team Card",
-     7
-    ],
-    [
      "Section / Let's Connect",
      7
     ],
     [
-     "Section / Quote",
+     "Team Card",
+     7
+    ],
+    [
+     "Code Block",
+     6
+    ],
+    [
+     "Tooltip",
      6
     ],
     [
@@ -4287,11 +4295,7 @@
      6
     ],
     [
-     "Code Block",
-     6
-    ],
-    [
-     "Tooltip",
+     "Section / Quote",
      6
     ],
     [
@@ -4307,7 +4311,7 @@
      3
     ],
     [
-     "Logo Strip",
+     "Progress Bar",
      2
     ],
     [
@@ -4315,7 +4319,7 @@
      2
     ],
     [
-     "Progress Bar",
+     "Logo Strip",
      2
     ],
     [
@@ -4342,7 +4346,7 @@
     ],
     [
      "📝 02 · Changelog",
-     334
+     336
     ],
     [
      "Colour",
@@ -5005,11 +5009,11 @@
      8
     ],
     [
-     "Progress Bar",
+     "Table",
      8
     ],
     [
-     "Table",
+     "Progress Bar",
      8
     ],
     [
@@ -5017,7 +5021,7 @@
      7
     ],
     [
-     "Overview Card",
+     "Button",
      6
     ],
     [
@@ -5033,15 +5037,15 @@
      6
     ],
     [
-     "Button",
+     "Overview Card",
      6
     ],
     [
-     "Slider",
+     "Jira Annotation",
      5
     ],
     [
-     "Jira Annotation",
+     "Slider",
      5
     ],
     [
@@ -5061,7 +5065,7 @@
      3
     ],
     [
-     "Key Stakeholders Card",
+     "Radio",
      2
     ],
     [
@@ -5069,11 +5073,23 @@
      2
     ],
     [
-     "Divider",
+     "Combobox",
      2
     ],
     [
-     "Combobox",
+     "Menu Item",
+     2
+    ],
+    [
+     "Search Bar",
+     2
+    ],
+    [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Divider",
      2
     ],
     [
@@ -5085,16 +5101,8 @@
      2
     ],
     [
-     "Radio",
-     2
-    ],
-    [
-     "Menu Item",
-     2
-    ],
-    [
-     "Search Bar",
-     2
+     ".Avatar / Portrait slot",
+     1
     ],
     [
      "Team Card",
@@ -5118,10 +5126,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     ".Avatar / Portrait slot",
      1
     ],
     [
@@ -5195,15 +5199,15 @@
      5
     ],
     [
+     "Button",
+     2
+    ],
+    [
      "Radio",
      2
     ],
     [
      "Toggle",
-     2
-    ],
-    [
-     "Button",
      2
     ]
    ],
@@ -5217,15 +5221,15 @@
      7
     ],
     [
+     "Button",
+     6
+    ],
+    [
      "Radio button",
      6
     ],
     [
      "Toggle",
-     6
-    ],
-    [
-     "Button",
      6
     ],
     [
@@ -5244,6 +5248,7 @@
    },
    "direct": 1,
    "aliases": [
+    "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant",
     "inverse-on-surface-variant",
     "on-surface-placeholder",
@@ -5321,14 +5326,6 @@
      6
     ],
     [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
-    ],
-    [
      "Team Card",
      5
     ],
@@ -5337,15 +5334,23 @@
      5
     ],
     [
+     "Alert",
+     5
+    ],
+    [
+     "Table",
+     5
+    ],
+    [
+     "Footer",
+     4
+    ],
+    [
      "Combobox",
      4
     ],
     [
      "Select",
-     4
-    ],
-    [
-     "Footer",
      4
     ],
     [
@@ -5369,6 +5374,14 @@
      2
     ],
     [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
      ".Avatar / Portrait slot",
      2
     ],
@@ -5378,14 +5391,6 @@
     ],
     [
      "Drawer",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
      2
     ],
     [
@@ -5474,15 +5479,15 @@
      25
     ],
     [
+     "Overview Card",
+     6
+    ],
+    [
      "Section / Full Width",
      6
     ],
     [
      "Logo Strip",
-     6
-    ],
-    [
-     "Overview Card",
      6
     ],
     [
@@ -5498,6 +5503,10 @@
      3
     ],
     [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
      "Divider",
      2
     ],
@@ -5506,12 +5515,12 @@
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
-     "Section / Quote",
-     2
+     "Team Card",
+     1
     ],
     [
      "Code Block",
@@ -5535,10 +5544,6 @@
     ],
     [
      "Side Navigation",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -5564,11 +5569,11 @@
      30
     ],
     [
-     "Design Review — Proposals",
+     "Group Cards",
      21
     ],
     [
-     "Group Cards",
+     "Design Review — Proposals",
      21
     ],
     [
@@ -5713,11 +5718,11 @@
      6
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -5747,15 +5752,15 @@
      3
     ],
     [
-     "Page rhythm",
-     2
-    ],
-    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
+     2
+    ],
+    [
+     "Page rhythm",
      2
     ]
    ]
@@ -5798,16 +5803,12 @@
      7
     ],
     [
-     "Checkbox",
-     6
-    ],
-    [
      "Overview Card",
      6
     ],
     [
-     "Slider",
-     5
+     "Checkbox",
+     6
     ],
     [
      "Accordion Item",
@@ -5819,6 +5820,10 @@
     ],
     [
      "Table Row",
+     5
+    ],
+    [
+     "Slider",
      5
     ],
     [
@@ -5838,7 +5843,7 @@
      2
     ],
     [
-     "Toggle",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -5846,7 +5851,7 @@
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Toggle",
      2
     ],
     [
@@ -5966,11 +5971,11 @@
      8
     ],
     [
-     "Checkbox",
+     "Button",
      6
     ],
     [
-     "Button",
+     "Checkbox",
      6
     ],
     [
@@ -6022,11 +6027,11 @@
      1
     ],
     [
-     "Side Nav Item",
+     "Inline Edit",
      1
     ],
     [
-     "Inline Edit",
+     "Side Nav Item",
      1
     ]
    ],
@@ -6884,20 +6889,25 @@
    },
    "direct": 455,
    "aliases": [
+    "ctx/inverse-surface",
     "ctx/logo",
     "ctx/logo-glyph",
     "ctx/surface"
    ],
-   "layers": 734,
-   "productLayers": 28,
+   "layers": 761,
+   "productLayers": 29,
    "components": [
     [
      "(documentation, not a component)",
-     706
+     732
     ],
     [
      "Section / Full Width",
      7
+    ],
+    [
+     ".Slider / In use demo",
+     3
     ],
     [
      "Overview Card",
@@ -6912,8 +6922,8 @@
      3
     ],
     [
-     ".Slider / In use demo",
-     3
+     "Footer",
+     2
     ],
     [
      "Navigation Bar",
@@ -6932,10 +6942,6 @@
      1
     ],
     [
-     "Footer",
-     1
-    ],
-    [
      "Section / Let's Connect",
      1
     ],
@@ -6947,15 +6953,15 @@
    "pages": [
     [
      "🗂️ 10 · Templates & Presentation Layouts",
-     103
+     115
     ],
     [
      "Design Review — Presentation",
-     66
+     68
     ],
     [
      "Design Review — Proposals",
-     55
+     56
     ],
     [
      "Colour",
@@ -6963,7 +6969,11 @@
     ],
     [
      "Page rhythm",
-     26
+     28
+    ],
+    [
+     "Footer",
+     27
     ],
     [
      "Section / Full Width",
@@ -6971,10 +6981,6 @@
     ],
     [
      "Group Cards",
-     22
-    ],
-    [
-     "Full Width · Large media examples",
      22
     ]
    ]
@@ -7318,8 +7324,9 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 197,
+   "direct": 170,
    "aliases": [
+    "ctx/inverse-surface",
     "ctx/logo",
     "ctx/logo-glyph",
     "ctx/surface",
@@ -7349,6 +7356,10 @@
      4
     ],
     [
+     "Toast",
+     3
+    ],
+    [
      "Section / Columns",
      3
     ],
@@ -7357,8 +7368,8 @@
      3
     ],
     [
-     "Toast",
-     3
+     "Tab",
+     2
     ],
     [
      "Footer",
@@ -7371,26 +7382,6 @@
     [
      "Section / Quote",
      2
-    ],
-    [
-     "Tab",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     "Section / Let's Connect",
-     1
-    ],
-    [
-     "Logo Strip",
-     1
     ],
     [
      "Code Block",
@@ -7406,6 +7397,22 @@
     ],
     [
      "Cookie Banner",
+     1
+    ],
+    [
+     "Key Stakeholders Card",
+     1
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ],
+    [
+     "Logo Strip",
      1
     ]
    ],
@@ -7439,7 +7446,7 @@
      18
     ],
     [
-     "Section / Header",
+     "Tooltip",
      17
     ]
    ]
@@ -7453,16 +7460,17 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 6357,
+   "direct": 6359,
    "aliases": [
+    "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
-   "layers": 7656,
+   "layers": 7658,
    "productLayers": 508,
    "components": [
     [
      "(documentation, not a component)",
-     7148
+     7150
     ],
     [
      "Button",
@@ -7652,7 +7660,7 @@
     ],
     [
      "📝 02 · Changelog",
-     313
+     315
     ],
     [
      "Form Field",
@@ -7683,14 +7691,15 @@
    },
    "direct": 4348,
    "aliases": [
+    "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant"
    ],
-   "layers": 4712,
-   "productLayers": 255,
+   "layers": 4739,
+   "productLayers": 256,
    "components": [
     [
      "(documentation, not a component)",
-     4457
+     4483
     ],
     [
      "Checkbox",
@@ -7769,6 +7778,10 @@
      5
     ],
     [
+     "Footer",
+     4
+    ],
+    [
      "Menu Item",
      4
     ],
@@ -7779,10 +7792,6 @@
     [
      "Table Row",
      4
-    ],
-    [
-     "Footer",
-     3
     ],
     [
      "Content Card",
@@ -7832,23 +7841,23 @@
    "pages": [
     [
      "Design Review — Presentation",
-     439
+     441
     ],
     [
      "Design Review — Proposals",
-     403
+     404
     ],
     [
      "Colour",
      333
     ],
     [
-     "Form Field",
-     167
+     "🗂️ 10 · Templates & Presentation Layouts",
+     175
     ],
     [
-     "🗂️ 10 · Templates & Presentation Layouts",
-     163
+     "Form Field",
+     167
     ],
     [
      "📝 02 · Changelog",
@@ -7953,6 +7962,7 @@
    },
    "direct": 371,
    "aliases": [
+    "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
    "layers": 1670,
@@ -8407,11 +8417,11 @@
      6
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
@@ -8441,15 +8451,15 @@
      3
     ],
     [
-     "Page rhythm",
-     2
-    ],
-    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
+     2
+    ],
+    [
+     "Page rhythm",
      2
     ]
    ]
@@ -8525,7 +8535,7 @@
      6
     ],
     [
-     "Annotation",
+     "Tone of Voice",
      4
     ]
    ]
@@ -15412,6 +15422,7 @@
    },
    "direct": 1,
    "aliases": [
+    "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant",
     "inverse-on-surface-variant",
     "on-surface-placeholder",
@@ -15489,14 +15500,6 @@
      6
     ],
     [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
-    ],
-    [
      "Team Card",
      5
     ],
@@ -15505,15 +15508,23 @@
      5
     ],
     [
+     "Alert",
+     5
+    ],
+    [
+     "Table",
+     5
+    ],
+    [
+     "Footer",
+     4
+    ],
+    [
      "Combobox",
      4
     ],
     [
      "Select",
-     4
-    ],
-    [
-     "Footer",
      4
     ],
     [
@@ -15537,6 +15548,14 @@
      2
     ],
     [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
+    ],
+    [
      ".Avatar / Portrait slot",
      2
     ],
@@ -15546,14 +15565,6 @@
     ],
     [
      "Drawer",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
      2
     ],
     [
@@ -16695,8 +16706,9 @@
     "Light": "neutral/500",
     "Dark": "neutral/750"
    },
-   "direct": 129,
+   "direct": 102,
    "aliases": [
+    "ctx/inverse-on-surface-variant",
     "ctx/on-surface-variant"
    ],
    "layers": 493,
@@ -19576,10 +19588,6 @@
      12
     ],
     [
-     "Select",
-     10
-    ],
-    [
      "Radio",
      10
     ],
@@ -19592,6 +19600,10 @@
      10
     ],
     [
+     "Select",
+     10
+    ],
+    [
      "Footer",
      9
     ],
@@ -19600,11 +19612,11 @@
      9
     ],
     [
-     "File Uploader",
+     "Avatar",
      8
     ],
     [
-     "Avatar",
+     "File Uploader",
      8
     ],
     [
@@ -19612,11 +19624,7 @@
      7
     ],
     [
-     ".Slider / In use demo",
-     6
-    ],
-    [
-     "Combobox",
+     "Navigation Bar",
      6
     ],
     [
@@ -19628,19 +19636,23 @@
      6
     ],
     [
-     "Navigation Bar",
+     ".Slider / In use demo",
      6
     ],
     [
-     "Team Card",
-     5
+     "Combobox",
+     6
     ],
     [
      "Side Nav Item",
      5
     ],
     [
-     "Breadcrumb Item",
+     "Team Card",
+     5
+    ],
+    [
+     "Side Navigation",
      4
     ],
     [
@@ -19648,16 +19660,24 @@
      4
     ],
     [
-     "Side Navigation",
+     "Breadcrumb Item",
      4
+    ],
+    [
+     "Toast",
+     3
     ],
     [
      "Filter Bar",
      3
     ],
     [
-     "Toast",
-     3
+     "Empty State",
+     2
+    ],
+    [
+     "Modal",
+     2
     ],
     [
      "Key Stakeholders Card",
@@ -19673,14 +19693,6 @@
     ],
     [
      "Location Card",
-     2
-    ],
-    [
-     "Empty State",
-     2
-    ],
-    [
-     "Modal",
      2
     ],
     [
@@ -19869,12 +19881,12 @@
     "font-size/body-lg",
     "font-size/h6"
    ],
-   "layers": 473,
+   "layers": 474,
    "productLayers": 45,
    "components": [
     [
      "(documentation, not a component)",
-     428
+     429
     ],
     [
      "Search Bar",
@@ -19972,7 +19984,7 @@
     ],
     [
      "📝 02 · Changelog",
-     21
+     22
     ]
    ]
   },
@@ -19989,12 +20001,12 @@
    "aliases": [
     "font-size/h5"
    ],
-   "layers": 637,
+   "layers": 638,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     612
+     613
     ],
     [
      "Section / Columns",
@@ -20052,7 +20064,7 @@
     ],
     [
      "📝 02 · Changelog",
-     23
+     24
     ],
     [
      "🧱 07 · Components: Organisms",
@@ -21236,6 +21248,114 @@
     ],
     [
      "🧪 06 · Components: Molecules",
+     1
+    ]
+   ]
+  },
+  "ctx/inverse-surface · Context": {
+   "name": "ctx/inverse-surface",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-inverse-surface",
+   "values": {
+    "Default": "inverse-surface",
+    "Inverted": "surface"
+   },
+   "direct": 27,
+   "aliases": [],
+   "layers": 27,
+   "productLayers": 1,
+   "components": [
+    [
+     "(documentation, not a component)",
+     26
+    ],
+    [
+     "Footer",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     12
+    ],
+    [
+     "Footer",
+     10
+    ],
+    [
+     "Design Review — Presentation",
+     2
+    ],
+    [
+     "Page rhythm",
+     2
+    ],
+    [
+     "Design Review — Proposals",
+     1
+    ]
+   ]
+  },
+  "ctx/inverse-on-surface · Context": {
+   "name": "ctx/inverse-on-surface",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-inverse-on-surface",
+   "values": {
+    "Default": "inverse-on-surface",
+    "Inverted": "on-surface"
+   },
+   "direct": 0,
+   "aliases": [],
+   "layers": 0,
+   "productLayers": 0,
+   "components": [],
+   "pages": []
+  },
+  "ctx/inverse-on-surface-variant · Context": {
+   "name": "ctx/inverse-on-surface-variant",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-inverse-on-surface-variant",
+   "values": {
+    "Default": "inverse-on-surface-variant",
+    "Inverted": "on-surface-variant"
+   },
+   "direct": 27,
+   "aliases": [],
+   "layers": 27,
+   "productLayers": 1,
+   "components": [
+    [
+     "(documentation, not a component)",
+     26
+    ],
+    [
+     "Footer",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     12
+    ],
+    [
+     "Footer",
+     10
+    ],
+    [
+     "Design Review — Presentation",
+     2
+    ],
+    [
+     "Page rhythm",
+     2
+    ],
+    [
+     "Design Review — Proposals",
      1
     ]
    ]

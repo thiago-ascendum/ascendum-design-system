@@ -1,4 +1,4 @@
-/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439520263903792015 "4.1 · Side Navigation confirmed". Do not edit by hand. */
+/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439541575538958772 "4.2 · Footer contrast". Do not edit by hand. */
 :root, [data-theme="light"] {
   --accent-blue: #89cff0;
   --accent-blue-soft: #cae6f3;
@@ -131,6 +131,9 @@
   --warning: var(--warning-40);
   --warning-container: var(--warning-95);
   --ctx-focus: var(--focus);
+  --ctx-inverse-on-surface: var(--inverse-on-surface);
+  --ctx-inverse-on-surface-variant: var(--inverse-on-surface-variant);
+  --ctx-inverse-surface: var(--inverse-surface);
   --ctx-logo: var(--inverse-surface);
   --ctx-logo-glyph: var(--surface);
   --ctx-on-primary: var(--on-primary);
@@ -374,6 +377,9 @@
   --surface-pressed: var(--neutral-800);
   --warning-container: var(--warning-20);
   --ctx-focus: var(--focus);
+  --ctx-inverse-on-surface-variant: var(--inverse-on-surface-variant);
+  --ctx-inverse-on-surface: var(--inverse-on-surface);
+  --ctx-inverse-surface: var(--inverse-surface);
   --ctx-logo-glyph: var(--surface);
   --ctx-logo: var(--inverse-surface);
   --ctx-on-primary: var(--on-primary);
@@ -387,6 +393,9 @@
   --ctx-surface-container: var(--surface-container);
   --ctx-surface: var(--surface);
   --ctx-focus: var(--focus);
+  --ctx-inverse-on-surface: var(--inverse-on-surface);
+  --ctx-inverse-on-surface-variant: var(--inverse-on-surface-variant);
+  --ctx-inverse-surface: var(--inverse-surface);
   --ctx-logo: var(--inverse-surface);
   --ctx-logo-glyph: var(--surface);
   --ctx-on-primary: var(--on-primary);
@@ -402,6 +411,9 @@
 }
 [data-context="inverted"] {
   --ctx-focus: var(--inverse-outline);
+  --ctx-inverse-on-surface: var(--on-surface);
+  --ctx-inverse-on-surface-variant: var(--on-surface-variant);
+  --ctx-inverse-surface: var(--surface);
   --ctx-logo: var(--surface);
   --ctx-logo-glyph: var(--inverse-surface);
   --ctx-on-primary: var(--inverse-on-primary);

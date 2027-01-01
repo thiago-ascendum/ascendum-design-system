@@ -63,6 +63,9 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--input-padding-v` | component/input/padding-v | 18 |  | Input: top and bottom padding. |
 | `--input-textarea-min` | component/input/textarea-min | 80 |  | Minimum height for a multiline field, from textarea.field-input in components-fields.html. |
 | `--ctx-focus` | ctx/focus | #212121 | #F5F5F5 | Follows the Context mode: focus, or inverse-outline. |
+| `--ctx-inverse-on-surface` | ctx/inverse-on-surface | #F5F5F5 | #212121 | Use on the side opposite the current section surface, including the footer legal bar. |
+| `--ctx-inverse-on-surface-variant` | ctx/inverse-on-surface-variant | #C0C0C0 | #6F6F6F | Use on the side opposite the current section surface, including the footer legal bar. |
+| `--ctx-inverse-surface` | ctx/inverse-surface | #212121 | #F5F5F5 | Use on the side opposite the current section surface, including the footer legal bar. |
 | `--ctx-logo` | ctx/logo | #212121 | #F5F5F5 | Logo colour |
 | `--ctx-logo-glyph` | ctx/logo-glyph | #F5F5F5 | #212121 | The glyph inside the compact logo mark |
 | `--ctx-on-primary` | ctx/on-primary | #F5F5F5 | #212121 | Follows the Context mode: on-primary, or inverse-on-primary. |
