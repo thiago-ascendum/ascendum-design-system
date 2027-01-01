@@ -18,7 +18,7 @@ export default {
         ['Medium, 48: cards', 'The default size, for team and stakeholder cards.'],
         ['Large, 72: a profile', 'The head of a profile page.'],
       ],
-      use: ['Keep the same tone for the same person everywhere.', 'Pass the full name: the initials come from its first and last word.', 'Choose Photo and swap Portrait in Figma. Pass an image URL as portrait in React.'],
+      use: ['Keep the same tone for the same person everywhere.', 'Pass the full name: the initials come from its first and last word.', 'Turn on Show photo and swap Portrait in Figma. In React, set showPhoto and provide a portrait URL.'],
       avoid: ['Using the tone to show a team, a role or a status.', 'A saturated colour, a gradient or light text.'],
       tokens: [
         ['accent-blue-container', '--accent-blue-container', 'Blue tone'],
@@ -72,4 +72,4 @@ export const InUse = {
   ),
 };
 
-export const Portrait = { args: { content: 'photo', portrait: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72"><rect width="72" height="72" fill="silver"/><circle cx="36" cy="25" r="13"/><circle cx="36" cy="71" r="29"/></svg>') } };
+export const Portrait = { args: { showPhoto: true, portrait: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72"><rect width="72" height="72" fill="silver"/><circle cx="36" cy="25" r="13"/><circle cx="36" cy="71" r="29"/></svg>') } };

@@ -37,7 +37,7 @@ Slider.propTypes = {
   /** Figma: State. Disabled cannot take focus and does not move. Hover, Focus and Pressed come from the browser. */
   state: PropTypes.oneOf(['default', 'disabled']),
   /** The current value. Leave it out to let the slider keep its own. */
-  /** Controlled Figma percentage. Omit it for free dragging. */
+  /** Legacy controlled percentage. Prefer value for new work. Omit it for free dragging. */
   position: PropTypes.oneOf(['0', '25', '50', '75', '100']),
   value: PropTypes.number,
   onChange: PropTypes.func,

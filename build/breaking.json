@@ -2,7 +2,7 @@
   "added": {
     "components": 8,
     "textStyles": 6,
-    "tokens": 117
+    "tokens": 125
   },
   "breaking": 80,
   "removedComponents": [

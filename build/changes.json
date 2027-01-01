@@ -43,7 +43,7 @@
     ]
    },
    {
-    "after": 24,
+    "after": 12,
     "before": 20,
     "component": "Avatar",
     "gone": [
@@ -69,30 +69,18 @@
      "Size=XLarge, Fill=Talent"
     ],
     "new": [
-     "Size=Large, Tone=Blue, Content=Initials",
-     "Size=Large, Tone=Blue, Content=Photo",
-     "Size=Large, Tone=Purple, Content=Initials",
-     "Size=Large, Tone=Purple, Content=Photo",
-     "Size=Large, Tone=Red, Content=Initials",
-     "Size=Large, Tone=Red, Content=Photo",
-     "Size=Large, Tone=Stone, Content=Initials",
-     "Size=Large, Tone=Stone, Content=Photo",
-     "Size=Medium, Tone=Blue, Content=Initials",
-     "Size=Medium, Tone=Blue, Content=Photo",
-     "Size=Medium, Tone=Purple, Content=Initials",
-     "Size=Medium, Tone=Purple, Content=Photo",
-     "Size=Medium, Tone=Red, Content=Initials",
-     "Size=Medium, Tone=Red, Content=Photo",
-     "Size=Medium, Tone=Stone, Content=Initials",
-     "Size=Medium, Tone=Stone, Content=Photo",
-     "Size=Small, Tone=Blue, Content=Initials",
-     "Size=Small, Tone=Blue, Content=Photo",
-     "Size=Small, Tone=Purple, Content=Initials",
-     "Size=Small, Tone=Purple, Content=Photo",
-     "Size=Small, Tone=Red, Content=Initials",
-     "Size=Small, Tone=Red, Content=Photo",
-     "Size=Small, Tone=Stone, Content=Initials",
-     "Size=Small, Tone=Stone, Content=Photo"
+     "Size=Large, Tone=Blue",
+     "Size=Large, Tone=Purple",
+     "Size=Large, Tone=Red",
+     "Size=Large, Tone=Stone",
+     "Size=Medium, Tone=Blue",
+     "Size=Medium, Tone=Purple",
+     "Size=Medium, Tone=Red",
+     "Size=Medium, Tone=Stone",
+     "Size=Small, Tone=Blue",
+     "Size=Small, Tone=Purple",
+     "Size=Small, Tone=Red",
+     "Size=Small, Tone=Stone"
     ]
    },
    {
@@ -570,40 +558,13 @@
     ]
    },
    {
-    "after": 25,
+    "after": 5,
     "before": 3,
     "component": "Slider",
-    "gone": [
-     "State=Default",
-     "State=Disabled",
-     "State=Focus"
-    ],
+    "gone": [],
     "new": [
-     "State=Default, Position=0",
-     "State=Default, Position=100",
-     "State=Default, Position=25",
-     "State=Default, Position=50",
-     "State=Default, Position=75",
-     "State=Disabled, Position=0",
-     "State=Disabled, Position=100",
-     "State=Disabled, Position=25",
-     "State=Disabled, Position=50",
-     "State=Disabled, Position=75",
-     "State=Focus, Position=0",
-     "State=Focus, Position=100",
-     "State=Focus, Position=25",
-     "State=Focus, Position=50",
-     "State=Focus, Position=75",
-     "State=Hover, Position=0",
-     "State=Hover, Position=100",
-     "State=Hover, Position=25",
-     "State=Hover, Position=50",
-     "State=Hover, Position=75",
-     "State=Pressed, Position=0",
-     "State=Pressed, Position=100",
-     "State=Pressed, Position=25",
-     "State=Pressed, Position=50",
-     "State=Pressed, Position=75"
+     "State=Hover",
+     "State=Pressed"
     ]
    },
    {
@@ -649,7 +610,7 @@
     ]
    }
   ],
-  "variantsAfter": 326,
+  "variantsAfter": 294,
   "variantsBefore": 243
  },
  "from": "2026-11-25T22:35:13.816Z",
@@ -676,7 +637,7 @@
   ]
  },
  "summary": {
-  "added": 128,
+  "added": 136,
   "components": [
    47,
    54
@@ -691,14 +652,14 @@
   "valueChanges": 51,
   "variables": [
    254,
-   350
+   358
   ],
   "variants": [
    243,
-   326
+   294
   ]
  },
- "to": "2027-01-01T19:04:13.162Z",
+ "to": "2027-01-01T19:17:39.001Z",
  "variables": {
   "added": [
    [
@@ -795,6 +756,11 @@
     "Component",
     "component/content-card/media-height",
     "Desktop: 225; Mobile: 148"
+   ],
+   [
+    "Component",
+    "component/file-uploader/progress-remainder",
+    "Desktop: 144; Mobile: 144"
    ],
    [
     "Component",
@@ -970,6 +936,36 @@
     "Dimension",
     "font-size/h7",
     "Desktop: type-size/16; Mobile: type-size/16"
+   ],
+   [
+    "Dimension",
+    "space/fixed-12",
+    "Desktop: 12; Mobile: 12"
+   ],
+   [
+    "Dimension",
+    "space/fixed-16",
+    "Desktop: 16; Mobile: 16"
+   ],
+   [
+    "Dimension",
+    "space/fixed-20",
+    "Desktop: 20; Mobile: 20"
+   ],
+   [
+    "Dimension",
+    "space/fixed-32",
+    "Desktop: 32; Mobile: 32"
+   ],
+   [
+    "Dimension",
+    "space/fixed-4",
+    "Desktop: 4; Mobile: 4"
+   ],
+   [
+    "Dimension",
+    "space/fixed-6",
+    "Desktop: 6; Mobile: 6"
    ],
    [
     "Primitives",
@@ -1300,6 +1296,11 @@
     "Semantic",
     "on-success-container",
     "Dark: success/90; Light: success/30"
+   ],
+   [
+    "Semantic",
+    "on-surface-placeholder-hover",
+    "Dark: neutral/500; Light: neutral/800"
    ],
    [
     "Semantic",

@@ -6,7 +6,7 @@ export default {
   component: Slider,
   tags: ['autodocs'],
   args: { state: 'default', defaultValue: 50, 'aria-label': 'Maximum budget' },
-  decorators: [(Story) => <div style={{ width: 240 }}><Story /></div>],
+  decorators: [(Story) => <div style={{ width: 'min(320px, calc(100vw - 48px))' }}><Story /></div>],
   parameters: {
     ds: {
       lead: 'Picks a value inside a range. The label and the current value always sit beside it.',
@@ -18,7 +18,7 @@ export default {
         ['Approximate choices', 'A bounded range where an approximate value is fine.'],
         ['Exact numbers', 'Use an Input when people need to type an exact number.'],
       ],
-      use: ['Show the label and the current value above the track.', 'Use it for approximate choices inside a fixed range.'],
+      use: ['Choose one of five states in Figma. Use value or defaultValue for the position in code.', 'Show the label and the current value above the track.', 'Use it for approximate choices inside a fixed range.'],
       avoid: ['Using it when people need an exact number.', 'Showing a slider with no label or value.'],
       tokens: [
         ['component/slider/height', '--slider-height', 'Height of the control'],
@@ -53,7 +53,7 @@ export const InUse = {
     const Budget = () => {
       const [v, setV] = React_useState(50000);
       return (
-        <div className="sb-card" style={{ width: 320 }}>
+        <div className="sb-card" style={{ width: '100%', boxSizing: 'border-box' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between' }}>
             <span className="sb-label">Maximum budget</span>
             <span className="sb-label">{money(v)}</span>

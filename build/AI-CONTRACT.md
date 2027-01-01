@@ -124,6 +124,12 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--space-2xs` | space/2xs | 16 | 12 | Gap between related items inside a card |
 | `--space-3xs` | space/3xs | 8 |  | Tight pairs, such as a label and its field. |
 | `--space-control-gap` | space/control-gap | 10 |  | Gap between a control and its label |
+| `--space-fixed-12` | space/fixed-12 | 12 |  | Fixed component spacing across desktop and mobile |
+| `--space-fixed-16` | space/fixed-16 | 16 |  | Fixed component spacing across desktop and mobile |
+| `--space-fixed-20` | space/fixed-20 | 20 |  | Fixed component spacing across desktop and mobile |
+| `--space-fixed-32` | space/fixed-32 | 32 |  | Fixed component spacing across desktop and mobile |
+| `--space-fixed-4` | space/fixed-4 | 4 |  | Fixed component spacing across desktop and mobile |
+| `--space-fixed-6` | space/fixed-6 | 6 |  | Fixed component spacing across desktop and mobile |
 | `--space-lg` | space/lg | 288 | 96 | Largest section padding |
 | `--space-md` | space/md | 96 | 48 | Gap between sections of a page |
 | `--space-none` | space/none | 0 |  | No gap: parts that touch. |
@@ -169,6 +175,7 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--on-surface-error` | on-surface-error | #B02A32 | #E9BBBE | Error text, icons and borders on any surface |
 | `--on-surface-info` | on-surface-info | #2369AA | #B3C9DF | Info text, icons and borders on any surface |
 | `--on-surface-placeholder` | on-surface-placeholder | #6F6F6F | #C0C0C0 | Placeholder text inside empty fields. |
+| `--on-surface-placeholder-hover` | on-surface-placeholder-hover | #555555 | #C0C0C0 |  |
 | `--on-surface-success` | on-surface-success | #1C7A4A | #AECEBB | Success text, icons and borders on any surface |
 | `--on-surface-variant` | on-surface-variant | #6F6F6F | #C0C0C0 | Secondary text, labels and quiet icons. |
 | `--on-surface-warning` | on-surface-warning | #8A5A00 | #DAC49B | Warning text, icons and borders on any surface |

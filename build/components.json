@@ -98,7 +98,7 @@
     ]
   },
   {
-    "description": "Choose Initials or Photo. Swap Portrait for a photo component. The neutral silhouette marks an empty photo. Use two initials at most.",
+    "description": "Choose a size and a tone for initials. Turn on Show photo and swap Portrait to display a picture. Turn it off to restore the initials and their colour.",
     "name": "Avatar",
     "page": "Avatar",
     "properties": [
@@ -109,6 +109,10 @@
       {
         "name": "Portrait",
         "type": "INSTANCE_SWAP"
+      },
+      {
+        "name": "Show photo",
+        "type": "BOOLEAN"
       },
       {
         "name": "Size",
@@ -128,42 +132,22 @@
           "Stone"
         ],
         "type": "VARIANT"
-      },
-      {
-        "name": "Content",
-        "options": [
-          "Initials",
-          "Photo"
-        ],
-        "type": "VARIANT"
       }
     ],
-    "variantCount": 24,
+    "variantCount": 12,
     "variants": [
-      "Size=Large, Tone=Blue, Content=Initials",
-      "Size=Large, Tone=Blue, Content=Photo",
-      "Size=Large, Tone=Purple, Content=Initials",
-      "Size=Large, Tone=Purple, Content=Photo",
-      "Size=Large, Tone=Red, Content=Initials",
-      "Size=Large, Tone=Red, Content=Photo",
-      "Size=Large, Tone=Stone, Content=Initials",
-      "Size=Large, Tone=Stone, Content=Photo",
-      "Size=Medium, Tone=Blue, Content=Initials",
-      "Size=Medium, Tone=Blue, Content=Photo",
-      "Size=Medium, Tone=Purple, Content=Initials",
-      "Size=Medium, Tone=Purple, Content=Photo",
-      "Size=Medium, Tone=Red, Content=Initials",
-      "Size=Medium, Tone=Red, Content=Photo",
-      "Size=Medium, Tone=Stone, Content=Initials",
-      "Size=Medium, Tone=Stone, Content=Photo",
-      "Size=Small, Tone=Blue, Content=Initials",
-      "Size=Small, Tone=Blue, Content=Photo",
-      "Size=Small, Tone=Purple, Content=Initials",
-      "Size=Small, Tone=Purple, Content=Photo",
-      "Size=Small, Tone=Red, Content=Initials",
-      "Size=Small, Tone=Red, Content=Photo",
-      "Size=Small, Tone=Stone, Content=Initials",
-      "Size=Small, Tone=Stone, Content=Photo"
+      "Size=Large, Tone=Blue",
+      "Size=Large, Tone=Purple",
+      "Size=Large, Tone=Red",
+      "Size=Large, Tone=Stone",
+      "Size=Medium, Tone=Blue",
+      "Size=Medium, Tone=Purple",
+      "Size=Medium, Tone=Red",
+      "Size=Medium, Tone=Stone",
+      "Size=Small, Tone=Blue",
+      "Size=Small, Tone=Purple",
+      "Size=Small, Tone=Red",
+      "Size=Small, Tone=Stone"
     ]
   },
   {
@@ -1451,7 +1435,7 @@
     ]
   },
   {
-    "description": "Choose Position as a percentage. Track and thumb resize together. Place the current value next to the label. Use Input for precise values. Keep the Slider track on outline-medium. In Light, #888888 gives 3.54:1 on white and 3.25:1 on Milky Way. In Dark, use #999999.",
+    "description": "Choose the interaction state. The master shows the midpoint. Use the interactive budget example to compare values. In code, set value, min, max and step. Use Input for precise values. Track contrast is 3.54:1 on white and 3.25:1 on Milky Way.",
     "name": "Slider",
     "page": "Slider",
     "properties": [
@@ -1465,46 +1449,15 @@
           "Pressed"
         ],
         "type": "VARIANT"
-      },
-      {
-        "name": "Position",
-        "options": [
-          "50",
-          "0",
-          "25",
-          "75",
-          "100"
-        ],
-        "type": "VARIANT"
       }
     ],
-    "variantCount": 25,
+    "variantCount": 5,
     "variants": [
-      "State=Default, Position=0",
-      "State=Default, Position=100",
-      "State=Default, Position=25",
-      "State=Default, Position=50",
-      "State=Default, Position=75",
-      "State=Disabled, Position=0",
-      "State=Disabled, Position=100",
-      "State=Disabled, Position=25",
-      "State=Disabled, Position=50",
-      "State=Disabled, Position=75",
-      "State=Focus, Position=0",
-      "State=Focus, Position=100",
-      "State=Focus, Position=25",
-      "State=Focus, Position=50",
-      "State=Focus, Position=75",
-      "State=Hover, Position=0",
-      "State=Hover, Position=100",
-      "State=Hover, Position=25",
-      "State=Hover, Position=50",
-      "State=Hover, Position=75",
-      "State=Pressed, Position=0",
-      "State=Pressed, Position=100",
-      "State=Pressed, Position=25",
-      "State=Pressed, Position=50",
-      "State=Pressed, Position=75"
+      "State=Default",
+      "State=Disabled",
+      "State=Focus",
+      "State=Hover",
+      "State=Pressed"
     ]
   },
   {

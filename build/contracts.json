@@ -43,6 +43,8 @@
       "--slider-thumb-border",
       "--slider-track-height",
       "--slider-track-radius",
+      "--space-fixed-16",
+      "--space-fixed-32",
       "--surface",
       "--surface-container",
       "--text-body-size"
@@ -142,10 +144,6 @@
     "component": "Avatar",
     "figmaPage": "Avatar",
     "properties": {
-      "Content": [
-        "Initials",
-        "Photo"
-      ],
       "Size": [
         "Large",
         "Medium",
@@ -181,8 +179,8 @@
       "--text-h4-size",
       "--text-label-size"
     ],
-    "use": "Choose Initials or Photo. Swap Portrait for a photo component. The neutral silhouette marks an empty photo. Use two initials at most.",
-    "variants": 24
+    "use": "Choose a size and a tone for initials. Turn on Show photo and swap Portrait to display a picture. Turn it off to restore the initials and their colour.",
+    "variants": 12
   },
   {
     "component": "Badge",
@@ -258,6 +256,7 @@
       "--on-surface",
       "--on-surface-variant",
       "--size-icon-sm",
+      "--space-fixed-4",
       "--surface-container",
       "--text-body-size"
     ],
@@ -368,6 +367,7 @@
       "--primary-pressed",
       "--size-control",
       "--space-control-gap",
+      "--space-fixed-6",
       "--surface-container",
       "--surface-hover",
       "--surface-pressed",
@@ -584,6 +584,7 @@
       "--on-surface-variant",
       "--outline-variant",
       "--radius-card",
+      "--space-fixed-16",
       "--surface-container",
       "--text-body-size",
       "--text-h4-size"
@@ -617,6 +618,8 @@
       "--outline-medium",
       "--radius-card",
       "--space-3xs",
+      "--space-fixed-12",
+      "--space-fixed-20",
       "--space-xs",
       "--surface-container",
       "--text-body-lg-size",
@@ -664,6 +667,7 @@
       "--ctx-on-surface",
       "--ctx-outline",
       "--dropzone-padding",
+      "--file-uploader-progress-remainder",
       "--focus",
       "--on-surface",
       "--on-surface-error",
@@ -812,6 +816,8 @@
       "--on-surface-variant",
       "--outline",
       "--outline-variant",
+      "--space-3xs",
+      "--space-control-gap",
       "--surface-container",
       "--surface-hover",
       "--text-body-size",
@@ -909,10 +915,13 @@
       "--on-surface",
       "--on-surface-error",
       "--on-surface-placeholder",
+      "--on-surface-placeholder-hover",
       "--on-surface-variant",
       "--outline",
       "--outline-medium",
       "--outline-variant",
+      "--space-3xs",
+      "--space-control-gap",
       "--surface-container",
       "--surface-container-high",
       "--surface-hover",
@@ -967,6 +976,10 @@
       "--radius-card",
       "--radius-pill",
       "--space-3xs",
+      "--space-fixed-12",
+      "--space-fixed-16",
+      "--space-fixed-20",
+      "--space-fixed-4",
       "--surface-container-low",
       "--text-body-size",
       "--text-h4-size",
@@ -1004,7 +1017,9 @@
       "--group-card-padding-h",
       "--group-card-padding-v",
       "--on-accent-container",
+      "--on-surface-variant",
       "--radius-pill",
+      "--surface-hover",
       "--text-body-size",
       "--text-h6-size",
       "--text-label-size"
@@ -1248,6 +1263,7 @@
       "--modal-body-padding",
       "--modal-max-width",
       "--on-accent-container",
+      "--on-surface-variant",
       "--overview-actions-gap",
       "--overview-body-padding",
       "--overview-head-padding",
@@ -1256,6 +1272,9 @@
       "--radius-card",
       "--radius-pill",
       "--space-3xs",
+      "--space-fixed-12",
+      "--space-fixed-16",
+      "--surface-hover",
       "--text-body-size",
       "--text-button-size",
       "--text-h4-size",
@@ -1302,6 +1321,7 @@
       "--space-3xs",
       "--space-xs",
       "--surface-container",
+      "--surface-hover",
       "--text-body-size",
       "--text-button-size",
       "--text-h4-size",
@@ -1385,6 +1405,7 @@
       "--radius-pill",
       "--size-control",
       "--space-control-gap",
+      "--space-fixed-6",
       "--surface-container",
       "--surface-hover",
       "--surface-pressed",
@@ -1540,18 +1561,19 @@
     "states": [],
     "tokens": [
       "--container-radius",
+      "--ctx-heading-stop-1",
+      "--ctx-heading-stop-2",
+      "--ctx-heading-stop-3",
+      "--ctx-heading-stop-4",
       "--ctx-on-surface",
       "--ctx-surface",
+      "--space-3xs",
       "--space-md",
       "--space-sm",
       "--surface-container",
       "--text-display-size",
       "--text-h2-size",
-      "--text-h5-size",
-      "ctx/heading-stop-1",
-      "ctx/heading-stop-2",
-      "ctx/heading-stop-3",
-      "ctx/heading-stop-4"
+      "--text-h5-size"
     ],
     "use": "The second line uses the shared diagonal gradient. Its colours follow the background. Choose the level for the section hierarchy.",
     "variants": 3
@@ -1575,6 +1597,10 @@
       "--button-padding-v",
       "--button-radius",
       "--container-radius",
+      "--ctx-heading-stop-1",
+      "--ctx-heading-stop-2",
+      "--ctx-heading-stop-3",
+      "--ctx-heading-stop-4",
       "--ctx-on-surface",
       "--ctx-outline",
       "--ctx-surface",
@@ -1585,11 +1611,7 @@
       "--surface-container",
       "--text-button-size",
       "--text-h2-size",
-      "--transparent",
-      "ctx/heading-stop-1",
-      "ctx/heading-stop-2",
-      "ctx/heading-stop-3",
-      "ctx/heading-stop-4"
+      "--transparent"
     ],
     "use": "The second line uses the shared diagonal gradient. Its colours follow the background. Use once to close the page with a single action.",
     "variants": 1
@@ -1616,6 +1638,7 @@
       "--ctx-surface",
       "--inverse-outline-variant",
       "--space-2xs",
+      "--space-3xs",
       "--space-md",
       "--space-sm",
       "--space-xs",
@@ -1664,6 +1687,7 @@
       "--on-surface",
       "--on-surface-error",
       "--on-surface-placeholder",
+      "--on-surface-placeholder-hover",
       "--outline",
       "--outline-variant",
       "--select-gap",
@@ -1710,6 +1734,7 @@
       "--on-surface",
       "--sidenav-item-padding-h",
       "--sidenav-item-padding-v",
+      "--space-fixed-12",
       "--surface-container",
       "--text-button-size"
     ],
@@ -1737,6 +1762,10 @@
       "--sidenav-padding-h",
       "--sidenav-padding-v",
       "--sidenav-width",
+      "--space-3xs",
+      "--space-control-gap",
+      "--space-fixed-12",
+      "--space-fixed-4",
       "--surface-container",
       "--text-button-size",
       "--text-h6-size"
@@ -1784,13 +1813,6 @@
     "component": "Slider",
     "figmaPage": "Slider",
     "properties": {
-      "Position": [
-        "0",
-        "100",
-        "25",
-        "50",
-        "75"
-      ],
       "State": [
         "Default",
         "Disabled",
@@ -1826,8 +1848,8 @@
       "--slider-track-radius",
       "--surface-container"
     ],
-    "use": "Choose Position as a percentage. Track and thumb resize together. Place the current value next to the label. Use Input for precise values. Keep the Slider track on outline-medium. In Light, #888888 gives 3.54:1 on white and 3.25:1 on Milky Way. In Dark, use #999999.",
-    "variants": 25
+    "use": "Choose the interaction state. The master shows the midpoint. Use the interactive budget example to compare values. In code, set value, min, max and step. Use Input for precise values. Track contrast is 3.54:1 on white and 3.25:1 on Milky Way.",
+    "variants": 5
   },
   {
     "component": "Stat Card",
@@ -1921,6 +1943,7 @@
       "--on-surface-variant",
       "--outline-variant",
       "--radius-card",
+      "--space-fixed-20",
       "--surface-container",
       "--surface-container-low",
       "--surface-hover",
@@ -1967,6 +1990,7 @@
       "--on-surface",
       "--on-surface-variant",
       "--outline-variant",
+      "--space-fixed-20",
       "--surface-container",
       "--surface-container-low",
       "--surface-hover",
@@ -2010,7 +2034,9 @@
       "--group-card-padding-h",
       "--group-card-padding-v",
       "--on-accent-container",
+      "--on-surface-variant",
       "--radius-pill",
+      "--surface-hover",
       "--text-body-size",
       "--text-h6-size",
       "--text-label-size"
@@ -2092,6 +2118,7 @@
       "--primary-pressed",
       "--radius-pill",
       "--space-control-gap",
+      "--space-fixed-6",
       "--surface-container",
       "--surface-hover",
       "--surface-pressed",
