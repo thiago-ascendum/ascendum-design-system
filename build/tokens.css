@@ -1,4 +1,4 @@
-/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439520889915088717 "3.2 · Table selection". Do not edit by hand. */
+/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439507816555257256 "3.3 · Alert alignment". Do not edit by hand. */
 :root, [data-theme="light"] {
   --accent-blue: #89cff0;
   --accent-blue-soft: #cae6f3;
@@ -197,6 +197,7 @@
   --alert-gap: 16px;
   --alert-padding-h: 24px;
   --alert-padding-v: 20px;
+  --alert-title-offset: 5px;
   --annotation-body-gap: 20px;
   --annotation-body-padding-v: var(--overview-body-padding);
   --annotation-gap-header: 8px;

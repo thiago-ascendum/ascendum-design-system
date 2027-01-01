@@ -1,13 +1,20 @@
 /* Alert. Every value is a token from build/tokens.css, bound the same way as the Figma component. */
 .ds-alert {
   display: flex; align-items: flex-start; gap: var(--alert-gap);
-  padding: var(--alert-padding-v) var(--alert-padding-h);
+  box-sizing: border-box; max-width: 100%;
+  /* Figma draws the border inside the frame. */
+  padding: calc(var(--alert-padding-v) - var(--border-width-hairline))
+           calc(var(--alert-padding-h) - var(--border-width-hairline));
   background: var(--surface-container); color: var(--on-surface);
   border: var(--border-width-hairline) solid var(--outline-variant); border-radius: var(--radius-surface);
 }
 .ds-alert__icon { flex: none; width: var(--size-icon-md); height: var(--size-icon-md); color: var(--on-surface);
-  margin-top: max(0px, calc((var(--text-h5-size) * 1.3 - var(--size-icon-md)) / 2)); }
-.ds-alert__body { display: grid; gap: var(--alert-body-gap); min-width: 0; }
+  margin-top: max(0px, calc((var(--text-h5-size) * 0.7 + 2 * var(--alert-title-offset) - var(--size-icon-md)) / 2)); }
+.ds-alert__body {
+  display: grid; grid-template-columns: minmax(0, 1fr); align-content: start;
+  gap: var(--alert-body-gap); min-width: 0; padding-top: var(--alert-title-offset);
+  overflow-wrap: anywhere;
+}
 .ds-alert__title { margin: 0; font: 700 var(--text-h5-size)/1.3 Barlow, system-ui, sans-serif; color: var(--on-surface); }
 .ds-alert__text { margin: 0; font: 400 var(--text-body-lg-size)/1.3 Barlow, system-ui, sans-serif; color: var(--on-surface-variant); }
 
@@ -20,5 +27,11 @@
 .ds-alert--error { background: var(--error-container); border-color: var(--on-surface-error); }
 .ds-alert--error .ds-alert__icon { color: var(--on-surface-error); }
 
+/* Barlow capitals measure 0.7em. Trim only the outer leading, preserving
+   the full 1.3 line spacing inside multiline titles and messages. */
+.ds-alert__title, .ds-alert__text {
+  margin-block: -0.3em;
+  margin-block: calc((round(nearest, 0.7em, 1px) - 1lh) / 2);
+}
 .ds-alert__title { text-wrap: balance; }
 .ds-alert__text { text-wrap: pretty; }
