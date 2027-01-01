@@ -11,12 +11,10 @@ export function SectionLetsConnect({ variant = 'default' }) {
   return (
     <section className={`ds-section-lets-connect ds-section-lets-connect--${variant}`}>
       <h2 className="ds-section-lets-connect__title">
-        <span className="ds-section-lets-connect__heading">Ready to take the next step?</span>
-        <span className="ds-section-lets-connect__gradient">Let&apos;s connect.</span>
+        <span className="ds-section-lets-connect__heading">Let&apos;s build something</span>
+        <span className="ds-section-lets-connect__gradient">worth keeping.</span>
       </h2>
-      <Button style="outline" label="Get in touch" leadingIcon icon={(
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
-      )} />
+      <Button style="outline" label="Start a project" />
     </section>
   );
 }
