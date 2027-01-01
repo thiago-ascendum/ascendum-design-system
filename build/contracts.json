@@ -1817,7 +1817,7 @@
       "--slider-track-radius",
       "--surface-container"
     ],
-    "use": "Choose Position as a percentage. Track and thumb resize together. Place the current value next to the label. Use Input for precise values.",
+    "use": "Choose Position as a percentage. Track and thumb resize together. Place the current value next to the label. Use Input for precise values. Keep the Slider track on outline-medium. In Light, #888888 gives 3.54:1 on white and 3.25:1 on Milky Way. In Dark, use #999999.",
     "variants": 25
   },
   {
