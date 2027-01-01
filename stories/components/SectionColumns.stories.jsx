@@ -1,3 +1,4 @@
+import './SectionColumns.docs.css';
 import { SectionColumns } from '../../src/components/SectionColumns.jsx';
 
 export default {
@@ -5,9 +6,11 @@ export default {
   component: SectionColumns,
   tags: ['autodocs'],
   args: { columns: '3' },
+  decorators: [(Story) => <div className="columns-guide"><Story /></div>],
   parameters: {
+    layout: 'fullscreen',
     ds: {
-      lead: 'Feature block with two to four columns. Use it to set out parallel points of equal weight.',
+      lead: 'Use two to four columns for points of equal weight. The 1 px outline marks the section boundary in this guide only.',
       group: 'Organisms',
       figma: '91:131',
       code: 'src/components/SectionColumns.jsx',

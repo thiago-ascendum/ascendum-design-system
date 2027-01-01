@@ -1,0 +1,22 @@
+/* The guide owns the outline. The section shipped to apps keeps its fill. */
+.columns-guide > .ds-section-columns,
+.columns-guide > [data-context] > .ds-section-columns,
+.fd-cell-body > .ds-section-columns {
+  background: transparent;
+  border-radius: 0;
+  outline: var(--border-width-hairline) solid var(--outline-medium);
+  outline-offset: calc(-1 * var(--border-width-hairline));
+}
+.columns-guide > [data-context] {
+  background: var(--ctx-surface);
+  padding-block: var(--space-2xs);
+}
+.columns-guide {
+  padding-block: var(--space-2xs);
+}
+#storybook-root:has(> .columns-guide) .ads-themefloat {
+  position: static;
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--space-2xs);
+}
