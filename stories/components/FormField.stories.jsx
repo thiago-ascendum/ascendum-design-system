@@ -5,20 +5,20 @@ export default {
   title: 'Components/Form Field',
   component: FormField,
   tags: ['autodocs'],
-  args: { label: 'Full name', placeholder: 'Jane Smith', type: 'text', state: 'default', message: 'Enter your full name.' },
+  args: { label: 'Full name', placeholder: 'Jane Smith', type: 'text', state: 'default', showLabel: true, showMessage: false, message: 'Enter your full name.' },
   decorators: [(Story) => <div style={{ width: 320 }}><Story /></div>],
   parameters: {
     ds: {
-      lead: 'A label, an input and, only when needed, a message. It is the way to ask for any text in a form.',
+      lead: 'Use Form Field for every text entry in a form. Edit the Input inside it and turn on Show message for optional help.',
       group: 'Molecules',
       figma: '68:59',
       code: 'src/components/FormField.jsx',
       when: [
         ['Short answers', 'A single line of text: a name, an email, a team. It uses the Input component.'],
         ['Longer answers', 'Set the type to textarea for a summary or a request.'],
-        ['Errors', 'The message shows only in the Error state. It says how to fix the problem.'],
+        ['Errors', 'Errors stay visible even when optional help is off. Explain how to fix the problem.'],
       ],
-      use: ['Always show the label. Write it in sentence case.', 'Say how to fix the problem in the error message.', 'Use it for every text entry in a form.'],
+      use: ['Keep the label visible unless a nearby heading already names the field. Keep its accessible name.', 'Say how to fix the problem in the error message.', 'Use it for every text entry in a form.'],
       avoid: ['Using the placeholder as the label.', 'Adding help text the label already covers.', 'Error messages that only say "Invalid".'],
       tokens: [
         ['component/form-field/gap', '--form-field-gap', 'Space between the label, the field and the message'],
@@ -31,16 +31,18 @@ export default {
         'The label is a real label tied to the field with for and id. A unique id is made when you leave it out.',
         'The error message is linked to the field with aria-describedby, and the field is marked aria-invalid.',
         'Focus is a 2px ring set 4px from the field, from the Input component.',
-        'A disabled field cannot be focused or edited. The field is about 59px high (18px padding, 20px line, 1.5px borders), above the 44px touch target.',
-      ],
-      open: [
-        'Help text now shows only on error. The design review suggests an info icon for optional help. Not built yet.',
+        'A disabled field cannot be focused or edited.',
       ],
     },
   },
 };
 
 export const Default = {};
+export const WithHelp = { args: { showMessage: true, message: 'Use the name on your ID.' } };
+export const WithHeading = {
+  args: { showLabel: false },
+  render: (args) => <section><h3>{args.label}</h3><FormField {...args} /></section>,
+};
 export const Filled = { args: { defaultValue: 'Jane Smith' } };
 export const Error = { args: { state: 'error', defaultValue: 'Jane' } };
 export const Disabled = { args: { state: 'disabled' } };

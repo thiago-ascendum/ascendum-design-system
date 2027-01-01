@@ -8,6 +8,7 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 - **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
 - **Layout and navigation** — The sidebar stays dark. Headings use solid text with a gradient accent. Dialog actions wrap and quote attribution is editable.
 - **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
+- **Form controls** Use Form Field for text entry in forms. Input stays inside. Show label controls the visible label. Show message controls optional help. Errors remain visible.
 - **Input content** Input now has 28 variants. Use Content = Value for typed text and State = Default instead of Filled. Keep the value when showing focus or an error.
 - **Contrast** Check both themes before handoff. Normal text needs 4.5:1, large text and essential controls 3:1. Failed checks block Storybook publication.
 - **Text wrapping** — Headings and short labels balance across lines. Paragraphs try to avoid a lone last word. Let the text adapt to its width instead of inserting manual breaks.

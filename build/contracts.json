@@ -815,7 +815,7 @@
       "--text-body-size",
       "--text-label-size"
     ],
-    "use": "Edit Label and Message on the form field. Edit the input value from the exposed Field properties. Keep one line free for validation and let longer feedback wrap. Select the nested Field in the properties panel to change the typed value.",
+    "use": "Use Form Field for text entry in forms. Edit the nested Input under Field. Hide the label only when the context already names the field. Show message displays help. Errors always show. Reserve one line for feedback and let longer messages wrap.",
     "variants": 12
   },
   {
