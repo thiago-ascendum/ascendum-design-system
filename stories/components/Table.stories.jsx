@@ -13,7 +13,7 @@ export default {
       figma: '97:167',
       code: 'src/components/Table.jsx',
       sample: {},
-      use: ['Keep columns to what people compare.', 'Keep one selected row at a time.'],
+      use: ['Keep columns to what people compare.', 'Keep one selected row at a time.', 'The bar on the left stays visible when the pointer moves over a selected row.'],
       avoid: ['Putting paragraphs in a cell.', 'Using it for fewer than three records.'],
       tokens: [
         ['surface-container', '--surface-container', 'Table fill'],
@@ -29,6 +29,11 @@ export default {
 };
 
 export const Default = {};
+
+export const DarkSelection = {
+  name: 'Selected row in dark mode',
+  render: (args) => <div data-theme="dark"><Table {...args} /></div>,
+};
 
 export const InUse = {
   name: 'In use: a project list',

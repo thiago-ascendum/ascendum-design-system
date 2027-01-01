@@ -4,14 +4,14 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T16:39:01.977Z",
-  "nodes": 34532,
+  "generatedAt": "2027-01-01T16:49:19.342Z",
+  "nodes": 34618,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439510857957639826",
-   "title": "3.1 · Slider contrast confirmed",
-   "savedAt": "2027-01-01T16:39:01.976Z",
+   "id": "2439520889915088717",
+   "title": "3.2 · Table selection",
+   "savedAt": "2027-01-01T16:49:19.342Z",
    "status": "saved"
   },
   "aliasCount": 172,
@@ -29,10 +29,10 @@
    "variants": 322,
    "icons": 211,
    "textStyles": 21,
-   "textLayers": 12999,
-   "paints": 23449,
+   "textLayers": 13051,
+   "paints": 23535,
    "fonts": {
-    "Barlow": 12591,
+    "Barlow": 12643,
     "Inter": 408
    }
   }
@@ -202,7 +202,7 @@
    "level": "warn",
    "title": "Every colour is bound to a token or a style",
    "count": 0,
-   "summary": "0 of 23449 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
+   "summary": "0 of 23535 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
    "evidence": [
     "split: ",
     "where: ",
@@ -270,7 +270,7 @@
    "level": "warn",
    "title": "Every text layer uses a text style",
    "count": 0,
-   "summary": "0 of 12999 text layers have no text style, in 0 different sizes.",
+   "summary": "0 of 13051 text layers have no text style, in 0 different sizes.",
    "evidence": [
     "where: ",
     "sizes (px): "
@@ -2204,14 +2204,14 @@
     "Desktop": 4,
     "Mobile": 4
    },
-   "direct": 945,
+   "direct": 946,
    "aliases": [],
-   "layers": 945,
+   "layers": 946,
    "productLayers": 132,
    "components": [
     [
      "(documentation, not a component)",
-     813
+     814
     ],
     [
      "Input",
@@ -2674,14 +2674,14 @@
     "Desktop": 1,
     "Mobile": 1
    },
-   "direct": 992,
+   "direct": 1004,
    "aliases": [],
-   "layers": 992,
+   "layers": 1004,
    "productLayers": 48,
    "components": [
     [
      "(documentation, not a component)",
-     944
+     956
     ],
     [
      "Table",
@@ -2771,7 +2771,7 @@
     ],
     [
      "Table",
-     34
+     41
     ],
     [
      "Logo Strip",
@@ -3026,14 +3026,14 @@
     "Desktop": "type-size/20",
     "Mobile": "type-size/20"
    },
-   "direct": 631,
+   "direct": 634,
    "aliases": [],
-   "layers": 631,
+   "layers": 634,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     606
+     609
     ],
     [
      "Section / Columns",
@@ -3095,7 +3095,7 @@
     ],
     [
      "📝 02 · Changelog",
-     19
+     20
     ]
    ]
   },
@@ -3108,14 +3108,14 @@
     "Desktop": "type-size/18",
     "Mobile": "type-size/18"
    },
-   "direct": 278,
+   "direct": 279,
    "aliases": [],
-   "layers": 278,
+   "layers": 279,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     253
+     254
     ],
     [
      "Search Bar",
@@ -3164,12 +3164,12 @@
      24
     ],
     [
-     "Section / Full Width",
+     "📝 02 · Changelog",
      18
     ],
     [
-     "📝 02 · Changelog",
-     17
+     "Section / Full Width",
+     18
     ],
     [
      "🗂️ 10 · Templates & Presentation Layouts",
@@ -3320,14 +3320,14 @@
     "Desktop": "type-size/16",
     "Mobile": "type-size/16"
    },
-   "direct": 2055,
+   "direct": 2087,
    "aliases": [],
-   "layers": 2055,
+   "layers": 2087,
    "productLayers": 187,
    "components": [
     [
      "(documentation, not a component)",
-     1868
+     1900
     ],
     [
      "Input",
@@ -3441,7 +3441,7 @@
     ],
     [
      "Table",
-     89
+     105
     ],
     [
      "Input",
@@ -3466,14 +3466,14 @@
     "Desktop": "type-size/14",
     "Mobile": "type-size/14"
    },
-   "direct": 2384,
+   "direct": 2392,
    "aliases": [],
-   "layers": 2384,
+   "layers": 2392,
    "productLayers": 175,
    "components": [
     [
      "(documentation, not a component)",
-     2209
+     2217
     ],
     [
      "Checkbox",
@@ -3650,14 +3650,14 @@
     "Desktop": "type-size/15",
     "Mobile": "type-size/15"
    },
-   "direct": 1459,
+   "direct": 1460,
    "aliases": [],
-   "layers": 1459,
+   "layers": 1460,
    "productLayers": 62,
    "components": [
     [
      "(documentation, not a component)",
-     1397
+     1398
     ],
     [
      "Overview Card",
@@ -3756,14 +3756,14 @@
     "Desktop": "type-size/13",
     "Mobile": "type-size/13"
    },
-   "direct": 3098,
+   "direct": 3104,
    "aliases": [],
-   "layers": 3098,
+   "layers": 3104,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     3033
+     3039
     ],
     [
      "Input",
@@ -3853,12 +3853,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10734,
+   "layers": 10782,
    "productLayers": 986,
    "components": [
     [
      "(documentation, not a component)",
-     9748
+     9796
     ],
     [
      "Button",
@@ -3937,12 +3937,16 @@
      18
     ],
     [
+     "Accordion Item",
+     15
+    ],
+    [
      ".Slider / In use demo",
      15
     ],
     [
-     "Accordion Item",
-     15
+     "Person Card",
+     14
     ],
     [
      "Navigation Bar",
@@ -3953,19 +3957,15 @@
      14
     ],
     [
-     "Person Card",
-     14
-    ],
-    [
-     "Cookie Banner",
-     13
-    ],
-    [
      "Toast",
      13
     ],
     [
      "Side Nav Item",
+     13
+    ],
+    [
+     "Cookie Banner",
      13
     ],
     [
@@ -4009,10 +4009,6 @@
      7
     ],
     [
-     "Section / Quote",
-     6
-    ],
-    [
      "Code Block",
      6
     ],
@@ -4022,6 +4018,10 @@
     ],
     [
      "Inline Edit",
+     6
+    ],
+    [
+     "Section / Quote",
      6
     ],
     [
@@ -4076,7 +4076,7 @@
     ],
     [
      "📝 02 · Changelog",
-     339
+     341
     ],
     [
      "Colour",
@@ -4123,12 +4123,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10451,
+   "layers": 10499,
    "productLayers": 942,
    "components": [
     [
      "(documentation, not a component)",
-     9509
+     9557
     ],
     [
      "Button",
@@ -4203,11 +4203,11 @@
      18
     ],
     [
-     ".Slider / In use demo",
+     "Accordion Item",
      15
     ],
     [
-     "Accordion Item",
+     ".Slider / In use demo",
      15
     ],
     [
@@ -4219,15 +4219,15 @@
      14
     ],
     [
-     "Cookie Banner",
-     13
-    ],
-    [
      "Toast",
      13
     ],
     [
      "Side Nav Item",
+     13
+    ],
+    [
+     "Cookie Banner",
      13
     ],
     [
@@ -4275,10 +4275,6 @@
      7
     ],
     [
-     "Section / Quote",
-     6
-    ],
-    [
      "Code Block",
      6
     ],
@@ -4288,6 +4284,10 @@
     ],
     [
      "Inline Edit",
+     6
+    ],
+    [
+     "Section / Quote",
      6
     ],
     [
@@ -4342,7 +4342,7 @@
     ],
     [
      "📝 02 · Changelog",
-     326
+     328
     ],
     [
      "Colour",
@@ -4375,12 +4375,12 @@
     "on-warning",
     "surface-container"
    ],
-   "layers": 1447,
+   "layers": 1452,
    "productLayers": 175,
    "components": [
     [
      "(documentation, not a component)",
-     1272
+     1277
     ],
     [
      "Slider",
@@ -4469,10 +4469,6 @@
     [
      "Side Navigation",
      2
-    ],
-    [
-     "Overview Card",
-     1
     ],
     [
      "Avatar",
@@ -4560,6 +4556,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -4840,12 +4840,12 @@
    "aliases": [
     "surface-container-low"
    ],
-   "layers": 1113,
+   "layers": 1117,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     1074
+     1078
     ],
     [
      "Content Card",
@@ -4989,12 +4989,12 @@
     "surface-container-highest",
     "surface-hover"
    ],
-   "layers": 1472,
+   "layers": 1486,
    "productLayers": 123,
    "components": [
     [
      "(documentation, not a component)",
-     1349
+     1363
     ],
     [
      "Avatar",
@@ -5005,11 +5005,11 @@
      8
     ],
     [
-     "Progress Bar",
+     "Table",
      8
     ],
     [
-     "Table",
+     "Progress Bar",
      8
     ],
     [
@@ -5017,7 +5017,11 @@
      7
     ],
     [
-     "Button",
+     "Overview Card",
+     6
+    ],
+    [
+     "Checkbox",
      6
     ],
     [
@@ -5029,19 +5033,15 @@
      6
     ],
     [
-     "Overview Card",
+     "Button",
      6
-    ],
-    [
-     "Checkbox",
-     6
-    ],
-    [
-     "Jira Annotation",
-     5
     ],
     [
      "Slider",
+     5
+    ],
+    [
+     "Jira Annotation",
      5
     ],
     [
@@ -5061,22 +5061,6 @@
      3
     ],
     [
-     "Divider",
-     2
-    ],
-    [
-     "Combobox",
-     2
-    ],
-    [
-     "Drawer",
-     2
-    ],
-    [
-     "Content Card",
-     2
-    ],
-    [
      "Key Stakeholders Card",
      2
     ],
@@ -5089,12 +5073,36 @@
      2
     ],
     [
+     "Combobox",
+     2
+    ],
+    [
      "Menu Item",
      2
     ],
     [
      "Search Bar",
      2
+    ],
+    [
+     "Divider",
+     2
+    ],
+    [
+     "Drawer",
+     2
+    ],
+    [
+     "Content Card",
+     2
+    ],
+    [
+     "Team Card",
+     1
+    ],
+    [
+     ".Avatar / Portrait slot",
+     1
     ],
     [
      "Alert",
@@ -5118,14 +5126,6 @@
     ],
     [
      "Side Nav Item",
-     1
-    ],
-    [
-     "Team Card",
-     1
-    ],
-    [
-     ".Avatar / Portrait slot",
      1
     ]
    ],
@@ -5151,12 +5151,12 @@
      60
     ],
     [
-     "Skeleton",
-     49
+     "Table",
+     55
     ],
     [
-     "Table",
-     47
+     "Skeleton",
+     49
     ],
     [
      "Overview",
@@ -5199,11 +5199,11 @@
      2
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ]
    ],
@@ -5221,11 +5221,11 @@
      6
     ],
     [
-     "Toggle",
+     "Radio button",
      6
     ],
     [
-     "Radio button",
+     "Toggle",
      6
     ],
     [
@@ -5249,12 +5249,12 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5009,
+   "layers": 5024,
    "productLayers": 294,
    "components": [
     [
      "(documentation, not a component)",
-     4715
+     4730
     ],
     [
      "Input",
@@ -5778,12 +5778,12 @@
     "surface-container-highest",
     "surface-pressed"
    ],
-   "layers": 1386,
+   "layers": 1398,
    "productLayers": 89,
    "components": [
     [
      "(documentation, not a component)",
-     1297
+     1309
     ],
     [
      "Progress Bar",
@@ -5798,11 +5798,11 @@
      7
     ],
     [
-     "Checkbox",
+     "Overview Card",
      6
     ],
     [
-     "Overview Card",
+     "Checkbox",
      6
     ],
     [
@@ -5834,15 +5834,11 @@
      3
     ],
     [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
      "Button",
-     2
-    ],
-    [
-     "Radio",
-     2
-    ],
-    [
-     "Toggle",
      2
     ],
     [
@@ -5866,8 +5862,16 @@
      2
     ],
     [
-     "Key Stakeholders Card",
+     "Radio",
      2
+    ],
+    [
+     "Toggle",
+     2
+    ],
+    [
+     "Team Card",
+     1
     ],
     [
      "Alert",
@@ -5891,10 +5895,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -5925,7 +5925,7 @@
     ],
     [
      "Table",
-     42
+     49
     ],
     [
      "Overview",
@@ -5950,12 +5950,12 @@
     "surface-container-high",
     "surface-hover"
    ],
-   "layers": 140,
+   "layers": 142,
    "productLayers": 56,
    "components": [
     [
      "(documentation, not a component)",
-     84
+     86
     ],
     [
      "Avatar",
@@ -6060,8 +6060,8 @@
      7
     ],
     [
-     "Toggle",
-     6
+     "Table",
+     7
     ]
    ]
   },
@@ -6078,12 +6078,12 @@
     "ctx/surface-container",
     "surface-container"
    ],
-   "layers": 1415,
+   "layers": 1420,
    "productLayers": 175,
    "components": [
     [
      "(documentation, not a component)",
-     1240
+     1245
     ],
     [
      "Slider",
@@ -6882,18 +6882,18 @@
     "Light": "brand/milkyway",
     "Dark": "brand/midnight"
    },
-   "direct": 453,
+   "direct": 455,
    "aliases": [
     "ctx/logo",
     "ctx/logo-glyph",
     "ctx/surface"
    ],
-   "layers": 744,
+   "layers": 746,
    "productLayers": 28,
    "components": [
     [
      "(documentation, not a component)",
-     716
+     718
     ],
     [
      "Section / Full Width",
@@ -6988,16 +6988,16 @@
     "Light": "brand/white",
     "Dark": "neutral/900"
    },
-   "direct": 1409,
+   "direct": 1414,
    "aliases": [
     "ctx/surface-container"
    ],
-   "layers": 1414,
+   "layers": 1419,
    "productLayers": 175,
    "components": [
     [
      "(documentation, not a component)",
-     1239
+     1244
     ],
     [
      "Slider",
@@ -7224,14 +7224,14 @@
     "Light": "neutral/50",
     "Dark": "neutral/925"
    },
-   "direct": 1112,
+   "direct": 1116,
    "aliases": [],
-   "layers": 1112,
+   "layers": 1116,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     1073
+     1077
     ],
     [
      "Content Card",
@@ -7453,16 +7453,16 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 6306,
+   "direct": 6351,
    "aliases": [
     "ctx/on-surface"
    ],
-   "layers": 7605,
+   "layers": 7650,
    "productLayers": 508,
    "components": [
     [
      "(documentation, not a component)",
-     7097
+     7142
     ],
     [
      "Button",
@@ -7529,6 +7529,10 @@
      11
     ],
     [
+     "Navigation Bar",
+     10
+    ],
+    [
      "Radio",
      10
     ],
@@ -7538,10 +7542,6 @@
     ],
     [
      "Person Card",
-     10
-    ],
-    [
-     "Navigation Bar",
      10
     ],
     [
@@ -7561,14 +7561,6 @@
      8
     ],
     [
-     ".Slider / In use demo",
-     6
-    ],
-    [
-     "Drawer",
-     6
-    ],
-    [
      "Team Card",
      6
     ],
@@ -7577,12 +7569,12 @@
      6
     ],
     [
-     "Badge",
-     5
+     ".Slider / In use demo",
+     6
     ],
     [
-     "Side Nav Item",
-     5
+     "Drawer",
+     6
     ],
     [
      "Section / Full Width",
@@ -7593,8 +7585,12 @@
      5
     ],
     [
-     "Inline Edit",
-     4
+     "Badge",
+     5
+    ],
+    [
+     "Side Nav Item",
+     5
     ],
     [
      "Empty State",
@@ -7606,6 +7602,10 @@
     ],
     [
      "Section / Quote",
+     4
+    ],
+    [
+     "Inline Edit",
      4
     ],
     [
@@ -7629,11 +7629,11 @@
      2
     ],
     [
-     "Stat Card",
+     "Logo Strip",
      1
     ],
     [
-     "Logo Strip",
+     "Stat Card",
      1
     ]
    ],
@@ -7652,7 +7652,7 @@
     ],
     [
      "📝 02 · Changelog",
-     305
+     307
     ],
     [
      "Form Field",
@@ -7663,12 +7663,12 @@
      177
     ],
     [
-     "Input",
-     170
+     "Table",
+     176
     ],
     [
-     "Table",
-     154
+     "Input",
+     170
     ]
    ]
   },
@@ -7681,16 +7681,16 @@
     "Light": "neutral/750",
     "Dark": "neutral/500"
    },
-   "direct": 4333,
+   "direct": 4348,
    "aliases": [
     "ctx/on-surface-variant"
    ],
-   "layers": 4697,
+   "layers": 4712,
    "productLayers": 255,
    "components": [
     [
      "(documentation, not a component)",
-     4442
+     4457
     ],
     [
      "Checkbox",
@@ -7753,19 +7753,19 @@
      6
     ],
     [
-     "Alert",
-     5
-    ],
-    [
-     "Table",
-     5
-    ],
-    [
      "Team Card",
      5
     ],
     [
      "Section / Full Width",
+     5
+    ],
+    [
+     "Alert",
+     5
+    ],
+    [
+     "Table",
      5
     ],
     [
@@ -7781,12 +7781,20 @@
      4
     ],
     [
+     "Footer",
+     3
+    ],
+    [
      "Content Card",
      3
     ],
     [
-     "Footer",
-     3
+     "Key Stakeholders Card",
+     2
+    ],
+    [
+     "Section / Quote",
+     2
     ],
     [
      ".Avatar / Portrait slot",
@@ -7798,14 +7806,6 @@
     ],
     [
      "Drawer",
-     2
-    ],
-    [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
-     "Section / Quote",
      2
     ],
     [
@@ -8111,16 +8111,16 @@
     "Light": "neutral/200",
     "Dark": "neutral/800"
    },
-   "direct": 1241,
+   "direct": 1253,
    "aliases": [
     "ctx/outline-variant"
    ],
-   "layers": 1296,
+   "layers": 1308,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     1231
+     1243
     ],
     [
      "Progress Bar",
@@ -8159,6 +8159,10 @@
      3
     ],
     [
+     "Key Stakeholders Card",
+     2
+    ],
+    [
      "Divider",
      2
     ],
@@ -8179,8 +8183,8 @@
      2
     ],
     [
-     "Key Stakeholders Card",
-     2
+     "Team Card",
+     1
     ],
     [
      "Alert",
@@ -8204,10 +8208,6 @@
     ],
     [
      "Location Card",
-     1
-    ],
-    [
-     "Team Card",
      1
     ]
    ],
@@ -8234,7 +8234,7 @@
     ],
     [
      "Table",
-     42
+     49
     ],
     [
      "Overview",
@@ -8525,7 +8525,7 @@
      6
     ],
     [
-     "Tone of Voice",
+     "Annotation",
      4
     ]
    ]
@@ -9268,12 +9268,12 @@
    "aliases": [
     "surface-container-low"
    ],
-   "layers": 1113,
+   "layers": 1117,
    "productLayers": 39,
    "components": [
     [
      "(documentation, not a component)",
-     1074
+     1078
     ],
     [
      "Content Card",
@@ -12963,14 +12963,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 1025,
+   "direct": 1028,
    "aliases": [],
-   "layers": 1025,
+   "layers": 1028,
    "productLayers": 26,
    "components": [
     [
      "(documentation, not a component)",
-     999
+     1002
     ],
     [
      "File Uploader",
@@ -13677,14 +13677,14 @@
     "Desktop": "type-size/24",
     "Mobile": "type-size/22"
    },
-   "direct": 340,
+   "direct": 341,
    "aliases": [],
-   "layers": 340,
+   "layers": 341,
    "productLayers": 23,
    "components": [
     [
      "(documentation, not a component)",
-     317
+     318
     ],
     [
      "Avatar",
@@ -14521,14 +14521,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 12,
+   "direct": 13,
    "aliases": [],
-   "layers": 12,
+   "layers": 13,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     12
     ],
     [
      "Table",
@@ -14538,7 +14538,7 @@
    "pages": [
     [
      "Table",
-     4
+     5
     ],
     [
      "Drawer",
@@ -14571,14 +14571,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 12,
+   "direct": 13,
    "aliases": [],
-   "layers": 12,
+   "layers": 13,
    "productLayers": 1,
    "components": [
     [
      "(documentation, not a component)",
-     11
+     12
     ],
     [
      "Table",
@@ -14588,7 +14588,7 @@
    "pages": [
     [
      "Table",
-     4
+     5
     ],
     [
      "Drawer",
@@ -14621,14 +14621,14 @@
     "Desktop": 16,
     "Mobile": 16
    },
-   "direct": 81,
+   "direct": 91,
    "aliases": [],
-   "layers": 81,
+   "layers": 91,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     71
+     81
     ],
     [
      "Table",
@@ -14642,14 +14642,14 @@
    "pages": [
     [
      "Table",
-     26
-    ],
-    [
-     "Drawer",
-     10
+     31
     ],
     [
      "Table Row",
+     15
+    ],
+    [
+     "Drawer",
      10
     ],
     [
@@ -14679,14 +14679,14 @@
     "Desktop": 20,
     "Mobile": 20
    },
-   "direct": 81,
+   "direct": 91,
    "aliases": [],
-   "layers": 81,
+   "layers": 91,
    "productLayers": 10,
    "components": [
     [
      "(documentation, not a component)",
-     71
+     81
     ],
     [
      "Table",
@@ -14700,14 +14700,14 @@
    "pages": [
     [
      "Table",
-     26
-    ],
-    [
-     "Drawer",
-     10
+     31
     ],
     [
      "Table Row",
+     15
+    ],
+    [
+     "Drawer",
      10
     ],
     [
@@ -15417,12 +15417,12 @@
     "on-surface-placeholder",
     "on-surface-variant"
    ],
-   "layers": 5009,
+   "layers": 5024,
    "productLayers": 294,
    "components": [
     [
      "(documentation, not a component)",
-     4715
+     4730
     ],
     [
      "Input",
@@ -16357,16 +16357,16 @@
     "Light": "brand/midnight",
     "Dark": "brand/milkyway"
    },
-   "direct": 205,
+   "direct": 206,
    "aliases": [
     "ctx/focus"
    ],
-   "layers": 223,
+   "layers": 224,
    "productLayers": 80,
    "components": [
     [
      "(documentation, not a component)",
-     143
+     144
     ],
     [
      "Input",
@@ -16489,14 +16489,14 @@
     "Desktop": 2,
     "Mobile": 2
    },
-   "direct": 144,
+   "direct": 145,
    "aliases": [],
-   "layers": 144,
+   "layers": 145,
    "productLayers": 52,
    "components": [
     [
      "(documentation, not a component)",
-     92
+     93
     ],
     [
      "Input",
@@ -17757,14 +17757,14 @@
     "Light": "neutral/200",
     "Dark": "neutral/850"
    },
-   "direct": 85,
+   "direct": 87,
    "aliases": [],
-   "layers": 85,
+   "layers": 87,
    "productLayers": 34,
    "components": [
     [
      "(documentation, not a component)",
-     51
+     53
     ],
     [
      "Avatar",
@@ -17853,8 +17853,8 @@
      6
     ],
     [
-     "Combobox",
-     5
+     "Table",
+     6
     ]
    ]
   },
@@ -19221,12 +19221,12 @@
    "aliases": [
     "font-size/caption"
    ],
-   "layers": 3098,
+   "layers": 3104,
    "productLayers": 65,
    "components": [
     [
      "(documentation, not a component)",
-     3033
+     3039
     ],
     [
      "Input",
@@ -19298,12 +19298,12 @@
     "font-size/footnote",
     "font-size/label"
    ],
-   "layers": 2887,
+   "layers": 2895,
    "productLayers": 182,
    "components": [
     [
      "(documentation, not a component)",
-     2705
+     2713
     ],
     [
      "Checkbox",
@@ -19426,12 +19426,12 @@
    "aliases": [
     "font-size/body-sm"
    ],
-   "layers": 1459,
+   "layers": 1460,
    "productLayers": 62,
    "components": [
     [
      "(documentation, not a component)",
-     1397
+     1398
     ],
     [
      "Overview Card",
@@ -19536,12 +19536,12 @@
     "font-size/button",
     "font-size/h7"
    ],
-   "layers": 2908,
+   "layers": 2940,
    "productLayers": 327,
    "components": [
     [
      "(documentation, not a component)",
-     2581
+     2613
     ],
     [
      "Button",
@@ -19711,7 +19711,7 @@
     ],
     [
      "Table",
-     89
+     105
     ],
     [
      "Input",
@@ -19869,12 +19869,12 @@
     "font-size/body-lg",
     "font-size/h6"
    ],
-   "layers": 469,
+   "layers": 470,
    "productLayers": 45,
    "components": [
     [
      "(documentation, not a component)",
-     424
+     425
     ],
     [
      "Search Bar",
@@ -19971,7 +19971,7 @@
      24
     ],
     [
-     "Section / Full Width",
+     "📝 02 · Changelog",
      18
     ]
    ]
@@ -19989,12 +19989,12 @@
    "aliases": [
     "font-size/h5"
    ],
-   "layers": 631,
+   "layers": 634,
    "productLayers": 25,
    "components": [
     [
      "(documentation, not a component)",
-     606
+     609
     ],
     [
      "Section / Columns",
@@ -20056,7 +20056,7 @@
     ],
     [
      "📝 02 · Changelog",
-     19
+     20
     ]
    ]
   },
@@ -20073,12 +20073,12 @@
    "aliases": [
     "font-size/h4"
    ],
-   "layers": 340,
+   "layers": 341,
    "productLayers": 23,
    "components": [
     [
      "(documentation, not a component)",
-     317
+     318
     ],
     [
      "Avatar",
@@ -20165,12 +20165,12 @@
    "aliases": [
     "font-size/h4"
    ],
-   "layers": 340,
+   "layers": 341,
    "productLayers": 23,
    "components": [
     [
      "(documentation, not a component)",
-     317
+     318
     ],
     [
      "Avatar",
