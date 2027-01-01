@@ -33,7 +33,7 @@ export { SectionFullWidth } from './components/SectionFullWidth.jsx';
 export { SectionHeader } from './components/SectionHeader.jsx';
 export { SectionLetsConnect } from './components/SectionLetsConnect.jsx';
 export { SectionQuote } from './components/SectionQuote.jsx';
-export { SectionShowcase } from './components/SectionShowcase.jsx';
+export { SectionShowcase } from './compat/SectionShowcase.jsx';
 export { Select } from './components/Select.jsx';
 export { SideNavItem } from './components/SideNavItem.jsx';
 export { SideNavigation } from './components/SideNavigation.jsx';

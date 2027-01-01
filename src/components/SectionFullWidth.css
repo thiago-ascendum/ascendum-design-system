@@ -4,15 +4,23 @@
   padding: var(--space-sm) var(--space-md); border-radius: var(--container-radius);
 }
 .ds-section-full-width__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--columns-gap); }
-.ds-section-full-width__text { flex: 1 1 var(--columns-two); max-width: 100%; min-width: 0; display: flex; flex-direction: column; gap: var(--space-2xs); }
-/* Alone in the row, text or media takes the whole width. */
+.ds-section-full-width__text { flex: 1 1 calc((100% - var(--columns-gap)) / 2); max-width: 100%; min-width: 0; display: flex; flex-direction: column; gap: var(--space-2xs); }
+/* Stack on mobile. Wider viewports share the available space evenly. */
+@media (max-width: 767px) {
+  .ds-section-full-width__row > .ds-section-full-width__text,
+  .ds-section-full-width__row > .ds-section-full-width__media { flex-basis: 100%; }
+}
 .ds-section-full-width--text-only .ds-section-full-width__text,
 .ds-section-full-width--media-only .ds-section-full-width__media { flex-basis: 100%; }
 .ds-section-full-width__heading { margin: 0; font: 700 var(--text-h2-size)/0.95 Barlow, system-ui, sans-serif; color: var(--ctx-on-surface); }
 .ds-section-full-width__body { margin: 0; font: 400 var(--text-body-lg-size)/1.4 Barlow, system-ui, sans-serif; color: var(--ctx-on-surface-variant); }
 .ds-section-full-width__media {
-  flex: 1 1 var(--columns-two); max-width: 100%; min-width: 0; min-height: 240px; box-sizing: border-box; overflow: hidden;
+  flex: 1 1 calc((100% - var(--columns-gap)) / 2); max-width: 100%; min-width: 0; min-height: var(--full-width-media-standard); box-sizing: border-box; overflow: hidden;
   background: var(--surface-container-low); border: 1px dashed var(--outline-medium); border-radius: var(--radius-card);
+}
+
+.ds-section-full-width[data-media-size="large"] .ds-section-full-width__media {
+  min-height: var(--full-width-media-large);
 }
 
 .ds-section-full-width__heading, .ds-section-full-width__text > h2 { text-wrap: balance; }

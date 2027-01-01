@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 106,
+  "variablesCreated": 108,
   "variablesRenamed": 51,
-  "variablesUpdated": 245
+  "variablesUpdated": 247
  },
  "variables": {
   "create": [
@@ -139,6 +139,18 @@
     "collection": "Component",
     "id": "VariableID:1427:16685",
     "name": "component/content-card/media-height",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1427:17319",
+    "name": "component/full-width/media-large",
+    "type": "FLOAT"
+   },
+   {
+    "collection": "Component",
+    "id": "VariableID:1427:17318",
+    "name": "component/full-width/media-standard",
     "type": "FLOAT"
    },
    {
@@ -1728,6 +1740,42 @@
      },
      "Mobile": {
       "value": 148
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--full-width-media-large)",
+    "collection": "Component",
+    "description": "Full Width media height in the large size.",
+    "id": "VariableID:1427:17319",
+    "name": "component/full-width/media-large",
+    "scopes": [
+     "WIDTH_HEIGHT"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 360
+     },
+     "Mobile": {
+      "value": 360
+     }
+    }
+   },
+   {
+    "codeSyntax": "var(--full-width-media-standard)",
+    "collection": "Component",
+    "description": "Full Width media height in the standard size.",
+    "id": "VariableID:1427:17318",
+    "name": "component/full-width/media-standard",
+    "scopes": [
+     "WIDTH_HEIGHT"
+    ],
+    "values": {
+     "Desktop": {
+      "value": 320
+     },
+     "Mobile": {
+      "value": 320
      }
     }
    },

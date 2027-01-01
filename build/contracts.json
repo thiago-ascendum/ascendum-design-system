@@ -1488,6 +1488,10 @@
         "Text Left",
         "Text Only",
         "Text Right"
+      ],
+      "Media size": [
+        "Large",
+        "Standard"
       ]
     },
     "rules": [
@@ -1502,6 +1506,8 @@
       "--ctx-on-surface",
       "--ctx-on-surface-variant",
       "--ctx-surface",
+      "--full-width-media-large",
+      "--full-width-media-standard",
       "--outline-medium",
       "--radius-card",
       "--space-2xs",
@@ -1513,8 +1519,8 @@
       "--text-body-lg-size",
       "--text-h2-size"
     ],
-    "use": "Full-bleed section with four layouts: Text Left, Text Right, Text Only and Media Only. Use it for the main moments of a page, alternating the Context mode between Default and Inverted.",
-    "variants": 4
+    "use": "Choose Text Left, Text Right, Text Only or Media Only. Use Standard (320 px) or Large (360 px) media. Large replaces Showcase. For inverted surfaces switch Context mode.",
+    "variants": 7
   },
   {
     "component": "Section / Header",
@@ -1611,41 +1617,6 @@
       "--text-h6-size"
     ],
     "use": "Pull quote with attribution. Use it once per page to give weight to a customer's or leader's words. The 2px rule beside the attribution uses border/quote. On an inverted surface the role line uses the inverted muted text colour, through the Context mode.",
-    "variants": 2
-  },
-  {
-    "component": "Section / Showcase",
-    "figmaPage": "Section / Showcase",
-    "properties": {
-      "MediaLeft": [
-        "False",
-        "True"
-      ]
-    },
-    "rules": [
-      "Use only the properties and values listed here. To add one, propose it.",
-      "Bind only the tokens listed here. Never type a raw colour, size or spacing value."
-    ],
-    "states": [],
-    "tokens": [
-      "--columns-gap",
-      "--columns-two",
-      "--container-radius",
-      "--ctx-on-surface",
-      "--ctx-on-surface-variant",
-      "--ctx-surface",
-      "--outline-medium",
-      "--radius-card",
-      "--space-2xs",
-      "--space-md",
-      "--space-sm",
-      "--space-xs",
-      "--surface-container",
-      "--surface-container-low",
-      "--text-body-lg-size",
-      "--text-h2-size"
-    ],
-    "use": "Text beside an image or video. Use it to explain one idea with a visual. MediaLeft swaps the order, so do not drag layers to do it. The media slot is a dashed placeholder; replace its fill with an image on the instance.",
     "variants": 2
   },
   {

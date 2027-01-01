@@ -2,10 +2,11 @@
   "added": {
     "components": 8,
     "textStyles": 6,
-    "tokens": 98
+    "tokens": 100
   },
   "breaking": 80,
   "removedComponents": [
+    "Section / Showcase",
     "SectionTag"
   ],
   "removedProperties": [
@@ -70,14 +71,6 @@
     },
     {
       "component": "Section / Quote",
-      "property": "Variant",
-      "values": [
-        "Default",
-        "Inverted"
-      ]
-    },
-    {
-      "component": "Section / Showcase",
       "property": "Variant",
       "values": [
         "Default",
