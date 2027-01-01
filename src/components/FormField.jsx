@@ -5,21 +5,21 @@ import './FormField.css';
 
 /**
  * A label, an input and, only when needed, a message. Use it for every text entry in a form.
- * The message shows only on error and replaces any help text. The label is a real label tied to the field.
+ * The message slot holds help or an error and reserves one line. The label is a real label tied to the field.
  * Props mirror the Figma component: Label, Message, Type, State.
  */
 export function FormField({ label, message, type = 'text', state = 'default', id, ...rest }) {
   const autoId = useId();
   const fieldId = id || autoId;
   const messageId = `${fieldId}-message`;
-  const showMessage = state === 'error' && Boolean(message);
+  const showMessage = Boolean(message);
   return (
     <div className="ds-form-field">
       <label className={`ds-form-field__label${state === 'disabled' ? ' ds-form-field__label--disabled' : ''}`} htmlFor={fieldId}>
         {label}
       </label>
       <Input id={fieldId} type={type} state={state} aria-describedby={showMessage ? messageId : undefined} {...rest} />
-      {showMessage ? <span className="ds-form-field__message" id={messageId}>{message}</span> : null}
+      {showMessage ? <span data-error={state === 'error'} className="ds-form-field__message" id={messageId}>{message}</span> : null}
     </div>
   );
 }

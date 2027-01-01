@@ -15,3 +15,4 @@
 .ds-select[aria-invalid='true'] { border-color: var(--on-surface-error); }
 .ds-select:disabled { border-color: var(--outline-variant); opacity: 0.4; cursor: not-allowed; }
 .ds-select:hover:not(:disabled):not(:focus-visible) { background: var(--surface-hover); }
+.ds-select:hover .ds-select__label { color: var(--on-surface); }

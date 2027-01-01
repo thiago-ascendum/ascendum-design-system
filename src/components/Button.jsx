@@ -7,17 +7,27 @@ import './Button.css';
  * On a dark band, set data-context="inverted" on the section, as Figma sets the Context mode: every button inside follows.
  * Props mirror the Figma component: Label, Leading icon, Icon, Style, State.
  */
-export function Button({ label, leadingIcon = false, icon = null, style = 'solid', state = 'default', type = 'button', ...rest }) {
+export function Button({ label, format = 'label', trailingIcon = false, endIcon, leadingIcon = false, icon = null, style = 'solid', state = 'default', type = 'button', ...rest }) {
+  const loading = state === 'loading';
+  const iconOnly = format === 'icon';
   return (
-    <button type={type} className={`ds-button ds-button--${style}`} disabled={state === 'disabled'} {...rest}>
-      {leadingIcon && icon ? <span className="ds-button__icon" aria-hidden="true">{icon}</span> : null}
-      {label}
+    <button type={type} className={`ds-button ds-button--${style}`} aria-label={iconOnly ? label : undefined}
+      {...rest} data-format={format} disabled={loading || state === 'disabled' || rest.disabled}
+      aria-busy={loading || undefined}>
+      <span className="ds-button__content">
+        {(leadingIcon || iconOnly) && <span className="ds-button__icon" aria-hidden="true">{icon ?? '›'}</span>}
+        {!iconOnly && label}
+        {!iconOnly && trailingIcon && <span className="ds-button__icon" aria-hidden="true">{endIcon ?? '›'}</span>}
+      </span>
     </button>
   );
 }
 
 Button.propTypes = {
   /** Figma: Label. What the button does, in sentence case. Never "Button". */
+  format: PropTypes.oneOf(['label', 'icon']),
+  trailingIcon: PropTypes.bool,
+  endIcon: PropTypes.node,
   label: PropTypes.string.isRequired,
   /** Figma: Leading icon. Shows the icon before the label. Only when it adds meaning. */
   leadingIcon: PropTypes.bool,
@@ -26,7 +36,7 @@ Button.propTypes = {
   /** Figma: Style. Solid is the main action. Outline is the second choice. Ghost is for quiet actions. */
   style: PropTypes.oneOf(['solid', 'outline', 'ghost']),
   /** Figma: State. Disabled buttons cannot be focused or pressed. Hover, Focus and Pressed come from the browser. */
-  state: PropTypes.oneOf(['default', 'disabled']),
+  state: PropTypes.oneOf(['default', 'disabled', 'loading']),
   type: PropTypes.oneOf(['button', 'submit', 'reset']),
   onClick: PropTypes.func,
 };

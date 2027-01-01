@@ -5,7 +5,7 @@
   padding: var(--button-padding-v) var(--button-padding-h);
   font: 700 var(--text-button-size)/0.95 Barlow, system-ui, sans-serif; letter-spacing: 0;
   border: var(--border-width-button) solid transparent; border-radius: var(--button-radius);
-  background: transparent; color: var(--ctx-on-surface); cursor: pointer; text-decoration: none; white-space: nowrap;
+  background: transparent; color: var(--ctx-on-surface); cursor: pointer; text-decoration: none; white-space: normal; position: relative; max-width: 100%; box-sizing: border-box;
 }
 .ds-button:focus-visible { outline: var(--border-width-focus) solid var(--ctx-focus); outline-offset: 4px; }
 .ds-button:disabled { opacity: 0.4; cursor: not-allowed; }
@@ -19,3 +19,16 @@
 /* Pressed: one step past hover. */
 .ds-button--solid:active:not(:disabled) { background: var(--ctx-primary-pressed); border-color: var(--ctx-primary-pressed); }
 .ds-button--outline:active:not(:disabled), .ds-button--ghost:active:not(:disabled) { background: var(--ctx-primary-hover); border-color: var(--ctx-primary-hover); color: var(--ctx-on-primary); }
+
+.ds-button__content { display: inline-flex; align-items: center; gap: inherit; overflow-wrap: anywhere; min-width: 0; }
+.ds-button[data-format="icon"] { width: 48px; height: 48px; padding: 0; }
+.ds-button[aria-busy="true"] { opacity: 1; cursor: progress; }
+.ds-button[aria-busy="true"] .ds-button__content { opacity: 0; }
+.ds-button[aria-busy="true"]::after {
+  content: ''; position: absolute; width: 1em; height: 1em; border: 2px solid currentColor;
+  border-right-color: transparent; border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ds-button[aria-busy="true"]::after { animation: ds-button-spin 800ms linear infinite; }
+}
+@keyframes ds-button-spin { to { transform: rotate(1turn); } }

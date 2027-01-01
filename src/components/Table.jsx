@@ -7,12 +7,13 @@ import './Table.css';
  * The container clips to the card radius, which rounds the corner rows. With no children it draws the Figma example.
  * One component in Figma, no properties.
  */
-export function Table({ children, ...rest }) {
+export function Table({ title = 'Projects', count, children, ...rest }) {
   return (
     <div role="table" className="ds-table" {...rest}>
+      {children !== undefined && count != null && <TableToolbar title={title} count={count} />}
       {children !== undefined ? children : (
         <>
-          <TableToolbar title="Projects" count="4 items" />
+          <TableToolbar title={title} count={count != null ?? '4 items'} />
           <TableRow state="header">{['Project', 'Team', 'Status', 'Updated']}</TableRow>
           <TableRow>{['Website redesign', 'Design', 'In review', '2 days ago']}</TableRow>
           <TableRow>{['Mortgage portal', 'Engineering', 'In progress', 'Today']}</TableRow>
@@ -25,6 +26,8 @@ export function Table({ children, ...rest }) {
 }
 
 Table.propTypes = {
+  title: PropTypes.string,
+  count: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
   /** TableToolbar, then TableRow items (first one with state header). Leave out for the Figma example. */
   children: PropTypes.node,
 };

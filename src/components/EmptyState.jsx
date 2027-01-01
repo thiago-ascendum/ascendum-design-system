@@ -3,10 +3,10 @@ import './EmptyState.css';
 
 /**
  * What to show when a list or search has nothing in it yet, and the one thing to do next.
- * Figma has one component with no properties: a dashed icon ring, a title, a line of text and the actions.
+ * Set title and text directly or use the composition helpers.
  * Compose the content with EmptyStateTitle, EmptyStateText and EmptyStateActions as children.
  */
-export function EmptyState({ children, ...rest }) {
+export function EmptyState({ title, text, children, ...rest }) {
   return (
     <section className="ds-empty-state" {...rest}>
       <span className="ds-empty-state__ring" aria-hidden="true">
@@ -15,7 +15,9 @@ export function EmptyState({ children, ...rest }) {
           <path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
         </svg>
       </span>
-      {children}
+      {title && <EmptyStateTitle>{title}</EmptyStateTitle>}
+        {text && <EmptyStateText>{text}</EmptyStateText>}
+        {children}
     </section>
   );
 }
@@ -36,6 +38,8 @@ export function EmptyStateActions({ children }) {
 }
 
 EmptyState.propTypes = {
+  title: PropTypes.string,
+  text: PropTypes.string,
   /** The title, text and actions, in that order. */
   children: PropTypes.node,
 };

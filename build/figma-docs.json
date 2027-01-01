@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:22:52.603Z",
+ "generatedAt": "2027-01-01T14:49:53.213Z",
  "count": 56,
  "docs": {
   "Avatar": {
@@ -11,8 +11,8 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "12 variants",
-    "Properties: Size, Tone"
+    "24 variants",
+    "Properties: Size, Tone, Content"
    ],
    "rows": [
     {
@@ -21,22 +21,22 @@
      "cells": [
       {
        "label": "Blue",
-       "variant": "Size=Small, Tone=Blue",
+       "variant": "Size=Small, Tone=Blue, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Purple",
-       "variant": "Size=Small, Tone=Purple",
+       "variant": "Size=Small, Tone=Purple, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Red",
-       "variant": "Size=Small, Tone=Red",
+       "variant": "Size=Small, Tone=Red, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Stone",
-       "variant": "Size=Small, Tone=Stone",
+       "variant": "Size=Small, Tone=Stone, Content=Initials",
        "set": "Avatar"
       }
      ]
@@ -47,22 +47,22 @@
      "cells": [
       {
        "label": "Blue",
-       "variant": "Size=Medium, Tone=Blue",
+       "variant": "Size=Medium, Tone=Blue, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Purple",
-       "variant": "Size=Medium, Tone=Purple",
+       "variant": "Size=Medium, Tone=Purple, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Red",
-       "variant": "Size=Medium, Tone=Red",
+       "variant": "Size=Medium, Tone=Red, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Stone",
-       "variant": "Size=Medium, Tone=Stone",
+       "variant": "Size=Medium, Tone=Stone, Content=Initials",
        "set": "Avatar"
       }
      ]
@@ -73,22 +73,22 @@
      "cells": [
       {
        "label": "Blue",
-       "variant": "Size=Large, Tone=Blue",
+       "variant": "Size=Large, Tone=Blue, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Purple",
-       "variant": "Size=Large, Tone=Purple",
+       "variant": "Size=Large, Tone=Purple, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Red",
-       "variant": "Size=Large, Tone=Red",
+       "variant": "Size=Large, Tone=Red, Content=Initials",
        "set": "Avatar"
       },
       {
        "label": "Stone",
-       "variant": "Size=Large, Tone=Stone",
+       "variant": "Size=Large, Tone=Stone, Content=Initials",
        "set": "Avatar"
       }
      ]
@@ -210,7 +210,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Photo avatars are not drawn. Needed?"
+       "text": "Use Content to switch between initials and a portrait."
       },
       {
        "kind": "text",
@@ -442,7 +442,8 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Badge"
+    "Label": "Badge",
+    "Status icon": false
    },
    "figmaId": "39:40"
   },
@@ -455,8 +456,8 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "15 variants",
-    "Properties: Style, State"
+    "36 variants",
+    "Properties: Style, State, Format"
    ],
    "rows": [
     {
@@ -465,27 +466,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Style=Solid, State=Default",
+       "variant": "Style=Solid, State=Default, Format=Label",
        "set": "Button"
       },
       {
        "label": "Hover",
-       "variant": "Style=Solid, State=Hover",
+       "variant": "Style=Solid, State=Hover, Format=Label",
        "set": "Button"
       },
       {
        "label": "Pressed",
-       "variant": "Style=Solid, State=Pressed",
+       "variant": "Style=Solid, State=Pressed, Format=Label",
        "set": "Button"
       },
       {
        "label": "Focus",
-       "variant": "Style=Solid, State=Focus",
+       "variant": "Style=Solid, State=Focus, Format=Label",
        "set": "Button"
       },
       {
        "label": "Disabled",
-       "variant": "Style=Solid, State=Disabled",
+       "variant": "Style=Solid, State=Disabled, Format=Label",
        "set": "Button"
       }
      ]
@@ -496,27 +497,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Style=Outline, State=Default",
+       "variant": "Style=Outline, State=Default, Format=Label",
        "set": "Button"
       },
       {
        "label": "Hover",
-       "variant": "Style=Outline, State=Hover",
+       "variant": "Style=Outline, State=Hover, Format=Label",
        "set": "Button"
       },
       {
        "label": "Pressed",
-       "variant": "Style=Outline, State=Pressed",
+       "variant": "Style=Outline, State=Pressed, Format=Label",
        "set": "Button"
       },
       {
        "label": "Focus",
-       "variant": "Style=Outline, State=Focus",
+       "variant": "Style=Outline, State=Focus, Format=Label",
        "set": "Button"
       },
       {
        "label": "Disabled",
-       "variant": "Style=Outline, State=Disabled",
+       "variant": "Style=Outline, State=Disabled, Format=Label",
        "set": "Button"
       }
      ]
@@ -527,27 +528,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Style=Ghost, State=Default",
+       "variant": "Style=Ghost, State=Default, Format=Label",
        "set": "Button"
       },
       {
        "label": "Hover",
-       "variant": "Style=Ghost, State=Hover",
+       "variant": "Style=Ghost, State=Hover, Format=Label",
        "set": "Button"
       },
       {
        "label": "Pressed",
-       "variant": "Style=Ghost, State=Pressed",
+       "variant": "Style=Ghost, State=Pressed, Format=Label",
        "set": "Button"
       },
       {
        "label": "Focus",
-       "variant": "Style=Ghost, State=Focus",
+       "variant": "Style=Ghost, State=Focus, Format=Label",
        "set": "Button"
       },
       {
        "label": "Disabled",
-       "variant": "Style=Ghost, State=Disabled",
+       "variant": "Style=Ghost, State=Disabled, Format=Label",
        "set": "Button"
       }
      ]
@@ -558,27 +559,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Style=Solid, State=Default",
+       "variant": "Style=Solid, State=Default, Format=Label",
        "set": "Button"
       },
       {
        "label": "Hover",
-       "variant": "Style=Solid, State=Hover",
+       "variant": "Style=Solid, State=Hover, Format=Label",
        "set": "Button"
       },
       {
        "label": "Pressed",
-       "variant": "Style=Solid, State=Pressed",
+       "variant": "Style=Solid, State=Pressed, Format=Label",
        "set": "Button"
       },
       {
        "label": "Focus",
-       "variant": "Style=Solid, State=Focus",
+       "variant": "Style=Solid, State=Focus, Format=Label",
        "set": "Button"
       },
       {
        "label": "Disabled",
-       "variant": "Style=Solid, State=Disabled",
+       "variant": "Style=Solid, State=Disabled, Format=Label",
        "set": "Button"
       }
      ]
@@ -589,27 +590,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Style=Outline, State=Default",
+       "variant": "Style=Outline, State=Default, Format=Label",
        "set": "Button"
       },
       {
        "label": "Hover",
-       "variant": "Style=Outline, State=Hover",
+       "variant": "Style=Outline, State=Hover, Format=Label",
        "set": "Button"
       },
       {
        "label": "Pressed",
-       "variant": "Style=Outline, State=Pressed",
+       "variant": "Style=Outline, State=Pressed, Format=Label",
        "set": "Button"
       },
       {
        "label": "Focus",
-       "variant": "Style=Outline, State=Focus",
+       "variant": "Style=Outline, State=Focus, Format=Label",
        "set": "Button"
       },
       {
        "label": "Disabled",
-       "variant": "Style=Outline, State=Disabled",
+       "variant": "Style=Outline, State=Disabled, Format=Label",
        "set": "Button"
       }
      ]
@@ -620,27 +621,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Style=Ghost, State=Default",
+       "variant": "Style=Ghost, State=Default, Format=Label",
        "set": "Button"
       },
       {
        "label": "Hover",
-       "variant": "Style=Ghost, State=Hover",
+       "variant": "Style=Ghost, State=Hover, Format=Label",
        "set": "Button"
       },
       {
        "label": "Pressed",
-       "variant": "Style=Ghost, State=Pressed",
+       "variant": "Style=Ghost, State=Pressed, Format=Label",
        "set": "Button"
       },
       {
        "label": "Focus",
-       "variant": "Style=Ghost, State=Focus",
+       "variant": "Style=Ghost, State=Focus, Format=Label",
        "set": "Button"
       },
       {
        "label": "Disabled",
-       "variant": "Style=Ghost, State=Disabled",
+       "variant": "Style=Ghost, State=Disabled, Format=Label",
        "set": "Button"
       }
      ]
@@ -803,7 +804,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "15 variants: three styles and five states. Focus could become a switch, which would leave 12. Decide."
+       "text": "Loading keeps the label width. Use Format for icon-only actions."
       },
       {
        "kind": "text",
@@ -831,7 +832,8 @@
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
     "Label": "Button",
-    "Leading icon": false
+    "Leading icon": false,
+    "Trailing icon": false
    },
    "figmaId": "23:50"
   },
@@ -844,8 +846,8 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "15 variants",
-    "Properties: Checked, State"
+    "30 variants",
+    "Properties: Checked, State, Layout"
    ],
    "rows": [
     {
@@ -854,27 +856,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Checked=False, State=Default",
+       "variant": "Checked=False, State=Default, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Hover",
-       "variant": "Checked=False, State=Hover",
+       "variant": "Checked=False, State=Hover, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Pressed",
-       "variant": "Checked=False, State=Pressed",
+       "variant": "Checked=False, State=Pressed, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Focus",
-       "variant": "Checked=False, State=Focus",
+       "variant": "Checked=False, State=Focus, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Disabled",
-       "variant": "Checked=False, State=Disabled",
+       "variant": "Checked=False, State=Disabled, Layout=Inline",
        "set": "Checkbox"
       }
      ]
@@ -885,27 +887,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Checked=True, State=Default",
+       "variant": "Checked=True, State=Default, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Hover",
-       "variant": "Checked=True, State=Hover",
+       "variant": "Checked=True, State=Hover, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Pressed",
-       "variant": "Checked=True, State=Pressed",
+       "variant": "Checked=True, State=Pressed, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Focus",
-       "variant": "Checked=True, State=Focus",
+       "variant": "Checked=True, State=Focus, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Disabled",
-       "variant": "Checked=True, State=Disabled",
+       "variant": "Checked=True, State=Disabled, Layout=Inline",
        "set": "Checkbox"
       }
      ]
@@ -916,27 +918,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Checked=Indeterminate, State=Default",
+       "variant": "Checked=Indeterminate, State=Default, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Hover",
-       "variant": "Checked=Indeterminate, State=Hover",
+       "variant": "Checked=Indeterminate, State=Hover, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Pressed",
-       "variant": "Checked=Indeterminate, State=Pressed",
+       "variant": "Checked=Indeterminate, State=Pressed, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Focus",
-       "variant": "Checked=Indeterminate, State=Focus",
+       "variant": "Checked=Indeterminate, State=Focus, Layout=Inline",
        "set": "Checkbox"
       },
       {
        "label": "Disabled",
-       "variant": "Checked=Indeterminate, State=Disabled",
+       "variant": "Checked=Indeterminate, State=Disabled, Layout=Inline",
        "set": "Checkbox"
       }
      ]
@@ -1098,7 +1100,11 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Label"
+    "Label": "Label",
+    "Show description": false,
+    "Description": "Additional details",
+    "Show error": false,
+    "Error message": "Review this setting."
    },
    "figmaId": "32:41"
   },
@@ -1111,8 +1117,8 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "2 variants",
-    "Properties: Orientation"
+    "4 variants",
+    "Properties: Orientation, Contrast"
    ],
    "rows": [
     {
@@ -1121,12 +1127,12 @@
      "cells": [
       {
        "label": "Horizontal",
-       "variant": "Orientation=Horizontal",
+       "variant": "Orientation=Horizontal, Contrast=Subtle",
        "set": "Divider"
       },
       {
        "label": "Vertical",
-       "variant": "Orientation=Vertical",
+       "variant": "Orientation=Vertical, Contrast=Subtle",
        "set": "Divider"
       }
      ]
@@ -1229,8 +1235,8 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "12 variants",
-    "Properties: Type, State"
+    "30 variants",
+    "Properties: Type, State, Content"
    ],
    "rows": [
     {
@@ -1239,32 +1245,32 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Type=Text, State=Default",
+       "variant": "Type=Text, State=Default, Content=Placeholder",
        "set": "Input"
       },
       {
        "label": "Filled",
-       "variant": "Type=Text, State=Filled",
+       "variant": "Type=Text, State=Default, Content=Value",
        "set": "Input"
       },
       {
        "label": "Hover",
-       "variant": "Type=Text, State=Hover",
+       "variant": "Type=Text, State=Hover, Content=Value",
        "set": "Input"
       },
       {
        "label": "Focus",
-       "variant": "Type=Text, State=Focus",
+       "variant": "Type=Text, State=Focus, Content=Value",
        "set": "Input"
       },
       {
        "label": "Error",
-       "variant": "Type=Text, State=Error",
+       "variant": "Type=Text, State=Error, Content=Value",
        "set": "Input"
       },
       {
        "label": "Disabled",
-       "variant": "Type=Text, State=Disabled",
+       "variant": "Type=Text, State=Disabled, Content=Value",
        "set": "Input"
       }
      ]
@@ -1275,32 +1281,32 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Type=Textarea, State=Default",
+       "variant": "Type=Textarea, State=Default, Content=Placeholder",
        "set": "Input"
       },
       {
        "label": "Filled",
-       "variant": "Type=Textarea, State=Filled",
+       "variant": "Type=Textarea, State=Default, Content=Value",
        "set": "Input"
       },
       {
        "label": "Hover",
-       "variant": "Type=Textarea, State=Hover",
+       "variant": "Type=Textarea, State=Hover, Content=Value",
        "set": "Input"
       },
       {
        "label": "Focus",
-       "variant": "Type=Textarea, State=Focus",
+       "variant": "Type=Textarea, State=Focus, Content=Value",
        "set": "Input"
       },
       {
        "label": "Error",
-       "variant": "Type=Textarea, State=Error",
+       "variant": "Type=Textarea, State=Error, Content=Value",
        "set": "Input"
       },
       {
        "label": "Disabled",
-       "variant": "Type=Textarea, State=Disabled",
+       "variant": "Type=Textarea, State=Disabled, Content=Value",
        "set": "Input"
       }
      ]
@@ -1455,7 +1461,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Filled is kept as a state because Form Field uses it. Is it a state, or just a Default input with a value?"
+       "text": "Content separates typed values from placeholders. Use Error focus during correction."
       },
       {
        "kind": "text",
@@ -1472,7 +1478,10 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Value": "Jane Smith"
+    "Value": "Jane Smith",
+    "Show icon": false,
+    "Show count": false,
+    "Count": "0 / 500"
    },
    "figmaId": "30:27"
   },
@@ -1733,7 +1742,11 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Label"
+    "Label": "Label",
+    "Show description": false,
+    "Description": "Additional details",
+    "Show error": false,
+    "Error message": "Review this setting."
    },
    "figmaId": "32:63"
   },
@@ -1746,7 +1759,7 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "4 variants",
+    "7 variants",
     "Properties: Shape"
    ],
    "rows": [
@@ -1925,8 +1938,8 @@
    "chips": [
     "Atom",
     "Proposed, not reviewed",
-    "5 variants",
-    "Properties: State"
+    "25 variants",
+    "Properties: State, Position"
    ],
    "rows": [
     {
@@ -1935,27 +1948,27 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "State=Default",
+       "variant": "State=Default, Position=50",
        "set": "Slider"
       },
       {
        "label": "Hover",
-       "variant": "State=Hover",
+       "variant": "State=Hover, Position=50",
        "set": "Slider"
       },
       {
        "label": "Pressed",
-       "variant": "State=Pressed",
+       "variant": "State=Pressed, Position=50",
        "set": "Slider"
       },
       {
        "label": "Focus",
-       "variant": "State=Focus",
+       "variant": "State=Focus, Position=50",
        "set": "Slider"
       },
       {
        "label": "Disabled",
-       "variant": "State=Disabled",
+       "variant": "State=Disabled, Position=50",
        "set": "Slider"
       }
      ]
@@ -2022,9 +2035,9 @@
      "items": [
       {
        "kind": "token",
-       "swatch": "outline-variant",
-       "name": "outline-variant",
-       "value": "#ECECEC"
+       "swatch": "outline-medium",
+       "name": "outline-medium",
+       "value": "#888888"
       },
       {
        "kind": "token",
@@ -2389,7 +2402,11 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Label"
+    "Label": "Label",
+    "Show description": false,
+    "Description": "Additional details",
+    "Show error": false,
+    "Error message": "Review this setting."
    },
    "figmaId": "33:29"
   },
@@ -3684,7 +3701,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "Today the message is drawn only in the Error state. The audit suggests an info icon for optional help. Not built yet."
+       "text": "Edit the nested Field directly. One line stays available for validation. Longer errors wrap."
       },
       {
        "kind": "text",
@@ -3894,7 +3911,7 @@
     "Molecule",
     "Proposed, not reviewed",
     "7 variants",
-    "Properties: Tone, State"
+    "Properties: Tone, State, Shortcut"
    ],
    "rows": [
     {
@@ -4095,7 +4112,8 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Remove"
+    "Label": "Remove",
+    "Shortcut": "Del"
    },
    "figmaId": "80:82"
   },
@@ -4266,7 +4284,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "The fill is a fixed width inside the component. An instance sets the value by hand."
+       "text": "For a 700 px bar at 72%, use Fill and 196 px of right padding. In code pass value 72."
       },
       {
        "kind": "text",
@@ -5404,7 +5422,7 @@
     "Molecule",
     "Proposed, not reviewed",
     "10 variants",
-    "Properties: State, Count"
+    "Properties: State, Count, Count label"
    ],
    "rows": [
     {
@@ -5609,7 +5627,8 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Overview"
+    "Label": "Overview",
+    "Count label": "12"
    },
    "figmaId": "79:59"
   },
@@ -5985,7 +6004,7 @@
     "Organism",
     "Proposed, not reviewed",
     "5 variants",
-    "Properties: State"
+    "Properties: State, Answer"
    ],
    "rows": [
     {
@@ -6166,7 +6185,8 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Title": "How long does a project take?"
+    "Title": "How long does a project take?",
+    "Answer": "Most projects run eight to twelve weeks from kickoff to launch. We agree the plan in the first week."
    },
    "figmaId": "87:46"
   },
@@ -6532,7 +6552,10 @@
     }
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
-   "defaults": {},
+   "defaults": {
+    "Title": "No results found",
+    "Text": "Try a different search term, or clear your filters to see everything."
+   },
    "figmaId": "87:11"
   },
   "Footer": {
@@ -6598,7 +6621,7 @@
       {
        "kind": "row",
        "a": "Size",
-       "b": "1366 × 243 px"
+       "b": "1366 × 275 px"
       },
       {
        "kind": "row",
@@ -6960,7 +6983,10 @@
     }
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
-   "defaults": {},
+   "defaults": {
+    "Title": "Publish this library?",
+    "Text": "Every file subscribing to this library will receive the update. Write a changelog entry before you publish."
+   },
    "figmaId": "88:22"
   },
   "Overview Card": {
@@ -7549,7 +7575,7 @@
     "Organism",
     "Proposed, not reviewed",
     "5 variants",
-    "Properties: State"
+    "Properties: State, Show icon, Icon"
    ],
    "rows": [
     {
@@ -7708,7 +7734,8 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Label": "Projects"
+    "Label": "Projects",
+    "Show icon": true
    },
    "figmaId": "97:120"
   },
@@ -7878,7 +7905,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "The logo is a placeholder circle and every item uses the same chevron icon. Real icons are needed. In dark mode it renders light, because inverse-surface flips. The description says always dark: decide which is right."
+       "text": "The panel stays dark. Set an icon per destination. Replace the sample brand mark before shipping."
       },
       {
        "kind": "text",
@@ -8304,7 +8331,7 @@
    "page": "Section / Header",
    "docId": "1104:8688",
    "title": "Section / Header",
-   "lead": "Section heading with a gradient second line. Use it to open a page section.",
+   "lead": "A section heading with solid text and a gradient accent. Use it to introduce a page or a section.",
    "chips": [
     "Organism",
     "Proposed, not reviewed",
@@ -8368,12 +8395,12 @@
       {
        "kind": "rule",
        "tag": "Do",
-       "text": "Keep the second line short, it carries the gradient"
+       "text": "Keep the second line short and easy to read"
       },
       {
        "kind": "rule",
        "tag": "Avoid",
-       "text": "Use the gradient on both lines"
+       "text": "Put a low-contrast gradient on the words"
       },
       {
        "kind": "rule",
@@ -8489,7 +8516,7 @@
     "Organism",
     "Proposed, not reviewed",
     "2 variants",
-    "Properties: Size, Context mode"
+    "Properties: Size, Author, Role"
    ],
    "rows": [
     {
@@ -8674,7 +8701,9 @@
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
    "defaults": {
-    "Quote": "“They didn’t just build what we asked for.”"
+    "Quote": "“They didn’t just build what we asked for.”",
+    "Author": "Sarah Chen",
+    "Role": "VP Engineering, Northwind"
    },
    "figmaId": "90:64"
   },
@@ -9096,7 +9125,16 @@
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -9286,8 +9324,8 @@
    "chips": [
     "Organism",
     "Proposed, not reviewed",
-    "One component",
-    "Properties: Name, Role, Bio text, Bio, Link label"
+    "3 variants",
+    "Properties: Name, Role, Bio text, Bio, Link label, State"
    ],
    "rows": [
     {
@@ -9296,13 +9334,32 @@
      "cells": [
       {
        "label": "Default",
-       "variant": "Person Card",
+       "variant": "State=Default",
+       "set": "Person Card"
+      },
+      {
+       "label": "Hover",
+       "variant": "State=Hover",
+       "set": "Person Card"
+      },
+      {
+       "label": "Focus",
+       "variant": "State=Focus",
        "set": "Person Card"
       }
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -9433,6 +9490,11 @@
      "items": [
       {
        "kind": "check",
+       "title": "Focus",
+       "text": "A visible ring around the link, with 6 px of air on every side. Only the link takes focus."
+      },
+      {
+       "kind": "check",
        "title": "Target",
        "text": "The link row is 24 px high. Give it room on mobile."
       },
@@ -9467,7 +9529,7 @@
     "Bio": true,
     "Link label": "LinkedIn"
    },
-   "figmaId": "1244:8071"
+   "figmaId": "1427:10173"
   },
   "Location Card": {
    "name": "Location Card",
@@ -9494,7 +9556,16 @@
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -9668,7 +9739,16 @@
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -9852,7 +9932,16 @@
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -9964,7 +10053,7 @@
       {
        "kind": "text",
        "style": "UI/Footnote",
-       "text": "The filter panel itself is not drawn. Drawer can hold it."
+       "text": "Use Drawer to adjust active filters. Clear filters without deleting the search query."
       },
       {
        "kind": "text",
@@ -10006,7 +10095,16 @@
      ]
     }
    ],
-   "inUse": [],
+   "inUse": [
+    {
+     "name": "In use",
+     "inverted": false
+    },
+    {
+     "name": "In use",
+     "inverted": false
+    }
+   ],
    "side": [
     {
      "title": "Use",
@@ -10340,7 +10438,10 @@
     }
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
-   "defaults": {},
+   "defaults": {
+    "Title": "Projects",
+    "Count": "4 items"
+   },
    "figmaId": "97:167"
   },
   "Table Row": {
@@ -10353,7 +10454,7 @@
     "Data display",
     "Proposed, not reviewed",
     "5 variants",
-    "Properties: State"
+    "Properties: State, Selected"
    ],
    "rows": [
     {
@@ -10523,7 +10624,9 @@
     }
    ],
    "footer": "Version 1.1.0, proposed 26 November 2026 · Owner: to be named · Reviewed by: nobody yet · What changed: page 02, Changelog",
-   "defaults": {},
+   "defaults": {
+    "Selected": false
+   },
    "figmaId": "97:166"
   },
   "Dashboard shell": {

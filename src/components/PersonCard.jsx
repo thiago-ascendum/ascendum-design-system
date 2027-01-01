@@ -13,10 +13,10 @@ const LINK_LABEL = 'LinkedIn';
  * Not for organisations (use Key Stakeholders Card).
  * Props mirror the Figma component: Name, Role, Bio text, Bio, Link label.
  */
-export function PersonCard({ name = NAME, role = ROLE, bioText = BIO_TEXT, bio = true, linkLabel = LINK_LABEL, href, onClick }) {
+export function PersonCard({ state = 'default', name = NAME, role = ROLE, bioText = BIO_TEXT, bio = true, linkLabel = LINK_LABEL, href, onClick }) {
   const nameId = useId();
   return (
-    <article className="ds-person-card" aria-labelledby={nameId}>
+    <article data-state={state} className="ds-person-card" aria-labelledby={nameId}>
       <span className="ds-person-card__avatar" aria-hidden="true">
         <Avatar name={name} size="large" />
       </span>
@@ -38,6 +38,8 @@ export function PersonCard({ name = NAME, role = ROLE, bioText = BIO_TEXT, bio =
 }
 
 PersonCard.propTypes = {
+  /** Hover and keyboard focus are native link states. */
+  state: PropTypes.oneOf(['default']),
   /** Figma: Name. Full name. The avatar takes its initials from it. */
   name: PropTypes.string,
   /** Figma: Role. */

@@ -13,3 +13,4 @@
   border: var(--border-width-hairline) dashed var(--outline-medium); border-radius: var(--field-radius);
   font-size: var(--font-size-caption); line-height: 1.3;
 }
+.ds-logo-strip__slot { flex-basis: var(--logo-strip-slot-width); height: 64px; }

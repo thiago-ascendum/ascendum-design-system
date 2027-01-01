@@ -62,3 +62,5 @@ export const Tones = {
     </div>
   ),
 };
+
+export const WithStatusIcon = { args: { label: 'Approved', tone: 'success', statusIcon: true } };

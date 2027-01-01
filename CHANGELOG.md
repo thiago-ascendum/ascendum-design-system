@@ -2,6 +2,16 @@
 
 The same log lives in the Figma file on page `02 · Changelog`. Every version carries three names: who proposed it, who checked it, who approved it. An entry with an empty slot is a proposal, not a release.
 
+## 01 January 2027 · Working changes, Figma library unpublished
+
+- **Atoms** — Updated the ten original components in place. Inputs grow with longer answers. Buttons support loading and icon-only actions. Checkboxes can wrap.
+- **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
+- **Layout and navigation** — The sidebar stays dark. Headings use solid text with a gradient accent. Dialog actions wrap and quote attribution is editable.
+- **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
+- **Templates** — Home uses two logo columns on mobile. Contact keeps room for validation. Case studies uses shorter search text and a single clear action in the empty state.
+
+[Open the Figma log](https://www.figma.com/design/5lhRMZkLHZijqgdigjk3J1/Ascendum?node-id=1427-16722)
+
 ## 1.1.0 · proposed, 26 November 2026
 
 Clean-up after the design review of 5 November.

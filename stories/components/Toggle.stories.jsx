@@ -33,7 +33,7 @@ export default {
         'It is a native checkbox with the switch role, so assistive technology reads On and Off. The drawn track is hidden.',
         'Clicking the label also toggles it. Focus is a 2px ring set 2px away from the track.',
         'On and Off also differ by the knob position, not by colour alone.',
-        'The track is 44px wide and 24px high, and the row is about 24px high. This is under the 44px touch target in height: an open point. Disabled is 40% opacity.',
+        'The full label is a target at least 44px tall. Keep related help and error text connected to the control.',
       ],
       open: ['Disabled is kept, with the same question as Checkbox.'],
       changes: ['1.1.0: Focus is a visible ring.'],
@@ -58,3 +58,6 @@ export const InUse = {
     </div>
   ),
 };
+
+export const WithHelp = { args: { label: 'Send a summary of project updates every Monday', description: 'Uses the project time zone.' } };
+export const WithError = { args: { errorMessage: 'Could not save this setting. Try again.' } };

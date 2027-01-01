@@ -14,7 +14,7 @@ export default {
       figma: '45:22',
       code: 'src/components/Skeleton.jsx',
       when: [
-        ['Circle: an avatar', 'Stands in for a round image. It is a fixed size.'],
+        ['Circle: 40px image', 'Stands in for a round image. It is a fixed size.'],
         ['Line and line large: text and headings', 'Line for a row of text, line large for a heading. Both fill the width of their container.'],
         ['Block: an image', 'Stands in for a picture or a media area. It fills the width of its container.'],
       ],
@@ -62,3 +62,5 @@ export const InUse = {
     </div>
   ),
 };
+
+export const AvatarSizes = { render: () => <div className="sb-row">{['small','medium','large'].map(size => <Skeleton key={size} shape={'avatar-' + size} />)}</div> };

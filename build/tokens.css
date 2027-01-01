@@ -1,4 +1,4 @@
-/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2436981259099208827 "Read for code: missing states, Dec 25". Do not edit by hand. */
+/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439499127321115994 "Original components, templates and changelog". Do not edit by hand. */
 :root, [data-theme="light"] {
   --accent-blue: #89cff0;
   --accent-blue-soft: #cae6f3;
@@ -224,6 +224,7 @@
   --combobox-padding-h: 12px;
   --combobox-padding-v: 8px;
   --combobox-token-height: 32px;
+  --content-card-media-height: 225px;
   --drawer-padding: 32px;
   --drawer-width: 420px;
   --dropzone-padding: 40px;
@@ -243,6 +244,7 @@
   --input-padding-h: 16px;
   --input-padding-v: 18px;
   --input-textarea-min: 80px;
+  --logo-strip-slot-width: 160px;
   --menu-item-gap: 16px;
   --menu-item-padding-h: 16px;
   --menu-item-padding-v: 12px;
@@ -469,8 +471,10 @@
     --space-xs: 24px;
     --button-padding-h: 22px;
     --button-padding-v: 12px;
+    --content-card-media-height: 148px;
     --inline-edit-padding-h: 8px;
     --inline-edit-padding-v: 4px;
+    --logo-strip-slot-width: 120px;
     --tabs-count-padding-h: 0px;
     --tabs-count-padding-v: 0px;
     --toast-body-gap: 0px;

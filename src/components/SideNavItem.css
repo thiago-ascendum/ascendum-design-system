@@ -11,3 +11,4 @@
 .ds-side-nav-item:focus-visible { outline: var(--border-width-focus) solid var(--inverse-on-surface); outline-offset: calc(-2 * var(--border-width-focus)); }
 .ds-side-nav-item--active, .ds-side-nav-item--active:hover { background: var(--surface-container); color: var(--on-surface); font-weight: 700; }
 .ds-side-nav-item--active:focus-visible { outline-color: var(--on-surface); }
+.ds-side-nav-item__label { overflow-wrap: anywhere; min-width: 0; }

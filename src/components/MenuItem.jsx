@@ -7,7 +7,7 @@ import './MenuItem.css';
  * a Selected row shows the tick instead of the shortcut. Put rows inside an element with role="menu".
  * Props mirror the Figma component: Label, Tone, State. Hover comes from the browser.
  */
-export function MenuItem({ label, tone = 'default', state = 'default', children, type = 'button', ...rest }) {
+export function MenuItem({ shortcut, label, tone = 'default', state = 'default', children, type = 'button', ...rest }) {
   const selected = state === 'selected';
   return (
     <button
@@ -22,12 +22,13 @@ export function MenuItem({ label, tone = 'default', state = 'default', children,
         <svg className="ds-menu-item__check" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
           <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
         </svg>
-      ) : children ? <span className="ds-menu-item__shortcut">{children}</span> : null}
+      ) : (shortcut || children) ? <span className="ds-menu-item__shortcut">{shortcut ?? children}</span> : null}
     </button>
   );
 }
 
 MenuItem.propTypes = {
+  shortcut: PropTypes.string,
   /** Figma: Label. One or two words, starting with a verb. */
   label: PropTypes.string.isRequired,
   /** Figma: Tone. Error is only for the action that cannot be undone. */

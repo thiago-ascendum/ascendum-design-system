@@ -26,7 +26,7 @@ export default {
         ['component/slider/track-radius', '--slider-track-radius', 'Track corners'],
         ['component/slider/thumb', '--slider-thumb', 'Thumb size'],
         ['component/slider/thumb-border', '--slider-thumb-border', 'Thumb ring'],
-        ['outline-variant', '--outline-variant', 'Track'],
+        ['outline-medium', '--outline-medium', 'Track'],
         ['outline', '--outline', 'Fill and thumb'],
         ['surface-container', '--surface-container', 'Thumb ring colour'],
         ['primary-hover, primary-pressed', '--primary-hover, --primary-pressed', 'Thumb on hover and pressed'],
@@ -35,7 +35,7 @@ export default {
       a11y: [
         'A native range input: arrow keys move one step, Shift and arrow ten, Home and End jump to the ends.',
         'Pass an aria-label, or put a visible label next to it. The value beside the label updates while dragging.',
-        'It is 22 px high, below the 44 px touch target: fine with a pointer, add spacing on mobile.',
+        'The input has a 44px hit area around the visible track.',
       ],
       open: ['No real use of the Disabled state was found. Keep it?'],
     },
@@ -68,3 +68,5 @@ export const InUse = {
     return <Budget />;
   },
 };
+
+export const Positions = { render: () => <div>{['0','25','50','75','100'].map(p => <label key={p}>{p}%<Slider defaultValue={Number(p)} /></label>)}</div> };

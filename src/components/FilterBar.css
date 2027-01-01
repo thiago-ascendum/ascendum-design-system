@@ -11,3 +11,4 @@
 .ds-filter-bar__filters > li { display: flex; min-width: 0; max-width: 100%; }
 /* A long filter name wraps instead of pushing the bar wider than the screen. */
 .ds-filter-bar__filters .ds-badge { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+.ds-filter-bar__search { flex: 1 1 132px; }

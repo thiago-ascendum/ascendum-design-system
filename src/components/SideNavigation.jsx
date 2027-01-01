@@ -9,7 +9,7 @@ import './SideNavigation.css';
  */
 export function SideNavigation({ children, ...rest }) {
   return (
-    <nav className="ds-side-navigation" aria-label="Application" {...rest}>
+    <nav data-theme="light" className="ds-side-navigation" aria-label="Application" {...rest}>
       <div className="ds-side-navigation__brand">
         <span className="ds-side-navigation__mark" aria-hidden="true" />
         <span className="ds-side-navigation__name">Ascendum</span>

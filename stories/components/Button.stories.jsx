@@ -33,10 +33,10 @@ export default {
         'Focus is a 2px ring set 4px away from the button, so it shows on any surface.',
         'The button is 48px high on desktop and 40px on mobile. Mobile is under the 44px touch target: an open point.',
         'Disabled is 40% opacity and cannot be focused. Prefer explaining why an action is unavailable.',
-        'The label is the accessible name. An icon alone is not a button in this system.',
+        'The label is the accessible name. Icon-only buttons use the same label for assistive technology.',
       ],
       open: [
-        'Figma has 15 variants: three styles and five states. Focus could become a switch, which would leave 12.',
+        'Use Loading until the action completes.',
         'Solid on hover is one grey step (primary-hover). It is a proposal. Confirm it or change it.',
         'Should internal tools get rounded corners? The design review raises it at 9:30.',
       ],
@@ -71,3 +71,7 @@ export const OnDark = {
     </div>
   ),
 };
+
+export const Loading = { args: { state: 'loading' } };
+export const IconOnly = { args: { label: 'Close', format: 'icon', icon: '×' } };
+export const TrailingIcon = { args: { label: 'Continue', trailingIcon: true } };

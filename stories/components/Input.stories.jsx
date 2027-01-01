@@ -37,7 +37,6 @@ export default {
         'A single line is 59px high on desktop and mobile (18 + 18 padding, 20 text, 3 border), above the 44px touch target. Disabled is 40% opacity and the browser blocks focus.',
       ],
       open: [
-        'Filled is kept as a state because Form Field uses it. Is it a state, or just a Default input with a value?',
         'Vertical padding went from 8 to 18 so a typed value is not cramped. Confirm the height.',
       ],
       changes: ['1.1.0: Vertical padding went from 8 to 18. Focus is a visible ring.'],
@@ -61,3 +60,7 @@ export const WithLabel = {
     </div>
   ),
 };
+
+export const WithCount = { args: { type: 'textarea', showCount: true, maxLength: 500, 'aria-label': 'Project notes', defaultValue: 'One line.\nTwo lines.\nThree lines.\nFour lines.' } };
+export const ReadOnly = { args: { defaultValue: 'Project overview', state: 'read-only', 'aria-label': 'Title' } };
+export const WithIcon = { args: { showIcon: true, leadingIcon: '@', 'aria-label': 'User name' } };

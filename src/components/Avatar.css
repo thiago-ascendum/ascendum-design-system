@@ -14,3 +14,6 @@
 .ds-avatar--purple { background: var(--accent-purple-container); }
 .ds-avatar--red { background: var(--accent-red-container); }
 .ds-avatar--stone { background: var(--accent-stone-container); }
+
+.ds-avatar { position: relative; overflow: hidden; }
+.ds-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: inherit; }

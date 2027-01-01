@@ -15,3 +15,11 @@ input.ds-input::placeholder { text-overflow: ellipsis; }
 textarea.ds-input { min-height: var(--input-textarea-min); resize: vertical; }
 /* Hover, as in Figma: the field takes surface-hover. Pressing a field focuses it, so there is no Pressed state. */
 .ds-input:hover:not(:disabled):not(:focus) { background: var(--surface-hover); }
+
+textarea.ds-input { field-sizing: content; }
+.ds-input:hover:not(:disabled)::placeholder { color: var(--on-surface); }
+.ds-input[readonly] { border-style: dashed; background: var(--surface-container-high); }
+.ds-input-wrap { position: relative; width: 100%; }
+.ds-input-wrap small { display: block; text-align: end; margin-top: 6px; color: var(--on-surface-variant); }
+.ds-input-icon { position: absolute; inset-inline-start: var(--input-padding-h); top: 50%; transform: translateY(-50%); pointer-events: none; }
+.ds-input-icon + .ds-input { padding-inline-start: calc(var(--input-padding-h) + 24px); }

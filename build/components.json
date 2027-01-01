@@ -1,5 +1,13 @@
 [
   {
+    "description": "Replace this fallback portrait with a circular image component through the Avatar portrait property.",
+    "name": ".Avatar / Portrait slot",
+    "page": "Avatar",
+    "properties": [],
+    "variantCount": 0,
+    "variants": []
+  },
+  {
     "description": "Documentation demo, not a library component (the dot keeps it out of publishing). Click left, middle or right of the track to move the budget. Used in the In use panel of the Slider page.",
     "name": ".Slider / In use demo",
     "page": "Slider",
@@ -28,6 +36,10 @@
     "properties": [
       {
         "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Answer",
         "type": "TEXT"
       },
       {
@@ -86,13 +98,17 @@
     ]
   },
   {
-    "description": "Initials on a soft accent tint with dark text. Three sizes: Small 32, Medium 48, Large 72. The tone only tells people apart; it carries no meaning, so never use it for status. For a photo, place an image fill on the instance.",
+    "description": "Choose Initials or Photo. Swap Portrait for a photo component. The neutral silhouette marks an empty photo. Use two initials at most.",
     "name": "Avatar",
     "page": "Avatar",
     "properties": [
       {
         "name": "Initials",
         "type": "TEXT"
+      },
+      {
+        "name": "Portrait",
+        "type": "INSTANCE_SWAP"
       },
       {
         "name": "Size",
@@ -112,32 +128,56 @@
           "Stone"
         ],
         "type": "VARIANT"
+      },
+      {
+        "name": "Content",
+        "options": [
+          "Initials",
+          "Photo"
+        ],
+        "type": "VARIANT"
       }
     ],
-    "variantCount": 12,
+    "variantCount": 24,
     "variants": [
-      "Size=Large, Tone=Blue",
-      "Size=Large, Tone=Purple",
-      "Size=Large, Tone=Red",
-      "Size=Large, Tone=Stone",
-      "Size=Medium, Tone=Blue",
-      "Size=Medium, Tone=Purple",
-      "Size=Medium, Tone=Red",
-      "Size=Medium, Tone=Stone",
-      "Size=Small, Tone=Blue",
-      "Size=Small, Tone=Purple",
-      "Size=Small, Tone=Red",
-      "Size=Small, Tone=Stone"
+      "Size=Large, Tone=Blue, Content=Initials",
+      "Size=Large, Tone=Blue, Content=Photo",
+      "Size=Large, Tone=Purple, Content=Initials",
+      "Size=Large, Tone=Purple, Content=Photo",
+      "Size=Large, Tone=Red, Content=Initials",
+      "Size=Large, Tone=Red, Content=Photo",
+      "Size=Large, Tone=Stone, Content=Initials",
+      "Size=Large, Tone=Stone, Content=Photo",
+      "Size=Medium, Tone=Blue, Content=Initials",
+      "Size=Medium, Tone=Blue, Content=Photo",
+      "Size=Medium, Tone=Purple, Content=Initials",
+      "Size=Medium, Tone=Purple, Content=Photo",
+      "Size=Medium, Tone=Red, Content=Initials",
+      "Size=Medium, Tone=Red, Content=Photo",
+      "Size=Medium, Tone=Stone, Content=Initials",
+      "Size=Medium, Tone=Stone, Content=Photo",
+      "Size=Small, Tone=Blue, Content=Initials",
+      "Size=Small, Tone=Blue, Content=Photo",
+      "Size=Small, Tone=Purple, Content=Initials",
+      "Size=Small, Tone=Purple, Content=Photo",
+      "Size=Small, Tone=Red, Content=Initials",
+      "Size=Small, Tone=Red, Content=Photo",
+      "Size=Small, Tone=Stone, Content=Initials",
+      "Size=Small, Tone=Stone, Content=Photo"
     ]
   },
   {
-    "description": "Small status pill. Use it to show the state of an item in a table or list. Do not use it for actions or for decoration.\n\nEach tone has one meaning. Neutral is the default state with nothing to flag. Success means done or healthy. Info means in progress or worth knowing, with no problem. Warning means it needs attention soon. Error means it is blocked or has failed.\n\nThe dot is optional and repeats the colour for people who cannot tell the tones apart.",
+    "description": "Write the status in words. Enable Status icon to distinguish tones without colour. Use either the dot or the symbol.",
     "name": "Badge",
     "page": "Badge",
     "properties": [
       {
         "name": "Label",
         "type": "TEXT"
+      },
+      {
+        "name": "Status icon",
+        "type": "BOOLEAN"
       },
       {
         "name": "Tone",
@@ -206,7 +246,7 @@
     ]
   },
   {
-    "description": "Starts an action. Solid is the main action and there is one per view. Outline is the second choice. Ghost has no border and is for quiet actions such as Back and Cancel. On an inverted surface, set the Context mode to Inverted on the section: every button inside follows. Corners stay at 0. No icon unless it adds meaning.",
+    "description": "Choose Label or Icon. Use Loading to keep the label width while waiting. Give icon-only buttons an accessible name in code. Use one icon at a time. For long labels, set the row to Fill and check both lines.",
     "name": "Button",
     "page": "Button",
     "properties": [
@@ -220,6 +260,14 @@
       },
       {
         "name": "Icon",
+        "type": "INSTANCE_SWAP"
+      },
+      {
+        "name": "Trailing icon",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "End icon",
         "type": "INSTANCE_SWAP"
       },
       {
@@ -238,37 +286,83 @@
           "Hover",
           "Focus",
           "Disabled",
-          "Pressed"
+          "Pressed",
+          "Loading"
+        ],
+        "type": "VARIANT"
+      },
+      {
+        "name": "Format",
+        "options": [
+          "Label",
+          "Icon"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 15,
+    "variantCount": 36,
     "variants": [
-      "Style=Ghost, State=Default",
-      "Style=Ghost, State=Disabled",
-      "Style=Ghost, State=Focus",
-      "Style=Ghost, State=Hover",
-      "Style=Ghost, State=Pressed",
-      "Style=Outline, State=Default",
-      "Style=Outline, State=Disabled",
-      "Style=Outline, State=Focus",
-      "Style=Outline, State=Hover",
-      "Style=Outline, State=Pressed",
-      "Style=Solid, State=Default",
-      "Style=Solid, State=Disabled",
-      "Style=Solid, State=Focus",
-      "Style=Solid, State=Hover",
-      "Style=Solid, State=Pressed"
+      "Style=Ghost, State=Default, Format=Icon",
+      "Style=Ghost, State=Default, Format=Label",
+      "Style=Ghost, State=Disabled, Format=Icon",
+      "Style=Ghost, State=Disabled, Format=Label",
+      "Style=Ghost, State=Focus, Format=Icon",
+      "Style=Ghost, State=Focus, Format=Label",
+      "Style=Ghost, State=Hover, Format=Icon",
+      "Style=Ghost, State=Hover, Format=Label",
+      "Style=Ghost, State=Loading, Format=Icon",
+      "Style=Ghost, State=Loading, Format=Label",
+      "Style=Ghost, State=Pressed, Format=Icon",
+      "Style=Ghost, State=Pressed, Format=Label",
+      "Style=Outline, State=Default, Format=Icon",
+      "Style=Outline, State=Default, Format=Label",
+      "Style=Outline, State=Disabled, Format=Icon",
+      "Style=Outline, State=Disabled, Format=Label",
+      "Style=Outline, State=Focus, Format=Icon",
+      "Style=Outline, State=Focus, Format=Label",
+      "Style=Outline, State=Hover, Format=Icon",
+      "Style=Outline, State=Hover, Format=Label",
+      "Style=Outline, State=Loading, Format=Icon",
+      "Style=Outline, State=Loading, Format=Label",
+      "Style=Outline, State=Pressed, Format=Icon",
+      "Style=Outline, State=Pressed, Format=Label",
+      "Style=Solid, State=Default, Format=Icon",
+      "Style=Solid, State=Default, Format=Label",
+      "Style=Solid, State=Disabled, Format=Icon",
+      "Style=Solid, State=Disabled, Format=Label",
+      "Style=Solid, State=Focus, Format=Icon",
+      "Style=Solid, State=Focus, Format=Label",
+      "Style=Solid, State=Hover, Format=Icon",
+      "Style=Solid, State=Hover, Format=Label",
+      "Style=Solid, State=Loading, Format=Icon",
+      "Style=Solid, State=Loading, Format=Label",
+      "Style=Solid, State=Pressed, Format=Icon",
+      "Style=Solid, State=Pressed, Format=Label"
     ]
   },
   {
-    "description": "Choose any number of options from a list. Use it for settings and filters where each option stands alone. Use Radio when only one answer is allowed, and Toggle when the change takes effect straight away.\n\nChecked and Indeterminate fill the box so the state reads without colour. Indeterminate is for a parent whose children are only partly selected. Focus adds a ring around the box. Disabled is for options that are unavailable right now, so say why in nearby text.",
+    "description": "Choose any number of options. Indeterminate means some children are selected. Labels wrap at a mobile reading width. Use a 44 px hit area in the product.",
     "name": "Checkbox",
     "page": "Checkbox",
     "properties": [
       {
         "name": "Label",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show description",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Description",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show error",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Error message",
         "type": "TEXT"
       },
       {
@@ -290,25 +384,48 @@
           "Pressed"
         ],
         "type": "VARIANT"
+      },
+      {
+        "name": "Layout",
+        "options": [
+          "Wrap",
+          "Inline"
+        ],
+        "type": "VARIANT"
       }
     ],
-    "variantCount": 15,
+    "variantCount": 30,
     "variants": [
-      "Checked=False, State=Default",
-      "Checked=False, State=Disabled",
-      "Checked=False, State=Focus",
-      "Checked=False, State=Hover",
-      "Checked=False, State=Pressed",
-      "Checked=Indeterminate, State=Default",
-      "Checked=Indeterminate, State=Disabled",
-      "Checked=Indeterminate, State=Focus",
-      "Checked=Indeterminate, State=Hover",
-      "Checked=Indeterminate, State=Pressed",
-      "Checked=True, State=Default",
-      "Checked=True, State=Disabled",
-      "Checked=True, State=Focus",
-      "Checked=True, State=Hover",
-      "Checked=True, State=Pressed"
+      "Checked=False, State=Default, Layout=Inline",
+      "Checked=False, State=Default, Layout=Wrap",
+      "Checked=False, State=Disabled, Layout=Inline",
+      "Checked=False, State=Disabled, Layout=Wrap",
+      "Checked=False, State=Focus, Layout=Inline",
+      "Checked=False, State=Focus, Layout=Wrap",
+      "Checked=False, State=Hover, Layout=Inline",
+      "Checked=False, State=Hover, Layout=Wrap",
+      "Checked=False, State=Pressed, Layout=Inline",
+      "Checked=False, State=Pressed, Layout=Wrap",
+      "Checked=Indeterminate, State=Default, Layout=Inline",
+      "Checked=Indeterminate, State=Default, Layout=Wrap",
+      "Checked=Indeterminate, State=Disabled, Layout=Inline",
+      "Checked=Indeterminate, State=Disabled, Layout=Wrap",
+      "Checked=Indeterminate, State=Focus, Layout=Inline",
+      "Checked=Indeterminate, State=Focus, Layout=Wrap",
+      "Checked=Indeterminate, State=Hover, Layout=Inline",
+      "Checked=Indeterminate, State=Hover, Layout=Wrap",
+      "Checked=Indeterminate, State=Pressed, Layout=Inline",
+      "Checked=Indeterminate, State=Pressed, Layout=Wrap",
+      "Checked=True, State=Default, Layout=Inline",
+      "Checked=True, State=Default, Layout=Wrap",
+      "Checked=True, State=Disabled, Layout=Inline",
+      "Checked=True, State=Disabled, Layout=Wrap",
+      "Checked=True, State=Focus, Layout=Inline",
+      "Checked=True, State=Focus, Layout=Wrap",
+      "Checked=True, State=Hover, Layout=Inline",
+      "Checked=True, State=Hover, Layout=Wrap",
+      "Checked=True, State=Pressed, Layout=Inline",
+      "Checked=True, State=Pressed, Layout=Wrap"
     ]
   },
   {
@@ -403,7 +520,7 @@
     "variants": []
   },
   {
-    "description": "A thin line that separates groups of content. Use it between sections of a list or items in a toolbar when spacing alone is not clear enough. Do not stack it with borders or cards that already separate the content.\n\nOne hairline in border/default, horizontal or vertical. Stretch it to the width or height of the content it divides.",
+    "description": "Subtle separates groups. Use Strong for meaningful boundaries on the page surface. Set the long axis to Fill in auto layout.",
     "name": "Divider",
     "page": "Divider",
     "properties": [
@@ -414,12 +531,22 @@
           "Vertical"
         ],
         "type": "VARIANT"
+      },
+      {
+        "name": "Contrast",
+        "options": [
+          "Subtle",
+          "Strong"
+        ],
+        "type": "VARIANT"
       }
     ],
-    "variantCount": 2,
+    "variantCount": 4,
     "variants": [
-      "Orientation=Horizontal",
-      "Orientation=Vertical"
+      "Orientation=Horizontal, Contrast=Strong",
+      "Orientation=Horizontal, Contrast=Subtle",
+      "Orientation=Vertical, Contrast=Strong",
+      "Orientation=Vertical, Contrast=Subtle"
     ]
   },
   {
@@ -450,7 +577,16 @@
     "description": "Shown when a list or search has nothing to display. Use it to say why it is empty and offer one next step. Do not use it for errors or loading. Body text is capped at 360px so the line stays readable.",
     "name": "Empty State",
     "page": "Empty State",
-    "properties": [],
+    "properties": [
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Text",
+        "type": "TEXT"
+      }
+    ],
     "variantCount": 0,
     "variants": []
   },
@@ -502,7 +638,7 @@
     "variants": []
   },
   {
-    "description": "Page footer: a row of links above a legal bar. Use it once, at the bottom of every page. The legal bar is always dark, in both variants and both modes, so it anchors the page.",
+    "description": "Page footer: a row of links above a legal bar. Use it once, at the bottom of every page. The legal bar is always dark, in both variants and both modes, so it anchors the page. The bar keeps clear space above and below the logo, at least the height of the symbol, as the brand guide asks.",
     "name": "Footer",
     "page": "Footer",
     "properties": [
@@ -520,7 +656,7 @@
     ]
   },
   {
-    "description": "A label, an input and, only when needed, a message. Use it for every text entry in a form. Help text is hidden by default: add it only when the label alone is not enough, and show it before the person types. Validation messages replace help text and use the error colour.",
+    "description": "Edit Label and Message on the form field. Edit the input value from the exposed Field properties. Keep one line free for validation and let longer feedback wrap. Select the nested Field in the properties panel to change the typed value.",
     "name": "Form Field",
     "page": "Form Field",
     "properties": [
@@ -598,12 +734,28 @@
     ]
   },
   {
-    "description": "Text field for short answers, and a textarea for longer ones.\n\nUse it when the person has to type something. Use Select or Combobox when the answers come from a list. Always pair it with a visible label above the field; the placeholder is an example, not a label.\n\n1.5 px border and 4 px radius, between the sharp button and the round card. Focus adds a ring around the field. Errors use feedback/error and need a short message under the field that says how to fix it.",
+    "description": "Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. Filled remains available for compatibility.",
     "name": "Input",
     "page": "Input",
     "properties": [
       {
         "name": "Value",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show icon",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Leading icon",
+        "type": "INSTANCE_SWAP"
+      },
+      {
+        "name": "Show count",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Count",
         "type": "TEXT"
       },
       {
@@ -618,29 +770,57 @@
         "name": "State",
         "options": [
           "Default",
-          "Filled",
           "Focus",
           "Error",
           "Disabled",
-          "Hover"
+          "Hover",
+          "Error focus",
+          "Read only",
+          "Filled"
+        ],
+        "type": "VARIANT"
+      },
+      {
+        "name": "Content",
+        "options": [
+          "Value",
+          "Placeholder"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 12,
+    "variantCount": 30,
     "variants": [
-      "Type=Text, State=Default",
-      "Type=Text, State=Disabled",
-      "Type=Text, State=Error",
-      "Type=Text, State=Filled",
-      "Type=Text, State=Focus",
-      "Type=Text, State=Hover",
-      "Type=Textarea, State=Default",
-      "Type=Textarea, State=Disabled",
-      "Type=Textarea, State=Error",
-      "Type=Textarea, State=Filled",
-      "Type=Textarea, State=Focus",
-      "Type=Textarea, State=Hover"
+      "Type=Text, State=Default, Content=Placeholder",
+      "Type=Text, State=Default, Content=Value",
+      "Type=Text, State=Disabled, Content=Placeholder",
+      "Type=Text, State=Disabled, Content=Value",
+      "Type=Text, State=Error focus, Content=Placeholder",
+      "Type=Text, State=Error focus, Content=Value",
+      "Type=Text, State=Error, Content=Placeholder",
+      "Type=Text, State=Error, Content=Value",
+      "Type=Text, State=Filled, Content=Value",
+      "Type=Text, State=Focus, Content=Placeholder",
+      "Type=Text, State=Focus, Content=Value",
+      "Type=Text, State=Hover, Content=Placeholder",
+      "Type=Text, State=Hover, Content=Value",
+      "Type=Text, State=Read only, Content=Placeholder",
+      "Type=Text, State=Read only, Content=Value",
+      "Type=Textarea, State=Default, Content=Placeholder",
+      "Type=Textarea, State=Default, Content=Value",
+      "Type=Textarea, State=Disabled, Content=Placeholder",
+      "Type=Textarea, State=Disabled, Content=Value",
+      "Type=Textarea, State=Error focus, Content=Placeholder",
+      "Type=Textarea, State=Error focus, Content=Value",
+      "Type=Textarea, State=Error, Content=Placeholder",
+      "Type=Textarea, State=Error, Content=Value",
+      "Type=Textarea, State=Filled, Content=Value",
+      "Type=Textarea, State=Focus, Content=Placeholder",
+      "Type=Textarea, State=Focus, Content=Value",
+      "Type=Textarea, State=Hover, Content=Placeholder",
+      "Type=Textarea, State=Hover, Content=Value",
+      "Type=Textarea, State=Read only, Content=Placeholder",
+      "Type=Textarea, State=Read only, Content=Value"
     ]
   },
   {
@@ -741,6 +921,10 @@
         "type": "TEXT"
       },
       {
+        "name": "Shortcut",
+        "type": "TEXT"
+      },
+      {
         "name": "Tone",
         "options": [
           "Default",
@@ -774,7 +958,16 @@
     "description": "Confirmation dialogue over a scrim. Use it when someone must confirm or cancel before carrying on, with the main action last on the right. Do not use it for long forms or content people may want to keep open (use Drawer).",
     "name": "Modal",
     "page": "Modal",
-    "properties": [],
+    "properties": [
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Text",
+        "type": "TEXT"
+      }
+    ],
     "variantCount": 0,
     "variants": []
   },
@@ -817,7 +1010,7 @@
     ]
   },
   {
-    "description": "One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts.",
+    "description": "One person: avatar, name, role, an optional short bio and a link to their profile. Use it for leadership and contacts. The link is the only interactive part: it underlines on hover and shows a focus ring on keyboard focus.",
     "name": "Person Card",
     "page": "Person Card",
     "properties": [
@@ -840,13 +1033,26 @@
       {
         "name": "Link label",
         "type": "TEXT"
+      },
+      {
+        "name": "State",
+        "options": [
+          "Default",
+          "Hover",
+          "Focus"
+        ],
+        "type": "VARIANT"
       }
     ],
-    "variantCount": 0,
-    "variants": []
+    "variantCount": 3,
+    "variants": [
+      "State=Default",
+      "State=Focus",
+      "State=Hover"
+    ]
   },
   {
-    "description": "Determinate progress for a task with a known length, such as an upload or a migration. Set the width of the Fill layer on the instance to show the value. Use Small inside cards and tables and Large when the bar is the main thing on screen. Pair it with a label and a percentage. Do not use it when the length is unknown.",
+    "description": "Use Fill on the inner bar and set right padding on the instance to the unfilled length. For example a 700 px bar at 72% has 196 px of right padding. In code set value to 72.",
     "name": "Progress Bar",
     "page": "Progress Bar",
     "properties": [
@@ -882,12 +1088,28 @@
     ]
   },
   {
-    "description": "Choose one option from a short list. Use it when every option should be visible at once. Use a Select when there are more than five options, and Checkbox when more than one answer is allowed.\n\nThe selected option shows a filled dot. Focus is a separate ring around the circle, so it never gets mistaken for a selection. Always have one option selected by default.",
+    "description": "Choose one option. Start without a selection when the person must explicitly choose. Labels wrap at a mobile reading width. Use a 44 px hit area in the product.",
     "name": "Radio",
     "page": "Radio button",
     "properties": [
       {
         "name": "Label",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show description",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Description",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show error",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Error message",
         "type": "TEXT"
       },
       {
@@ -1014,7 +1236,7 @@
     ]
   },
   {
-    "description": "Section heading with a gradient second line. Use it to open a page section. Leave Gradient Line empty for a single line. Gradient paints do not follow Light and Dark, so the accent line looks the same in both. Padding binds to space/sm and space/md, so Mobile mode drops it to 32/48.",
+    "description": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Choose the level for the section hierarchy.",
     "name": "Section / Header",
     "page": "Section / Header",
     "properties": [
@@ -1044,7 +1266,7 @@
     ]
   },
   {
-    "description": "Closing call to action. Use it once, as the last block of a page. For a dark band, set the Context mode to Inverted: the section and its button follow. Centred, with the gradient on the second line.",
+    "description": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Use once to close the page with a single action.",
     "name": "Section / Let's Connect",
     "page": "Section / Let's Connect",
     "properties": [
@@ -1068,6 +1290,14 @@
     "properties": [
       {
         "name": "Quote",
+        "type": "TEXT"
+      },
+      {
+        "name": "Author",
+        "type": "TEXT"
+      },
+      {
+        "name": "Role",
         "type": "TEXT"
       },
       {
@@ -1158,6 +1388,14 @@
         "type": "TEXT"
       },
       {
+        "name": "Show icon",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Icon",
+        "type": "INSTANCE_SWAP"
+      },
+      {
         "name": "State",
         "options": [
           "Default",
@@ -1179,7 +1417,7 @@
     ]
   },
   {
-    "description": "Application side navigation, always dark in every mode. Use it for apps with several top-level areas. Do not use it on marketing pages (use Navigation Bar). Fixed width of 240px.",
+    "description": "Application sidebar. Keep the panel dark in both themes. Choose a distinct icon for each destination.",
     "name": "Side Navigation",
     "page": "Side Navigation",
     "properties": [],
@@ -1187,7 +1425,7 @@
     "variants": []
   },
   {
-    "description": "A grey placeholder that holds the shape of content while it loads. Use it for lists and cards that take more than a moment to appear. Do not use it for actions or for content that is missing; use an empty state for that.\n\nMatch the real layout: Circle for an avatar, Line for text, Line Large for a heading and Block for an image. In code the placeholder pulses gently. Figma cannot animate, so this shows the still state.",
+    "description": "Match the final content. Avatar shapes use the same size variables as Avatar. Circle retains the original 40 px size.",
     "name": "Skeleton",
     "page": "Skeleton",
     "properties": [
@@ -1197,13 +1435,19 @@
           "Line",
           "Line Large",
           "Block",
-          "Circle"
+          "Circle",
+          "Avatar Small",
+          "Avatar Medium",
+          "Avatar Large"
         ],
         "type": "VARIANT"
       }
     ],
-    "variantCount": 4,
+    "variantCount": 7,
     "variants": [
+      "Shape=Avatar Large",
+      "Shape=Avatar Medium",
+      "Shape=Avatar Small",
       "Shape=Block",
       "Shape=Circle",
       "Shape=Line",
@@ -1211,7 +1455,7 @@
     ]
   },
   {
-    "description": "Pick a value inside a range by dragging. Use it when an approximate value is fine and the range is bounded. Use an Input when people need to type an exact number.\n\nAlways show a label and the current value next to it. Focus adds a ring around the thumb. Disabled is for a range that is locked, so say why in nearby text. Fill width and thumb position are set on the instance.",
+    "description": "Choose Position as a percentage. Track and thumb resize together. Place the current value next to the label. Use Input for precise values.",
     "name": "Slider",
     "page": "Slider",
     "properties": [
@@ -1225,15 +1469,46 @@
           "Pressed"
         ],
         "type": "VARIANT"
+      },
+      {
+        "name": "Position",
+        "options": [
+          "50",
+          "0",
+          "25",
+          "75",
+          "100"
+        ],
+        "type": "VARIANT"
       }
     ],
-    "variantCount": 5,
+    "variantCount": 25,
     "variants": [
-      "State=Default",
-      "State=Disabled",
-      "State=Focus",
-      "State=Hover",
-      "State=Pressed"
+      "State=Default, Position=0",
+      "State=Default, Position=100",
+      "State=Default, Position=25",
+      "State=Default, Position=50",
+      "State=Default, Position=75",
+      "State=Disabled, Position=0",
+      "State=Disabled, Position=100",
+      "State=Disabled, Position=25",
+      "State=Disabled, Position=50",
+      "State=Disabled, Position=75",
+      "State=Focus, Position=0",
+      "State=Focus, Position=100",
+      "State=Focus, Position=25",
+      "State=Focus, Position=50",
+      "State=Focus, Position=75",
+      "State=Hover, Position=0",
+      "State=Hover, Position=100",
+      "State=Hover, Position=25",
+      "State=Hover, Position=50",
+      "State=Hover, Position=75",
+      "State=Pressed, Position=0",
+      "State=Pressed, Position=100",
+      "State=Pressed, Position=25",
+      "State=Pressed, Position=50",
+      "State=Pressed, Position=75"
     ]
   },
   {
@@ -1260,6 +1535,10 @@
     "properties": [
       {
         "name": "Label",
+        "type": "TEXT"
+      },
+      {
+        "name": "Count label",
         "type": "TEXT"
       },
       {
@@ -1300,15 +1579,28 @@
     "description": "Table with a toolbar, header row and body rows. Use it to compare many records across the same fields. Built from Table Row instances, so a change to the row reaches every table. The container clips to radius/card, which rounds the corner rows.",
     "name": "Table",
     "page": "Table",
-    "properties": [],
+    "properties": [
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Count",
+        "type": "TEXT"
+      }
+    ],
     "variantCount": 0,
     "variants": []
   },
   {
-    "description": "One table row, including the Header variant. Use it only inside Table. Cells share the row by weight, so columns survive a resize. Stack rows in a clipped container and set the last row's bottom stroke to zero.",
+    "description": "Use Selected to keep the marker visible during focus and hover. The Selected state remains available for existing tables.",
     "name": "Table Row",
     "page": "Table Row",
     "properties": [
+      {
+        "name": "Selected",
+        "type": "BOOLEAN"
+      },
       {
         "name": "State",
         "options": [
@@ -1379,12 +1671,28 @@
     ]
   },
   {
-    "description": "Switch one setting on or off, with the change applying straight away. Use Checkbox when the choice only counts after a Save button is pressed.\n\nThe track fills when On and the knob moves to the right. Focus adds a ring around the track. Label it with the setting itself, not the action, so the same words work for On and Off.",
+    "description": "Use for immediate changes. Explain a failed update with Error message. Labels wrap at a mobile reading width. Use a 44 px hit area in the product.",
     "name": "Toggle",
     "page": "Toggle",
     "properties": [
       {
         "name": "Label",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show description",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Description",
+        "type": "TEXT"
+      },
+      {
+        "name": "Show error",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Error message",
         "type": "TEXT"
       },
       {

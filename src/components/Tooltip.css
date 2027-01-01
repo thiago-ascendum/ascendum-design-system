@@ -2,7 +2,7 @@
 .ds-tooltip { display: inline-flex; flex-direction: column; align-items: center; gap: var(--tooltip-arrow-overlap); }
 .ds-tooltip--below { flex-direction: column-reverse; }
 .ds-tooltip__bubble {
-  position: relative; z-index: 1; white-space: nowrap;
+  position: relative; z-index: 1; white-space: normal; max-width: min(208px, 80vw); overflow-wrap: anywhere;
   padding: var(--tooltip-padding-v) var(--tooltip-padding-h); border-radius: var(--field-radius);
   background: var(--inverse-surface); color: var(--inverse-on-surface);
   font: 400 var(--text-label-size)/1.3 Barlow, system-ui, sans-serif;

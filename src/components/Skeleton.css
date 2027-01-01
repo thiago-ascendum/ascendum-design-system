@@ -6,3 +6,9 @@
 .ds-skeleton--circle { width: var(--skeleton-circle); height: var(--skeleton-circle); border-radius: var(--radius-pill); }
 @keyframes ds-skeleton-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
 @media (prefers-reduced-motion: reduce) { .ds-skeleton { animation: none; } }
+
+.ds-skeleton--avatar-small { width: var(--avatar-size-sm); aspect-ratio: 1; border-radius: var(--radius-pill); flex: none; }
+
+.ds-skeleton--avatar-medium { width: var(--avatar-size-md); aspect-ratio: 1; border-radius: var(--radius-pill); flex: none; }
+
+.ds-skeleton--avatar-large { width: var(--avatar-size-lg); aspect-ratio: 1; border-radius: var(--radius-pill); flex: none; }

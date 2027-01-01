@@ -1,11 +1,11 @@
 /* Slider. Every value is a token from build/tokens.css, bound the same way as the Figma component.
-   Track = outline-variant, fill = outline, thumb = outline with a surface-container ring.
+   Track = outline-medium, fill = outline, thumb = outline with a surface-container ring.
    The track and fill are drawn by the spans, the native input on top gives the thumb, drag and keyboard. */
-.ds-slider { position: relative; display: block; width: 100%; height: var(--slider-height); }
+.ds-slider { position: relative; display: block; width: 100%; height: 44px; }
 .ds-slider__track {
   position: absolute; top: 50%; left: calc(var(--slider-thumb) / 2); right: calc(var(--slider-thumb) / 2);
   height: var(--slider-track-height); transform: translateY(-50%);
-  border-radius: var(--slider-track-radius); background: var(--outline-variant);
+  border-radius: var(--slider-track-radius); background: var(--outline-medium);
 }
 .ds-slider__fill { display: block; height: 100%; border-radius: var(--slider-track-radius); background: var(--outline); }
 .ds-slider__input {
