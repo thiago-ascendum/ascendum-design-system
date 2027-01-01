@@ -1217,7 +1217,7 @@
     ]
   },
   {
-    "description": "Full-bleed section with four layouts: Text Left, Text Right, Text Only and Media Only. Use it for the main moments of a page, alternating the Context mode between Default and Inverted.",
+    "description": "Choose Text Left, Text Right, Text Only or Media Only. Use Standard (320 px) or Large (360 px) media. Large replaces Showcase. For inverted surfaces switch Context mode.",
     "name": "Section / Full Width",
     "page": "Section / Full Width",
     "properties": [
@@ -1230,14 +1230,25 @@
           "Media Only"
         ],
         "type": "VARIANT"
+      },
+      {
+        "name": "Media size",
+        "options": [
+          "Standard",
+          "Large"
+        ],
+        "type": "VARIANT"
       }
     ],
-    "variantCount": 4,
+    "variantCount": 7,
     "variants": [
-      "Layout=Media Only",
-      "Layout=Text Left",
-      "Layout=Text Only",
-      "Layout=Text Right"
+      "Layout=Media Only, Media size=Large",
+      "Layout=Media Only, Media size=Standard",
+      "Layout=Text Left, Media size=Large",
+      "Layout=Text Left, Media size=Standard",
+      "Layout=Text Only, Media size=Standard",
+      "Layout=Text Right, Media size=Large",
+      "Layout=Text Right, Media size=Standard"
     ]
   },
   {
@@ -1318,26 +1329,6 @@
     "variants": [
       "Size=H1",
       "Size=H2"
-    ]
-  },
-  {
-    "description": "Text beside an image or video. Use it to explain one idea with a visual. MediaLeft swaps the order, so do not drag layers to do it. The media slot is a dashed placeholder; replace its fill with an image on the instance.",
-    "name": "Section / Showcase",
-    "page": "Section / Showcase",
-    "properties": [
-      {
-        "name": "MediaLeft",
-        "options": [
-          "False",
-          "True"
-        ],
-        "type": "VARIANT"
-      }
-    ],
-    "variantCount": 2,
-    "variants": [
-      "MediaLeft=False",
-      "MediaLeft=True"
     ]
   },
   {

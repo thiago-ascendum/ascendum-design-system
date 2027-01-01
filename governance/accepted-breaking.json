@@ -12,7 +12,7 @@
     "property removed: Section / Full Width.Variant",
     "property removed: Section / Header.Variant",
     "property removed: Section / Quote.Variant",
-    "property removed: Section / Showcase.Variant",
+    "component removed: Section / Showcase",
     "property removed: Stat Card.Accent",
     "text style removed: Body/Large Bold",
     "text style removed: UI/Eyebrow",

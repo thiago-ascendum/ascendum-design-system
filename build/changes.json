@@ -20,8 +20,9 @@
    "Person Card (3 variants)",
    "Stat Card (1 variants)"
   ],
-  "descriptionsChanged": 45,
+  "descriptionsChanged": 44,
   "removed": [
+   "Section / Showcase",
    "Stat Card"
   ],
   "renamed": [
@@ -472,7 +473,7 @@
     ]
    },
    {
-    "after": 4,
+    "after": 7,
     "before": 8,
     "component": "Section / Full Width",
     "gone": [
@@ -486,10 +487,13 @@
      "Layout=Text Right, Variant=Inverted"
     ],
     "new": [
-     "Layout=Media Only",
-     "Layout=Text Left",
-     "Layout=Text Only",
-     "Layout=Text Right"
+     "Layout=Media Only, Media size=Large",
+     "Layout=Media Only, Media size=Standard",
+     "Layout=Text Left, Media size=Large",
+     "Layout=Text Left, Media size=Standard",
+     "Layout=Text Only, Media size=Standard",
+     "Layout=Text Right, Media size=Large",
+     "Layout=Text Right, Media size=Standard"
     ]
    },
    {
@@ -532,21 +536,6 @@
     "new": [
      "Size=H1",
      "Size=H2"
-    ]
-   },
-   {
-    "after": 2,
-    "before": 4,
-    "component": "Section / Showcase",
-    "gone": [
-     "Variant=Default, MediaLeft=False",
-     "Variant=Default, MediaLeft=True",
-     "Variant=Inverted, MediaLeft=False",
-     "Variant=Inverted, MediaLeft=True"
-    ],
-    "new": [
-     "MediaLeft=False",
-     "MediaLeft=True"
     ]
    },
    {
@@ -660,7 +649,7 @@
     ]
    }
   ],
-  "variantsAfter": 325,
+  "variantsAfter": 326,
   "variantsBefore": 243
  },
  "from": "2026-11-25T22:35:13.816Z",
@@ -686,12 +675,12 @@
   ]
  },
  "summary": {
-  "added": 106,
+  "added": 108,
   "components": [
    47,
-   55
+   54
   ],
-  "componentsWithNewVariants": 35,
+  "componentsWithNewVariants": 34,
   "removed": 32,
   "renamed": 51,
   "styles": [
@@ -701,14 +690,14 @@
   "valueChanges": 51,
   "variables": [
    254,
-   328
+   330
   ],
   "variants": [
    243,
-   325
+   326
   ]
  },
- "to": "2027-01-01T16:19:35.332Z",
+ "to": "2027-01-01T16:29:48.870Z",
  "variables": {
   "added": [
    [
@@ -800,6 +789,16 @@
     "Component",
     "component/content-card/media-height",
     "Desktop: 225; Mobile: 148"
+   ],
+   [
+    "Component",
+    "component/full-width/media-large",
+    "Desktop: 360; Mobile: 360"
+   ],
+   [
+    "Component",
+    "component/full-width/media-standard",
+    "Desktop: 320; Mobile: 320"
    ],
    [
     "Component",

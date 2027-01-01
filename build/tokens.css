@@ -1,4 +1,4 @@
-/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439500570432723113 "2.3 · Validation spacing". Do not edit by hand. */
+/* Generated from the design system snapshot 5lhRMZkLHZijqgdigjk3J1, Figma version 2439514533338256899 "2.4 · Full Width media sizes". Do not edit by hand. */
 :root, [data-theme="light"] {
   --accent-blue: #89cff0;
   --accent-blue-soft: #cae6f3;
@@ -233,6 +233,8 @@
   --empty-padding-h: 24px;
   --empty-padding-v: 44px;
   --form-field-gap: 8px;
+  --full-width-media-large: 360px;
+  --full-width-media-standard: 320px;
   --group-card-body-gap-h: 12px;
   --group-card-body-gap-v: 8px;
   --group-card-gap: 20px;
