@@ -4,33 +4,33 @@
   "reader": "Figma Plugin API",
   "sourceFile": "Ascendum Design System - Thiago",
   "sourceSha256": "5lhRMZkLHZijqgdigjk3J1",
-  "generatedAt": "2027-01-01T17:34:14.063Z",
-  "nodes": 34642,
+  "generatedAt": "2027-01-01T17:50:31.381Z",
+  "nodes": 34582,
   "pages": 86,
   "fileKey": "5lhRMZkLHZijqgdigjk3J1",
   "figmaVersion": {
-   "id": "2439541575538958772",
-   "title": "4.2 · Footer contrast",
-   "savedAt": "2027-01-01T17:34:14.062Z",
+   "id": "2439525963341246860",
+   "title": "4.3 · Section title gradients",
+   "savedAt": "2027-01-01T17:50:31.380Z",
    "status": "saved"
   },
-  "aliasCount": 178,
+  "aliasCount": 202,
   "gate": "OPEN",
   "summary": {
    "block-pass": 6,
-   "warn-pass": 10,
-   "warn-fail": 2,
+   "warn-pass": 9,
+   "warn-fail": 3,
    "decision": 4
   },
   "totals": {
-   "tokens": 334,
+   "tokens": 349,
    "collections": 6,
    "componentSets": 41,
    "variants": 322,
    "icons": 211,
    "textStyles": 21,
    "textLayers": 13059,
-   "paints": 23543,
+   "paints": 23483,
    "fonts": {
     "Barlow": 12651,
     "Inter": 408
@@ -52,7 +52,7 @@
    "modes": [
     "Value"
    ],
-   "tokens": 76,
+   "tokens": 79,
    "published": false
   },
   {
@@ -61,7 +61,7 @@
     "Light",
     "Dark"
    ],
-   "tokens": 54,
+   "tokens": 62,
    "published": true
   },
   {
@@ -79,7 +79,7 @@
     "Default",
     "Inverted"
    ],
-   "tokens": 16,
+   "tokens": 20,
    "published": true
   },
   {
@@ -202,7 +202,7 @@
    "level": "warn",
    "title": "Every colour is bound to a token or a style",
    "count": 0,
-   "summary": "0 of 23543 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
+   "summary": "0 of 23483 visible solid paints are typed in by hand. 0 of them use 0 colours that exist in no token.",
    "evidence": [
     "split: ",
     "where: ",
@@ -221,7 +221,7 @@
    "level": "warn",
    "title": "Tokens outside Figma component bindings",
    "count": 59,
-   "summary": "59 of 334 tokens have no binding in the component scope. 0 lack a reference across the file, code and Storybook. Each token is listed once, with code references first. Alias chains are included.",
+   "summary": "59 of 349 tokens have no binding in the component scope. 0 lack a reference across the file, code and Storybook. Each token is listed once, with code references first. Alias chains are included.",
    "evidence": [
     "Colour reference (39): accent/blue, accent/purple, accent/red, accent/stone, brand/grey, error, error/10, error/50, error/60, error/70, error/98, info, info/10, info/30, info/50, info/60, info/70, info/90, info/98, on-error, on-info, on-info-container, on-success, on-warning, on-warning-container, success, success/10, success/50, success/60, success/70, success/98, warning, warning/10, warning/30, warning/50, warning/60, warning/70, warning/90, warning/98",
     "Component code (5): component/empty/max-width, ctx/inverse-on-surface, ctx/logo, ctx/logo-glyph, size/icon-md",
@@ -335,17 +335,17 @@
    "id": "token-without-code-name",
    "level": "warn",
    "title": "Every token names its code equivalent",
-   "count": 0,
-   "summary": "The file says 'every variable carries a code syntax entry'. 0 of 334 do not.",
+   "count": 15,
+   "summary": "The file says 'every variable carries a code syntax entry'. 15 of 349 do not.",
    "evidence": [
-    ""
+    "ctx/heading-stop-1, ctx/heading-stop-2, ctx/heading-stop-3, ctx/heading-stop-4, gradient-stop/heading-stop-2, gradient-stop/heading-stop-3, gradient-stop/heading-stop-4, heading-stop-1, heading-stop-2, heading-stop-3, heading-stop-4, inverse-heading-stop-1, inverse-heading-stop-2, inverse-heading-stop-3, inverse-heading-stop-4"
    ],
    "gary": [
     2
    ],
    "fix": "Generate the code name from the token name in the export step.",
    "kind": "A",
-   "pass": true
+   "pass": false
   },
   {
    "id": "component-without-description",
@@ -3855,12 +3855,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10778,
-   "productLayers": 986,
+   "layers": 10718,
+   "productLayers": 982,
    "components": [
     [
      "(documentation, not a component)",
-     9792
+     9736
     ],
     [
      "Button",
@@ -3907,11 +3907,11 @@
      26
     ],
     [
-     "Avatar",
+     "File Uploader",
      24
     ],
     [
-     "File Uploader",
+     "Avatar",
      24
     ],
     [
@@ -3923,11 +3923,11 @@
      23
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
@@ -3947,7 +3947,7 @@
      15
     ],
     [
-     "Person Card",
+     "Navigation Bar",
      14
     ],
     [
@@ -3955,7 +3955,7 @@
      14
     ],
     [
-     "Navigation Bar",
+     "Person Card",
      14
     ],
     [
@@ -3995,20 +3995,12 @@
      10
     ],
     [
-     "Section / Header",
-     9
-    ],
-    [
      "Empty State",
      8
     ],
     [
      "Modal",
      8
-    ],
-    [
-     "Section / Let's Connect",
-     7
     ],
     [
      "Code Block",
@@ -4019,15 +4011,23 @@
      6
     ],
     [
+     "Section / Let's Connect",
+     6
+    ],
+    [
+     "Section / Header",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
+    ],
+    [
      "Inline Edit",
      6
     ],
     [
      "Drawer",
-     6
-    ],
-    [
-     "Section / Quote",
      6
     ],
     [
@@ -4043,7 +4043,7 @@
      3
     ],
     [
-     "Progress Bar",
+     "Logo Strip",
      2
     ],
     [
@@ -4051,7 +4051,7 @@
      2
     ],
     [
-     "Logo Strip",
+     "Progress Bar",
      2
     ],
     [
@@ -4062,7 +4062,7 @@
    "pages": [
     [
      "🗂️ 10 · Templates & Presentation Layouts",
-     1000
+     964
     ],
     [
      "Design Review — Presentation",
@@ -4127,12 +4127,12 @@
     "primary",
     "surface"
    ],
-   "layers": 10495,
-   "productLayers": 942,
+   "layers": 10435,
+   "productLayers": 938,
    "components": [
     [
      "(documentation, not a component)",
-     9553
+     9497
     ],
     [
      "Button",
@@ -4191,11 +4191,11 @@
      23
     ],
     [
-     "Table Row",
+     "Table",
      21
     ],
     [
-     "Table",
+     "Table Row",
      21
     ],
     [
@@ -4215,11 +4215,11 @@
      15
     ],
     [
-     "Filter Bar",
+     "Navigation Bar",
      14
     ],
     [
-     "Navigation Bar",
+     "Filter Bar",
      14
     ],
     [
@@ -4243,11 +4243,11 @@
      12
     ],
     [
-     "Person Card",
+     "Footer",
      11
     ],
     [
-     "Footer",
+     "Person Card",
      11
     ],
     [
@@ -4259,20 +4259,12 @@
      10
     ],
     [
-     "Section / Header",
-     9
-    ],
-    [
      "Empty State",
      8
     ],
     [
      "Modal",
      8
-    ],
-    [
-     "Section / Let's Connect",
-     7
     ],
     [
      "Team Card",
@@ -4287,15 +4279,23 @@
      6
     ],
     [
+     "Section / Let's Connect",
+     6
+    ],
+    [
+     "Section / Header",
+     6
+    ],
+    [
+     "Section / Quote",
+     6
+    ],
+    [
      "Inline Edit",
      6
     ],
     [
      "Drawer",
-     6
-    ],
-    [
-     "Section / Quote",
      6
     ],
     [
@@ -4311,7 +4311,7 @@
      3
     ],
     [
-     "Progress Bar",
+     "Logo Strip",
      2
     ],
     [
@@ -4319,7 +4319,7 @@
      2
     ],
     [
-     "Logo Strip",
+     "Progress Bar",
      2
     ],
     [
@@ -4330,7 +4330,7 @@
    "pages": [
     [
      "🗂️ 10 · Templates & Presentation Layouts",
-     988
+     952
     ],
     [
      "Design Review — Presentation",
@@ -4475,10 +4475,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -4564,6 +4560,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -4736,11 +4736,45 @@
     "Value": "#DE4B54"
    },
    "direct": 0,
-   "aliases": [],
-   "layers": 0,
-   "productLayers": 0,
-   "components": [],
-   "pages": []
+   "aliases": [
+    "ctx/heading-stop-1",
+    "heading-stop-1",
+    "inverse-heading-stop-1"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
   },
   "gradient-stop/team-2 · Primitives": {
    "name": "gradient-stop/team-2",
@@ -4751,11 +4785,45 @@
     "Value": "#CA86FF"
    },
    "direct": 0,
-   "aliases": [],
-   "layers": 0,
-   "productLayers": 0,
-   "components": [],
-   "pages": []
+   "aliases": [
+    "ctx/heading-stop-2",
+    "heading-stop-2",
+    "inverse-heading-stop-2"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
   },
   "gradient-stop/team-3 · Primitives": {
    "name": "gradient-stop/team-3",
@@ -4766,11 +4834,45 @@
     "Value": "#89CFF0"
    },
    "direct": 0,
-   "aliases": [],
-   "layers": 0,
-   "productLayers": 0,
-   "components": [],
-   "pages": []
+   "aliases": [
+    "ctx/heading-stop-3",
+    "heading-stop-3",
+    "inverse-heading-stop-3"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
   },
   "gradient-stop/team-4 · Primitives": {
    "name": "gradient-stop/team-4",
@@ -4781,11 +4883,45 @@
     "Value": "#BBB5B1"
    },
    "direct": 0,
-   "aliases": [],
-   "layers": 0,
-   "productLayers": 0,
-   "components": [],
-   "pages": []
+   "aliases": [
+    "ctx/heading-stop-4",
+    "heading-stop-4",
+    "inverse-heading-stop-4"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
   },
   "gradient-stop/digital-end · Primitives": {
    "name": "gradient-stop/digital-end",
@@ -5025,6 +5161,10 @@
      6
     ],
     [
+     "Overview Card",
+     6
+    ],
+    [
      "Checkbox",
      6
     ],
@@ -5037,15 +5177,11 @@
      6
     ],
     [
-     "Overview Card",
-     6
-    ],
-    [
-     "Jira Annotation",
+     "Slider",
      5
     ],
     [
-     "Slider",
+     "Jira Annotation",
      5
     ],
     [
@@ -5065,11 +5201,15 @@
      3
     ],
     [
-     "Radio",
+     "Key Stakeholders Card",
      2
     ],
     [
      "Toggle",
+     2
+    ],
+    [
+     "Radio",
      2
     ],
     [
@@ -5085,10 +5225,6 @@
      2
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
      "Divider",
      2
     ],
@@ -5101,11 +5237,11 @@
      2
     ],
     [
-     ".Avatar / Portrait slot",
+     "Team Card",
      1
     ],
     [
-     "Team Card",
+     ".Avatar / Portrait slot",
      1
     ],
     [
@@ -5290,15 +5426,15 @@
      11
     ],
     [
-     "Search Bar",
-     10
-    ],
-    [
      "Radio",
      10
     ],
     [
      "Toggle",
+     10
+    ],
+    [
+     "Search Bar",
      10
     ],
     [
@@ -5346,14 +5482,6 @@
      4
     ],
     [
-     "Combobox",
-     4
-    ],
-    [
-     "Select",
-     4
-    ],
-    [
      "Menu Item",
      4
     ],
@@ -5362,16 +5490,20 @@
      4
     ],
     [
-     "Toast",
-     3
+     "Combobox",
+     4
+    ],
+    [
+     "Select",
+     4
     ],
     [
      "Content Card",
      3
     ],
     [
-     "Filter Bar",
-     2
+     "Toast",
+     3
     ],
     [
      "Key Stakeholders Card",
@@ -5394,12 +5526,8 @@
      2
     ],
     [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
-     1
+     "Filter Bar",
+     2
     ],
     [
      "Stat Card",
@@ -5415,6 +5543,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -5479,15 +5615,15 @@
      25
     ],
     [
-     "Overview Card",
-     6
-    ],
-    [
      "Section / Full Width",
      6
     ],
     [
      "Logo Strip",
+     6
+    ],
+    [
+     "Overview Card",
      6
     ],
     [
@@ -5503,10 +5639,6 @@
      3
     ],
     [
-     "Key Stakeholders Card",
-     2
-    ],
-    [
      "Divider",
      2
     ],
@@ -5519,8 +5651,8 @@
      2
     ],
     [
-     "Team Card",
-     1
+     "Key Stakeholders Card",
+     2
     ],
     [
      "Code Block",
@@ -5544,6 +5676,10 @@
     ],
     [
      "Side Navigation",
+     1
+    ],
+    [
+     "Team Card",
      1
     ]
    ],
@@ -5569,11 +5705,11 @@
      30
     ],
     [
-     "Group Cards",
+     "Design Review — Proposals",
      21
     ],
     [
-     "Design Review — Proposals",
+     "Group Cards",
      21
     ],
     [
@@ -5718,11 +5854,11 @@
      6
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -5752,15 +5888,15 @@
      3
     ],
     [
+     "Page rhythm",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
-     2
-    ],
-    [
-     "Page rhythm",
      2
     ]
    ]
@@ -5795,11 +5931,11 @@
      8
     ],
     [
-     "Skeleton",
+     "Table",
      7
     ],
     [
-     "Table",
+     "Skeleton",
      7
     ],
     [
@@ -5811,6 +5947,10 @@
      6
     ],
     [
+     "Slider",
+     5
+    ],
+    [
      "Accordion Item",
      5
     ],
@@ -5820,10 +5960,6 @@
     ],
     [
      "Table Row",
-     5
-    ],
-    [
-     "Slider",
      5
     ],
     [
@@ -5839,19 +5975,15 @@
      3
     ],
     [
-     "Button",
-     2
-    ],
-    [
      "Key Stakeholders Card",
      2
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
@@ -5872,6 +6004,10 @@
     ],
     [
      "Content Card",
+     2
+    ],
+    [
+     "Button",
      2
     ],
     [
@@ -5983,11 +6119,11 @@
      5
     ],
     [
-     "Radio",
+     "Toggle",
      2
     ],
     [
-     "Toggle",
+     "Radio",
      2
     ],
     [
@@ -6005,6 +6141,14 @@
     [
      "Select",
      2
+    ],
+    [
+     "Inline Edit",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
     ],
     [
      ".Avatar / Portrait slot",
@@ -6025,14 +6169,6 @@
     [
      "Table Row",
      1
-    ],
-    [
-     "Inline Edit",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
     ]
    ],
    "pages": [
@@ -6045,11 +6181,11 @@
      13
     ],
     [
-     "Checkbox",
+     "Input",
      12
     ],
     [
-     "Input",
+     "Checkbox",
      12
     ],
     [
@@ -6179,10 +6315,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -6268,6 +6400,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -7094,10 +7230,6 @@
      2
     ],
     [
-     "Overview Card",
-     1
-    ],
-    [
      "Avatar",
      1
     ],
@@ -7183,6 +7315,10 @@
     ],
     [
      "Filter Bar",
+     1
+    ],
+    [
+     "Overview Card",
      1
     ]
    ],
@@ -7356,10 +7492,6 @@
      4
     ],
     [
-     "Toast",
-     3
-    ],
-    [
      "Section / Columns",
      3
     ],
@@ -7368,8 +7500,8 @@
      3
     ],
     [
-     "Tab",
-     2
+     "Toast",
+     3
     ],
     [
      "Footer",
@@ -7384,20 +7516,8 @@
      2
     ],
     [
-     "Code Block",
-     1
-    ],
-    [
-     "Side Nav Item",
-     1
-    ],
-    [
-     "Side Navigation",
-     1
-    ],
-    [
-     "Cookie Banner",
-     1
+     "Tab",
+     2
     ],
     [
      "Key Stakeholders Card",
@@ -7413,6 +7533,22 @@
     ],
     [
      "Logo Strip",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Side Nav Item",
+     1
+    ],
+    [
+     "Side Navigation",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -7446,7 +7582,7 @@
      18
     ],
     [
-     "Tooltip",
+     "Section / Header",
      17
     ]
    ]
@@ -7465,12 +7601,12 @@
     "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
-   "layers": 7658,
-   "productLayers": 508,
+   "layers": 7598,
+   "productLayers": 504,
    "components": [
     [
      "(documentation, not a component)",
-     7150
+     7094
     ],
     [
      "Button",
@@ -7573,10 +7709,6 @@
      6
     ],
     [
-     "Section / Header",
-     6
-    ],
-    [
      ".Slider / In use demo",
      6
     ],
@@ -7586,10 +7718,6 @@
     ],
     [
      "Section / Full Width",
-     5
-    ],
-    [
-     "Section / Let's Connect",
      5
     ],
     [
@@ -7613,11 +7741,19 @@
      4
     ],
     [
+     "Section / Let's Connect",
+     4
+    ],
+    [
      "Inline Edit",
      4
     ],
     [
      "Key Stakeholders Card",
+     3
+    ],
+    [
+     "Section / Header",
      3
     ],
     [
@@ -7648,7 +7784,7 @@
    "pages": [
     [
      "🗂️ 10 · Templates & Presentation Layouts",
-     781
+     745
     ],
     [
      "Design Review — Presentation",
@@ -7965,12 +8101,12 @@
     "ctx/inverse-on-surface",
     "ctx/on-surface"
    ],
-   "layers": 1670,
-   "productLayers": 208,
+   "layers": 1610,
+   "productLayers": 204,
    "components": [
     [
      "(documentation, not a component)",
-     1462
+     1406
     ],
     [
      "Button",
@@ -7985,7 +8121,7 @@
      17
     ],
     [
-     "Navigation Bar",
+     "Toast",
      10
     ],
     [
@@ -7993,7 +8129,7 @@
      10
     ],
     [
-     "Toast",
+     "Navigation Bar",
      10
     ],
     [
@@ -8013,28 +8149,16 @@
      7
     ],
     [
-     "Team Card",
+     "Combobox",
      6
     ],
     [
-     "Section / Header",
+     "Team Card",
      6
     ],
     [
      "Filter Bar",
      6
-    ],
-    [
-     "Combobox",
-     6
-    ],
-    [
-     "Section / Full Width",
-     5
-    ],
-    [
-     "Section / Let's Connect",
-     5
     ],
     [
      "Toggle",
@@ -8045,7 +8169,15 @@
      5
     ],
     [
+     "Section / Full Width",
+     5
+    ],
+    [
      "Section / Quote",
+     4
+    ],
+    [
+     "Section / Let's Connect",
      4
     ],
     [
@@ -8065,6 +8197,10 @@
      3
     ],
     [
+     "Section / Header",
+     3
+    ],
+    [
      "Tab",
      2
     ],
@@ -8080,7 +8216,7 @@
    "pages": [
     [
      "🗂️ 10 · Templates & Presentation Layouts",
-     390
+     354
     ],
     [
      "Button",
@@ -8107,7 +8243,7 @@
      59
     ],
     [
-     "Page rhythm",
+     "Navigation Bar",
      58
     ]
    ]
@@ -8417,11 +8553,11 @@
      6
     ],
     [
-     "Key Stakeholders Card",
+     "Section / Quote",
      2
     ],
     [
-     "Section / Quote",
+     "Key Stakeholders Card",
      2
     ],
     [
@@ -8451,15 +8587,15 @@
      3
     ],
     [
+     "Page rhythm",
+     2
+    ],
+    [
      "Radius & Elevation",
      2
     ],
     [
      "🧪 06 · Components: Molecules",
-     2
-    ],
-    [
-     "Page rhythm",
      2
     ]
    ]
@@ -9584,11 +9720,11 @@
    ],
    "pages": [
     [
-     "Colour",
+     "Figma to Code",
      13
     ],
     [
-     "Figma to Code",
+     "Colour",
      13
     ],
     [
@@ -14799,11 +14935,11 @@
    ],
    "pages": [
     [
-     "Overview",
+     "Annotation",
      15
     ],
     [
-     "Annotation",
+     "Overview",
      15
     ]
    ]
@@ -15464,15 +15600,15 @@
      11
     ],
     [
-     "Search Bar",
-     10
-    ],
-    [
      "Radio",
      10
     ],
     [
      "Toggle",
+     10
+    ],
+    [
+     "Search Bar",
      10
     ],
     [
@@ -15520,14 +15656,6 @@
      4
     ],
     [
-     "Combobox",
-     4
-    ],
-    [
-     "Select",
-     4
-    ],
-    [
      "Menu Item",
      4
     ],
@@ -15536,16 +15664,20 @@
      4
     ],
     [
-     "Toast",
-     3
+     "Combobox",
+     4
+    ],
+    [
+     "Select",
+     4
     ],
     [
      "Content Card",
      3
     ],
     [
-     "Filter Bar",
-     2
+     "Toast",
+     3
     ],
     [
      "Key Stakeholders Card",
@@ -15568,12 +15700,8 @@
      2
     ],
     [
-     "Code Block",
-     1
-    ],
-    [
-     "Cookie Banner",
-     1
+     "Filter Bar",
+     2
     ],
     [
      "Stat Card",
@@ -15589,6 +15717,14 @@
     ],
     [
      "Location Card",
+     1
+    ],
+    [
+     "Code Block",
+     1
+    ],
+    [
+     "Cookie Banner",
      1
     ]
    ],
@@ -17465,14 +17601,14 @@
     "Default": "on-surface",
     "Inverted": "inverse-on-surface"
    },
-   "direct": 1299,
+   "direct": 1239,
    "aliases": [],
-   "layers": 1299,
-   "productLayers": 143,
+   "layers": 1239,
+   "productLayers": 139,
    "components": [
     [
      "(documentation, not a component)",
-     1156
+     1100
     ],
     [
      "Button",
@@ -17503,10 +17639,6 @@
      6
     ],
     [
-     "Section / Header",
-     6
-    ],
-    [
      "Filter Bar",
      6
     ],
@@ -17515,11 +17647,11 @@
      5
     ],
     [
-     "Section / Let's Connect",
-     5
+     "Section / Quote",
+     4
     ],
     [
-     "Section / Quote",
+     "Section / Let's Connect",
      4
     ],
     [
@@ -17539,6 +17671,10 @@
      3
     ],
     [
+     "Section / Header",
+     3
+    ],
+    [
      "Logo Strip",
      1
     ]
@@ -17546,7 +17682,7 @@
    "pages": [
     [
      "🗂️ 10 · Templates & Presentation Layouts",
-     386
+     350
     ],
     [
      "Button",
@@ -17565,16 +17701,16 @@
      63
     ],
     [
-     "Page rhythm",
-     58
-    ],
-    [
      "Navigation Bar",
      58
     ],
     [
      "Section / Columns",
      57
+    ],
+    [
+     "Design Review — Presentation",
+     55
     ]
    ]
   },
@@ -19588,6 +19724,10 @@
      12
     ],
     [
+     "Select",
+     10
+    ],
+    [
      "Radio",
      10
     ],
@@ -19600,10 +19740,6 @@
      10
     ],
     [
-     "Select",
-     10
-    ],
-    [
      "Footer",
      9
     ],
@@ -19612,11 +19748,11 @@
      9
     ],
     [
-     "Avatar",
+     "File Uploader",
      8
     ],
     [
-     "File Uploader",
+     "Avatar",
      8
     ],
     [
@@ -19624,7 +19760,11 @@
      7
     ],
     [
-     "Navigation Bar",
+     ".Slider / In use demo",
+     6
+    ],
+    [
+     "Combobox",
      6
     ],
     [
@@ -19636,23 +19776,19 @@
      6
     ],
     [
-     ".Slider / In use demo",
+     "Navigation Bar",
      6
-    ],
-    [
-     "Combobox",
-     6
-    ],
-    [
-     "Side Nav Item",
-     5
     ],
     [
      "Team Card",
      5
     ],
     [
-     "Side Navigation",
+     "Side Nav Item",
+     5
+    ],
+    [
+     "Breadcrumb Item",
      4
     ],
     [
@@ -19660,24 +19796,16 @@
      4
     ],
     [
-     "Breadcrumb Item",
+     "Side Navigation",
      4
-    ],
-    [
-     "Toast",
-     3
     ],
     [
      "Filter Bar",
      3
     ],
     [
-     "Empty State",
-     2
-    ],
-    [
-     "Modal",
-     2
+     "Toast",
+     3
     ],
     [
      "Key Stakeholders Card",
@@ -19693,6 +19821,14 @@
     ],
     [
      "Location Card",
+     2
+    ],
+    [
+     "Empty State",
+     2
+    ],
+    [
+     "Modal",
      2
     ],
     [
@@ -21357,6 +21493,721 @@
     [
      "Design Review — Proposals",
      1
+    ]
+   ]
+  },
+  "heading-stop-1 · Semantic": {
+   "name": "heading-stop-1",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--heading-stop-1",
+   "values": {
+    "Light": "gradient-stop/team-1",
+    "Dark": "gradient-stop/team-1"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-1"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "inverse-heading-stop-1 · Semantic": {
+   "name": "inverse-heading-stop-1",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-heading-stop-1",
+   "values": {
+    "Light": "gradient-stop/team-1",
+    "Dark": "gradient-stop/team-1"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-1"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "ctx/heading-stop-1 · Context": {
+   "name": "ctx/heading-stop-1",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-heading-stop-1",
+   "values": {
+    "Default": "heading-stop-1",
+    "Inverted": "inverse-heading-stop-1"
+   },
+   "direct": 60,
+   "aliases": [],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "gradient-stop/heading-stop-2 · Primitives": {
+   "name": "gradient-stop/heading-stop-2",
+   "collection": "Primitives",
+   "type": "COLOR",
+   "code": "--gradient-stop-heading-stop-2",
+   "values": {
+    "Value": "#A044D1"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-2",
+    "heading-stop-2",
+    "inverse-heading-stop-2"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "heading-stop-2 · Semantic": {
+   "name": "heading-stop-2",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--heading-stop-2",
+   "values": {
+    "Light": "gradient-stop/heading-stop-2",
+    "Dark": "gradient-stop/team-2"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-2"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "inverse-heading-stop-2 · Semantic": {
+   "name": "inverse-heading-stop-2",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-heading-stop-2",
+   "values": {
+    "Light": "gradient-stop/team-2",
+    "Dark": "gradient-stop/heading-stop-2"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-2"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "ctx/heading-stop-2 · Context": {
+   "name": "ctx/heading-stop-2",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-heading-stop-2",
+   "values": {
+    "Default": "heading-stop-2",
+    "Inverted": "inverse-heading-stop-2"
+   },
+   "direct": 60,
+   "aliases": [],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "gradient-stop/heading-stop-3 · Primitives": {
+   "name": "gradient-stop/heading-stop-3",
+   "collection": "Primitives",
+   "type": "COLOR",
+   "code": "--gradient-stop-heading-stop-3",
+   "values": {
+    "Value": "#147C9F"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-3",
+    "heading-stop-3",
+    "inverse-heading-stop-3"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "heading-stop-3 · Semantic": {
+   "name": "heading-stop-3",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--heading-stop-3",
+   "values": {
+    "Light": "gradient-stop/heading-stop-3",
+    "Dark": "gradient-stop/team-3"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-3"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "inverse-heading-stop-3 · Semantic": {
+   "name": "inverse-heading-stop-3",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-heading-stop-3",
+   "values": {
+    "Light": "gradient-stop/team-3",
+    "Dark": "gradient-stop/heading-stop-3"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-3"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "ctx/heading-stop-3 · Context": {
+   "name": "ctx/heading-stop-3",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-heading-stop-3",
+   "values": {
+    "Default": "heading-stop-3",
+    "Inverted": "inverse-heading-stop-3"
+   },
+   "direct": 60,
+   "aliases": [],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "gradient-stop/heading-stop-4 · Primitives": {
+   "name": "gradient-stop/heading-stop-4",
+   "collection": "Primitives",
+   "type": "COLOR",
+   "code": "--gradient-stop-heading-stop-4",
+   "values": {
+    "Value": "#827670"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-4",
+    "heading-stop-4",
+    "inverse-heading-stop-4"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "heading-stop-4 · Semantic": {
+   "name": "heading-stop-4",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--heading-stop-4",
+   "values": {
+    "Light": "gradient-stop/heading-stop-4",
+    "Dark": "gradient-stop/team-4"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-4"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "inverse-heading-stop-4 · Semantic": {
+   "name": "inverse-heading-stop-4",
+   "collection": "Semantic",
+   "type": "COLOR",
+   "code": "--inverse-heading-stop-4",
+   "values": {
+    "Light": "gradient-stop/team-4",
+    "Dark": "gradient-stop/heading-stop-4"
+   },
+   "direct": 0,
+   "aliases": [
+    "ctx/heading-stop-4"
+   ],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
+    ]
+   ]
+  },
+  "ctx/heading-stop-4 · Context": {
+   "name": "ctx/heading-stop-4",
+   "collection": "Context",
+   "type": "COLOR",
+   "code": "--ctx-heading-stop-4",
+   "values": {
+    "Default": "heading-stop-4",
+    "Inverted": "inverse-heading-stop-4"
+   },
+   "direct": 60,
+   "aliases": [],
+   "layers": 60,
+   "productLayers": 4,
+   "components": [
+    [
+     "(documentation, not a component)",
+     56
+    ],
+    [
+     "Section / Header",
+     3
+    ],
+    [
+     "Section / Let's Connect",
+     1
+    ]
+   ],
+   "pages": [
+    [
+     "🗂️ 10 · Templates & Presentation Layouts",
+     36
+    ],
+    [
+     "Section / Header",
+     15
+    ],
+    [
+     "Section / Let's Connect",
+     5
+    ],
+    [
+     "Page rhythm",
+     4
     ]
    ]
   }

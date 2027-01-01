@@ -27,9 +27,9 @@
   "modesAdded": 0,
   "toReview": 32,
   "toReviewNeedingDecision": 1,
-  "variablesCreated": 112,
+  "variablesCreated": 127,
   "variablesRenamed": 51,
-  "variablesUpdated": 251
+  "variablesUpdated": 266
  },
  "variables": {
   "create": [
@@ -211,6 +211,30 @@
     "collection": "Context",
     "id": "VariableID:1110:13487",
     "name": "ctx/focus",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17476",
+    "name": "ctx/heading-stop-1",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17480",
+    "name": "ctx/heading-stop-2",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17484",
+    "name": "ctx/heading-stop-3",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Context",
+    "id": "VariableID:1427:17488",
+    "name": "ctx/heading-stop-4",
     "type": "COLOR"
    },
    {
@@ -407,6 +431,24 @@
    },
    {
     "collection": "Primitives",
+    "id": "VariableID:1427:17477",
+    "name": "gradient-stop/heading-stop-2",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Primitives",
+    "id": "VariableID:1427:17481",
+    "name": "gradient-stop/heading-stop-3",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Primitives",
+    "id": "VariableID:1427:17485",
+    "name": "gradient-stop/heading-stop-4",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Primitives",
     "id": "VariableID:1110:24744",
     "name": "info/10",
     "type": "COLOR"
@@ -593,8 +635,56 @@
    },
    {
     "collection": "Semantic",
+    "id": "VariableID:1427:17474",
+    "name": "heading-stop-1",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17478",
+    "name": "heading-stop-2",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17482",
+    "name": "heading-stop-3",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17486",
+    "name": "heading-stop-4",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
     "id": "VariableID:1110:29638",
     "name": "info",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17475",
+    "name": "inverse-heading-stop-1",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17479",
+    "name": "inverse-heading-stop-2",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17483",
+    "name": "inverse-heading-stop-3",
+    "type": "COLOR"
+   },
+   {
+    "collection": "Semantic",
+    "id": "VariableID:1427:17487",
+    "name": "inverse-heading-stop-4",
     "type": "COLOR"
    },
    {
@@ -2213,6 +2303,102 @@
     }
    },
    {
+    "codeSyntax": null,
+    "collection": "Context",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 1.",
+    "id": "VariableID:1427:17476",
+    "name": "ctx/heading-stop-1",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "heading-stop-1"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "inverse-heading-stop-1"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Context",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
+    "id": "VariableID:1427:17480",
+    "name": "ctx/heading-stop-2",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "heading-stop-2"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "inverse-heading-stop-2"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Context",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
+    "id": "VariableID:1427:17484",
+    "name": "ctx/heading-stop-3",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "heading-stop-3"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "inverse-heading-stop-3"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Context",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
+    "id": "VariableID:1427:17488",
+    "name": "ctx/heading-stop-4",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Default": {
+      "alias": [
+       "Semantic",
+       "heading-stop-4"
+      ]
+     },
+     "Inverted": {
+      "alias": [
+       "Semantic",
+       "inverse-heading-stop-4"
+      ]
+     }
+    }
+   },
+   {
     "codeSyntax": "var(--ctx-inverse-on-surface)",
     "collection": "Context",
     "description": "Use on the side opposite the current section surface, including the footer legal bar.",
@@ -3407,6 +3593,51 @@
     "name": "gradient-stop/careers-end"
    },
    {
+    "codeSyntax": null,
+    "collection": "Primitives",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
+    "id": "VariableID:1427:17477",
+    "name": "gradient-stop/heading-stop-2",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Value": {
+      "value": "#A044D1"
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Primitives",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
+    "id": "VariableID:1427:17481",
+    "name": "gradient-stop/heading-stop-3",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Value": {
+      "value": "#147C9F"
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Primitives",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
+    "id": "VariableID:1427:17485",
+    "name": "gradient-stop/heading-stop-4",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Value": {
+      "value": "#827670"
+     }
+    }
+   },
+   {
     "codeSyntax": "var(--gradient-stop-process-solutions-end)",
     "collection": "Primitives",
     "id": "VariableID:8:19",
@@ -4078,6 +4309,102 @@
     }
    },
    {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 1.",
+    "id": "VariableID:1427:17474",
+    "name": "heading-stop-1",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-1"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-1"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
+    "id": "VariableID:1427:17478",
+    "name": "heading-stop-2",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-2"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/heading-stop-2"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
+    "id": "VariableID:1427:17482",
+    "name": "heading-stop-3",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-3"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/heading-stop-3"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
+    "id": "VariableID:1427:17486",
+    "name": "heading-stop-4",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-4"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/heading-stop-4"
+      ]
+     }
+    }
+   },
+   {
     "codeSyntax": "var(--info)",
     "collection": "Semantic",
     "description": "Solid information fill: the same strong colour in Light and Dark, with on-info (white) on top. For information text on a surface use on-surface-info.",
@@ -4107,6 +4434,102 @@
     "description": "Background of an information message.",
     "id": "VariableID:9:26",
     "name": "info-container"
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 1.",
+    "id": "VariableID:1427:17475",
+    "name": "inverse-heading-stop-1",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-1"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-1"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 2.",
+    "id": "VariableID:1427:17479",
+    "name": "inverse-heading-stop-2",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/heading-stop-2"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-2"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 3.",
+    "id": "VariableID:1427:17483",
+    "name": "inverse-heading-stop-3",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/heading-stop-3"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-3"
+      ]
+     }
+    }
+   },
+   {
+    "codeSyntax": null,
+    "collection": "Semantic",
+    "description": "Section titles, bold 20 px or larger. Shared diagonal gradient, stop 4.",
+    "id": "VariableID:1427:17487",
+    "name": "inverse-heading-stop-4",
+    "scopes": [
+     "ALL_SCOPES"
+    ],
+    "values": {
+     "Dark": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/heading-stop-4"
+      ]
+     },
+     "Light": {
+      "alias": [
+       "Primitives",
+       "gradient-stop/team-4"
+      ]
+     }
+    }
    },
    {
     "codeSyntax": "var(--inverse-on-primary)",

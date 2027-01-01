@@ -6,7 +6,7 @@ The same log lives in the Figma file on page `02 · Changelog`. Every version ca
 
 - **Atoms** — Updated the ten original components in place. Inputs grow with longer answers. Buttons support loading and icon-only actions. Checkboxes can wrap.
 - **Forms and search** — Form Field exposes the nested input and reserves space for feedback. Shortcuts and tab counts are editable. Hover text has stronger contrast.
-- **Layout and navigation** — The sidebar stays dark. Headings use solid text with a gradient accent. Dialog actions wrap and quote attribution is editable.
+- **Layout and navigation** — The sidebar stays dark. Section titles use a diagonal gradient on the second line, adjusted for light and dark backgrounds. Dialog actions wrap and quote attribution is editable.
 - **Tables** — The selected row keeps a visible marker. Table exposes its title, total and nested rows. Use the Selected switch when focus or hover is also needed.
 - **Footer contrast** The legal bar now contrasts with the links in all four theme and context combinations. The logo and legal text switch with it. Desktop height stays at 96 px.
 - **Side navigation** Side Navigation keeps a dark background in both themes. A thin edge separates the panel from dark pages. The examples now show both page colours.

@@ -1547,9 +1547,13 @@
       "--surface-container",
       "--text-display-size",
       "--text-h2-size",
-      "--text-h5-size"
+      "--text-h5-size",
+      "ctx/heading-stop-1",
+      "ctx/heading-stop-2",
+      "ctx/heading-stop-3",
+      "ctx/heading-stop-4"
     ],
-    "use": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Choose the level for the section hierarchy.",
+    "use": "The second line uses the shared diagonal gradient. Its colours follow the background. Choose the level for the section hierarchy.",
     "variants": 3
   },
   {
@@ -1581,9 +1585,13 @@
       "--surface-container",
       "--text-button-size",
       "--text-h2-size",
-      "--transparent"
+      "--transparent",
+      "ctx/heading-stop-1",
+      "ctx/heading-stop-2",
+      "ctx/heading-stop-3",
+      "ctx/heading-stop-4"
     ],
-    "use": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Use once to close the page with a single action.",
+    "use": "The second line uses the shared diagonal gradient. Its colours follow the background. Use once to close the page with a single action.",
     "variants": 1
   },
   {

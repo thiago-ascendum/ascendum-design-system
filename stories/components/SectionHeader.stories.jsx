@@ -36,3 +36,18 @@ export const OnDark = {
     <div data-context="inverted"><SectionHeader level="h2" /></div>
   ),
 };
+
+export const GradientOnBothSurfaces = {
+  name: 'Gradient on both surfaces',
+  render: (args) => (
+    <div>
+      {['default', 'inverted'].map(context => (
+        <div key={context} data-context={context}>
+          {['h1', 'h2', 'h3'].map(level => (
+            <SectionHeader key={level} {...args} level={level} />
+          ))}
+        </div>
+      ))}
+    </div>
+  ),
+};

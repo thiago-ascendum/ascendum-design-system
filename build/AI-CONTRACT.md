@@ -63,6 +63,10 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--input-padding-v` | component/input/padding-v | 18 |  | Input: top and bottom padding. |
 | `--input-textarea-min` | component/input/textarea-min | 80 |  | Minimum height for a multiline field, from textarea.field-input in components-fields.html. |
 | `--ctx-focus` | ctx/focus | #212121 | #F5F5F5 | Follows the Context mode: focus, or inverse-outline. |
+| `--ctx-heading-stop-1` | ctx/heading-stop-1 | #DE4B54 |  | Section titles, bold 20 px or larger |
+| `--ctx-heading-stop-2` | ctx/heading-stop-2 | #A044D1 | #CA86FF | Section titles, bold 20 px or larger |
+| `--ctx-heading-stop-3` | ctx/heading-stop-3 | #147C9F | #89CFF0 | Section titles, bold 20 px or larger |
+| `--ctx-heading-stop-4` | ctx/heading-stop-4 | #827670 | #BBB5B1 | Section titles, bold 20 px or larger |
 | `--ctx-inverse-on-surface` | ctx/inverse-on-surface | #F5F5F5 | #212121 | Use on the side opposite the current section surface, including the footer legal bar. |
 | `--ctx-inverse-on-surface-variant` | ctx/inverse-on-surface-variant | #C0C0C0 | #6F6F6F | Use on the side opposite the current section surface, including the footer legal bar. |
 | `--ctx-inverse-surface` | ctx/inverse-surface | #212121 | #F5F5F5 | Use on the side opposite the current section surface, including the footer legal bar. |
@@ -132,8 +136,16 @@ Read this file instead of the Figma pages. The pages are documentation for peopl
 | `--error` | error | #B02A32 |  | Solid error fill: the same strong colour in Light and Dark, with on-error (white) on top |
 | `--error-container` | error-container | #FDF1F2 | #3E2324 | Background of an error message. |
 | `--focus` | focus | #212121 | #F5F5F5 | Focus ring on every interactive element. |
+| `--heading-stop-1` | heading-stop-1 | #DE4B54 |  | Section titles, bold 20 px or larger |
+| `--heading-stop-2` | heading-stop-2 | #A044D1 | #CA86FF | Section titles, bold 20 px or larger |
+| `--heading-stop-3` | heading-stop-3 | #147C9F | #89CFF0 | Section titles, bold 20 px or larger |
+| `--heading-stop-4` | heading-stop-4 | #827670 | #BBB5B1 | Section titles, bold 20 px or larger |
 | `--info` | info | #2369AA |  | Solid information fill: the same strong colour in Light and Dark, with on-info (white) on  |
 | `--info-container` | info-container | #F3F8FD | #212F3C | Background of an information message. |
+| `--inverse-heading-stop-1` | inverse-heading-stop-1 | #DE4B54 |  | Section titles, bold 20 px or larger |
+| `--inverse-heading-stop-2` | inverse-heading-stop-2 | #CA86FF | #A044D1 | Section titles, bold 20 px or larger |
+| `--inverse-heading-stop-3` | inverse-heading-stop-3 | #89CFF0 | #147C9F | Section titles, bold 20 px or larger |
+| `--inverse-heading-stop-4` | inverse-heading-stop-4 | #BBB5B1 | #827670 | Section titles, bold 20 px or larger |
 | `--inverse-on-primary` | inverse-on-primary | #212121 | #F5F5F5 | Text and icons on inverse-primary. |
 | `--inverse-on-surface` | inverse-on-surface | #F5F5F5 | #212121 | Text and icons on inverse-surface. |
 | `--inverse-on-surface-variant` | inverse-on-surface-variant | #C0C0C0 | #6F6F6F | Secondary text on inverse-surface. |

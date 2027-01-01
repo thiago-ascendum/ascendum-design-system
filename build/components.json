@@ -1252,7 +1252,7 @@
     ]
   },
   {
-    "description": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Choose the level for the section hierarchy.",
+    "description": "The second line uses the shared diagonal gradient. Its colours follow the background. Choose the level for the section hierarchy.",
     "name": "Section / Header",
     "page": "Section / Header",
     "properties": [
@@ -1282,7 +1282,7 @@
     ]
   },
   {
-    "description": "Solid heading text uses the foreground colour for its context. The gradient is a decorative accent. Use once to close the page with a single action.",
+    "description": "The second line uses the shared diagonal gradient. Its colours follow the background. Use once to close the page with a single action.",
     "name": "Section / Let's Connect",
     "page": "Section / Let's Connect",
     "properties": [

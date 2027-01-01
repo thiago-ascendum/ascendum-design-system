@@ -655,6 +655,7 @@
  "from": "2026-11-25T22:35:13.816Z",
  "styles": {
   "added": [
+   "Gradient/Section heading",
    "Heading/H1",
    "Heading/H5",
    "Heading/H6",
@@ -675,7 +676,7 @@
   ]
  },
  "summary": {
-  "added": 112,
+  "added": 127,
   "components": [
    47,
    54
@@ -685,19 +686,19 @@
   "renamed": 51,
   "styles": [
    27,
-   30
+   31
   ],
   "valueChanges": 51,
   "variables": [
    254,
-   334
+   349
   ],
   "variants": [
    243,
    326
   ]
  },
- "to": "2027-01-01T17:34:14.063Z",
+ "to": "2027-01-01T17:50:31.381Z",
  "variables": {
   "added": [
    [
@@ -849,6 +850,26 @@
     "Context",
     "ctx/focus",
     "Default: focus; Inverted: inverse-outline"
+   ],
+   [
+    "Context",
+    "ctx/heading-stop-1",
+    "Default: heading-stop-1; Inverted: inverse-heading-stop-1"
+   ],
+   [
+    "Context",
+    "ctx/heading-stop-2",
+    "Default: heading-stop-2; Inverted: inverse-heading-stop-2"
+   ],
+   [
+    "Context",
+    "ctx/heading-stop-3",
+    "Default: heading-stop-3; Inverted: inverse-heading-stop-3"
+   ],
+   [
+    "Context",
+    "ctx/heading-stop-4",
+    "Default: heading-stop-4; Inverted: inverse-heading-stop-4"
    ],
    [
     "Context",
@@ -1012,6 +1033,21 @@
    ],
    [
     "Primitives",
+    "gradient-stop/heading-stop-2",
+    "Value: #A044D1"
+   ],
+   [
+    "Primitives",
+    "gradient-stop/heading-stop-3",
+    "Value: #147C9F"
+   ],
+   [
+    "Primitives",
+    "gradient-stop/heading-stop-4",
+    "Value: #827670"
+   ],
+   [
+    "Primitives",
     "info/10",
     "Value: #121D26"
    ],
@@ -1167,8 +1203,48 @@
    ],
    [
     "Semantic",
+    "heading-stop-1",
+    "Dark: gradient-stop/team-1; Light: gradient-stop/team-1"
+   ],
+   [
+    "Semantic",
+    "heading-stop-2",
+    "Dark: gradient-stop/team-2; Light: gradient-stop/heading-stop-2"
+   ],
+   [
+    "Semantic",
+    "heading-stop-3",
+    "Dark: gradient-stop/team-3; Light: gradient-stop/heading-stop-3"
+   ],
+   [
+    "Semantic",
+    "heading-stop-4",
+    "Dark: gradient-stop/team-4; Light: gradient-stop/heading-stop-4"
+   ],
+   [
+    "Semantic",
     "info",
     "Dark: info/40; Light: info/40"
+   ],
+   [
+    "Semantic",
+    "inverse-heading-stop-1",
+    "Dark: gradient-stop/team-1; Light: gradient-stop/team-1"
+   ],
+   [
+    "Semantic",
+    "inverse-heading-stop-2",
+    "Dark: gradient-stop/heading-stop-2; Light: gradient-stop/team-2"
+   ],
+   [
+    "Semantic",
+    "inverse-heading-stop-3",
+    "Dark: gradient-stop/heading-stop-3; Light: gradient-stop/team-3"
+   ],
+   [
+    "Semantic",
+    "inverse-heading-stop-4",
+    "Dark: gradient-stop/heading-stop-4; Light: gradient-stop/team-4"
    ],
    [
     "Semantic",
