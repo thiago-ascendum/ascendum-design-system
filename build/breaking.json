@@ -4,7 +4,7 @@
     "textStyles": 6,
     "tokens": 97
   },
-  "breaking": 79,
+  "breaking": 80,
   "removedComponents": [
     "SectionTag"
   ],
@@ -177,6 +177,11 @@
       "component": "Footer",
       "property": "Variant",
       "value": "Inverted"
+    },
+    {
+      "component": "Input",
+      "property": "State",
+      "value": "Filled"
     },
     {
       "component": "Key Stakeholders Card",

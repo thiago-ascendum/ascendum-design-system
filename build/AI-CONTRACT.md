@@ -190,12 +190,12 @@ Choose Label or Icon. Use Loading to keep the label width while waiting. Give ic
 
 ### Input
 
-Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. Filled remains available for compatibility.
+Use Content for a typed value or a placeholder. Keep the value visible during focus and validation. Textarea grows to fit the answer. Pair with a visible label. Read only uses a dashed boundary. Show a leading icon in single-line fields or an editable example count in Textarea. Count is manual in Figma. For an existing answer use State = Default and Content = Value.
 
 - **Type**: Text, Textarea
-- **State**: Default, Disabled, Error, Error focus, Focus, Hover, Read only  ·  not allowed: Filled
+- **State**: Default, Disabled, Error, Error focus, Focus, Hover, Read only
 - **Content**: Placeholder, Value
-- PROPOSAL, pending the owner: 'Filled' is not a state, it is a Default input with a value.
+- Use Content = Value for typed text. State controls interaction independently. Replace Filled with Default and Content = Value.
 - The message slot under the field is always present, so validation never shifts the layout.
 
 ### Badge

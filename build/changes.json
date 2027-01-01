@@ -309,7 +309,7 @@
     ]
    },
    {
-    "after": 30,
+    "after": 28,
     "before": 10,
     "component": "Input",
     "gone": [
@@ -333,7 +333,6 @@
      "Type=Text, State=Error focus, Content=Value",
      "Type=Text, State=Error, Content=Placeholder",
      "Type=Text, State=Error, Content=Value",
-     "Type=Text, State=Filled, Content=Value",
      "Type=Text, State=Focus, Content=Placeholder",
      "Type=Text, State=Focus, Content=Value",
      "Type=Text, State=Hover, Content=Placeholder",
@@ -348,7 +347,6 @@
      "Type=Textarea, State=Error focus, Content=Value",
      "Type=Textarea, State=Error, Content=Placeholder",
      "Type=Textarea, State=Error, Content=Value",
-     "Type=Textarea, State=Filled, Content=Value",
      "Type=Textarea, State=Focus, Content=Placeholder",
      "Type=Textarea, State=Focus, Content=Value",
      "Type=Textarea, State=Hover, Content=Placeholder",
@@ -662,7 +660,7 @@
     ]
    }
   ],
-  "variantsAfter": 327,
+  "variantsAfter": 325,
   "variantsBefore": 243
  },
  "from": "2026-11-25T22:35:13.816Z",
@@ -707,10 +705,10 @@
   ],
   "variants": [
    243,
-   327
+   325
   ]
  },
- "to": "2027-01-01T15:59:47.691Z",
+ "to": "2027-01-01T16:06:18.706Z",
  "variables": {
   "added": [
    [

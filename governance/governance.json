@@ -405,13 +405,9 @@
       ]
     },
     "Input": {
-      "drop": {
-        "State": [
-          "Filled"
-        ]
-      },
+      "drop": {},
       "use": [
-        "PROPOSAL, pending the owner: 'Filled' is not a state, it is a Default input with a value.",
+        "Use Content = Value for typed text. State controls interaction independently. Replace Filled with Default and Content = Value.",
         "The message slot under the field is always present, so validation never shifts the layout."
       ]
     },
