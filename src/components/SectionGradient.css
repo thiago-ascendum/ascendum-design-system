@@ -1,0 +1,22 @@
+/* One gradient spans the entire text block, even when it wraps. */
+.ds-section-header__gradient,
+.ds-section-lets-connect__gradient {
+  align-self: stretch;
+  color: var(--ctx-on-surface);
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  @media screen and (forced-colors: none) {
+    .ds-section-header__gradient,
+    .ds-section-lets-connect__gradient {
+      background-image: linear-gradient(to bottom right,
+        var(--ctx-heading-stop-1, var(--ctx-on-surface)),
+        var(--ctx-heading-stop-2, var(--ctx-on-surface)),
+        var(--ctx-heading-stop-3, var(--ctx-on-surface)),
+        var(--ctx-heading-stop-4, var(--ctx-on-surface)));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+}
