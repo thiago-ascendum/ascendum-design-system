@@ -2,6 +2,11 @@
 
 The same log lives in the Figma file on page `02 · Changelog`. Every version carries three names: who proposed it, who checked it, who approved it. An entry with an empty slot is a proposal, not a release.
 
+**Figma library**
+
+- Published: None yet.
+- Proposed: 1.1.0 (awaiting approval).
+
 ## 01 January 2027 · Working changes, Figma library unpublished
 
 - **Atoms** — Updated the ten original components in place. Inputs grow with longer answers. Buttons support loading and icon-only actions. Checkboxes can wrap.
@@ -231,9 +236,9 @@ One name per job, like Material 3. In Figma the bindings moved by themselves. In
 - Iconography: four rules for naming, size, colour and labels.
 - Release gate: the site build runs the checks first. A closed gate stops the publish.
 
-### Proposed, to confirm
+### Open decisions
 
-Fourteen decisions taken with a reason and marked as proposals in the file. Each one is a single change to undo.
+These 14 decisions still need review. Each can be changed separately.
 
 - Unused tokens: removed three that nothing bound: `component/combobox/max-width`, `component/dropzone/icon` and `size/container-half`. The layout sizes (`size/col-*`, `size/container`, `size/full-width`) stay as reference for page layouts.
 - Link colour: `primary` keeps the colour of the text on purpose. A link is told apart by its underline, never by colour alone.
