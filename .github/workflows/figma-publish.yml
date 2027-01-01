@@ -1,10 +1,12 @@
-name: Figma library published
+name: Figma to review
 
 # The automatic way, next to the Send to code button (figma-sync.yml). A Figma library publish reaches
 # automation/receiver/, which sends a repository_dispatch. This workflow reads the file through the Figma
 # REST API, regenerates everything, opens the pull request with the token diff and starts the checks on it.
 # Red checks: nothing is published. See automation/README.md.
 on:
+  schedule:
+    - cron: '23 * * * *'
   repository_dispatch:
     types: [figma_library_publish]
   workflow_dispatch:
@@ -21,7 +23,8 @@ permissions:
 
 jobs:
   publish-to-pr:
-    name: From a Figma publish to a pull request
+    name: Review design changes
+    if: github.event_name != 'schedule' || vars.FIGMA_NAMED_SYNC == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -33,6 +36,7 @@ jobs:
         id: read
         env:
           FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
+          FIGMA_AUTHOR_IDS: ${{ vars.FIGMA_AUTHOR_IDS }}
           FIGMA_FILE_KEY: ${{ vars.FIGMA_FILE_KEY }}
           # Text typed in Figma: passed as data, never pasted into the script.
           DESCRIPTION: ${{ github.event.client_payload.description }}
@@ -44,12 +48,16 @@ jobs:
           TITLE="$(printf '%s' "Library publish: ${DESCRIPTION:-no description}" | tr '\r\n"' '   ')"
           # The snapshot on main, copied before it is overwritten. The reader uses it to avoid false style changes.
           cp build/ds-snapshot.json "$RUNNER_TEMP/previous-snapshot.json"
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            node automation/named-version.mjs
+            exit 0
+          fi
           code=0
           python3 pipeline/01e_snapshot_rest.py "$FIGMA_FILE_KEY" "$RUNNER_TEMP/figma-snapshot.json" --version-title "${TITLE:0:120}" --previous "$RUNNER_TEMP/previous-snapshot.json" || code=$?
           if [ "$code" -eq 3 ]; then
-            echo "Figma plan does not allow reading variables through REST. Nothing was changed. Use the Send to code button." >> "$GITHUB_STEP_SUMMARY"
+            echo "Figma denied variable access. Check scope, seat and plan. Nothing changed." >> "$GITHUB_STEP_SUMMARY"
             echo "ready=false" >> "$GITHUB_OUTPUT"
-            exit 0
+            exit 3
           fi
           if [ "$code" -ne 0 ]; then
             exit "$code"
@@ -133,17 +141,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -q -c "$BRANCH"
           git add -- build/ds-snapshot.json build/tokens.json build/tokens.css build/AI-CONTRACT.md build/components.json build/text-styles.json build/contracts.json build/breaking.json build/report.json build/report.js build/compare.js build/CHANGES.md build/changes.json build/migration-plan.json build/migrate.figma.js
-          git commit -q -m "Figma library publish (Figma version $VERSION)"
+          git commit -q -m "Figma update (Figma version $VERSION)"
           git push -q origin "$BRANCH"
           {
-            echo "From Figma, after a library publish, by figma-publish.yml. Figma version $VERSION."
+            echo "From Figma, by figma-publish.yml. Figma version $VERSION."
             [ -n "$WHO" ] && echo "Published by \`$(plain "$WHO")\`."
             [ -n "$DESCRIPTION" ] && echo "Publish note: \`$(plain "$DESCRIPTION")\`"
             echo; echo "**Token changes**"; cat /tmp/diff.md
             echo; echo "**Gate in this run: $GATE.** The checks run again on this pull request. Red means it cannot be merged or published."
             echo; head -1 /tmp/gate.txt; tail -1 /tmp/breaking.txt
           } > /tmp/body.md
-          gh pr create --base main --head "$BRANCH" --title "Figma library publish $(date -u +%Y-%m-%d)" --body-file /tmp/body.md
+          gh pr create --base main --head "$BRANCH" --title "Figma update $(date -u +%Y-%m-%d)" --body-file /tmp/body.md
           # A push made with the workflow token does not start other workflows, so the checks are started here.
           gh workflow run checks.yml --ref "$BRANCH"
           echo "Opened a pull request from $BRANCH. Gate: $GATE." >> "$GITHUB_STEP_SUMMARY"
